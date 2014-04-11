@@ -82,8 +82,8 @@ Sometimes variables must be exported to be visible to called programs:
 
 		$ export PATH
 
-[00]: MMGenTextEditors.md
+[00]: MMGenTextEditors
 [01]: http://sourceforge.net/projects/mingw/files/
-[02]: MMGenGetMinGW_Archives.md
-[03]: MMGenGetMSYS_Archives.md
-[05]: MMGenEditPathMSWin.md
+[02]: MMGenGetMinGW_Archives
+[03]: MMGenGetMSYS_Archives
+[05]: MMGenEditPathMSWin

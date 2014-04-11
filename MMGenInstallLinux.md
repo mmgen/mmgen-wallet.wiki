@@ -75,5 +75,5 @@ created by the daemon upon startup as your **tracking wallet**.
 Congratulations!  Your MMGen installation is now complete.
 
 [00]: https://codeload.github.com/sipa/bitcoin/zip/watchonly
-[01]: MMGenInstallOfflineBitcoind.md
+[01]: MMGenInstallOfflineBitcoind
 [check]: https://github.com/sipa/bitcoin/tree/watchonly
