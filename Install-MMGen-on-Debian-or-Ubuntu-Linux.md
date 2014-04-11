@@ -18,7 +18,7 @@ Install vanitygen (optional but recommended):
 		$ git clone https://github.com/samr7/vanitygen.git
 		(build and put the "keyconv" executable in your path)
 
-At this point you can begin trying out MMgen, creating a test wallet and
+At this point you can begin trying out MMGen, creating a test wallet and
 generating keys as described in **Using MMGen** below.  To be able to track
 addresses and create and sign transactions, however, you'll need to have
 bitcoin daemons installed on your online and offline machines.
@@ -68,5 +68,5 @@ created by the daemon upon startup as your **tracking wallet**.
 Congratulations!  Your MMGen installation is now complete.
 
 [00]: https://codeload.github.com/sipa/bitcoin/zip/watchonly
-[01]: MMGenInstallOfflineBitcoind
+[01]: Install-the-Offline-Bitcoind
 [check]: https://github.com/sipa/bitcoin/tree/watchonly

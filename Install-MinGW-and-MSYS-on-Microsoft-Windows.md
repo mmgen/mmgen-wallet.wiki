@@ -75,8 +75,8 @@ Sometimes variables must be exported to be visible to called programs:
 
 		$ export PATH
 
-[00]: MMGenTextEditors
+[00]: A-word-on-text-editors
 [01]: http://sourceforge.net/projects/mingw/files/
-[02]: MMGenGetMinGW_Archives
-[03]: MMGenGetMSYS_Archives
-[05]: MMGenEditPathMSWin
+[02]: Required-MinGW-Archives
+[03]: Required-MSYS-Archives
+[05]: Editing-the-user-path-in-Windows

@@ -137,4 +137,4 @@ with an error message instructing you how to create it.
 [05]: https://codeload.github.com/sipa/bitcoin/zip/watchonly
 [06]: http://www.boost.org/users/download/
 [check]: https://github.com/sipa/bitcoin/tree/watchonly
-[07]: MMGenInstallDependenciesMSWin
+[07]: Install-MMGen-and-Its-Dependencies-on-Microsoft-Windows

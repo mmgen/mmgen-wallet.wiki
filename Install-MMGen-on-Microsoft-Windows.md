@@ -42,9 +42,9 @@ If you're ready to proceed, first read [**A word on text editors**][09] and
 install a Unix-capable text editor if you haven't yet done so; then follow the
 link on item 4 above to begin the build process.
 
-[01]: MMGenInstallMinGW_MSYS
-[02]: MMGenInstallDependenciesMSWin
-[03]: MMGenBuildBitcoindMSWin
-[07]: MMGenInstallOfflineBitcoind
-[08]: MMGenGettingStarted
-[09]: MMGenTextEditors
+[01]: Install-MinGW-and-MSYS-on-Microsoft-Windows
+[02]: Install-MMGen-and-Its-Dependencies-on-Microsoft-Windows
+[03]: Build-Bitcoind-on-Microsoft-Windows
+[07]: Install-the-Offline-Bitcoind
+[08]: Getting-Started-with-MMGen
+[09]: A-word-on-text-editors

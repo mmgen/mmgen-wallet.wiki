@@ -15,7 +15,7 @@ After installing Vim, you should add its executable directory `C:\Program
 Files\Vim\vim74` (your version number may be different) to your user path.
 Editing user paths is explained [here][06].
 
-[06]: MMGenEditPathMSWin
+[06]: Editing-the-user-path-in-Windows
 [04]: http://mingw-and-ndk.googlecode.com/files/win-mingw-nano.7z
 [05]: http://www.vim.org/download.php
 [00]: http://www.nano-editor.org/

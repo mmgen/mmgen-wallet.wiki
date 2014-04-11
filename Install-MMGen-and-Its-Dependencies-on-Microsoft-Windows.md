@@ -99,11 +99,11 @@ in the first two steps of [**Getting Started with MMGen**][13].
 [03]: https://pypi.python.org/pypi/ecdsa
 [04]: https://pypi.python.org/pypi/bitcoin-python/0.3
 [09]: https://www.python.org/ftp/python/2.7.6/python-2.7.6.msi
-[08]: MMGenEditPathMSWin
+[08]: Editing-the-user-path-in-Windows
 [07]: https://pypi.python.org/pypi/scrypt/
 [06]: http://www.openssl.org/source/openssl-1.0.1f.tar.gz
 [05]: http://www.openssl.org/source/
 [10]: https://github.com/mmgen/mmgen/archive/master.zip
 [11]: http://slproweb.com/download/Win32OpenSSL-1_0_1f.exe
 [12]: http://www.openssl.org/related/binaries.html
-[13]: MMGenGettingStarted
+[13]: Getting-Started-with-MMGen
