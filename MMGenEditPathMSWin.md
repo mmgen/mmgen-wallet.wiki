@@ -1,7 +1,3 @@
-MMGen = Multi-Mode GENerator
-============================
-##### a Bitcoin cold storage solution for the command line
-
 ### Editing the user path in Windows:
 
   1. Right-click on your "My Computer" icon and select "Properties".

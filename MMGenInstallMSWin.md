@@ -1,7 +1,3 @@
-MMGen = Multi-Mode GENerator
-============================
-##### a Bitcoin cold storage solution for the command line
-
 Install on Microsoft Windows
 ----------------------------
 

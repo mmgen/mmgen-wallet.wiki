@@ -1,7 +1,3 @@
-MMGen = Multi-Mode GENerator
-============================
-##### a Bitcoin cold storage solution for the command line
-
 ### Install the offline bitcoind:
 
 The bitcoin daemon on the **offline machine** is used solely for signing
