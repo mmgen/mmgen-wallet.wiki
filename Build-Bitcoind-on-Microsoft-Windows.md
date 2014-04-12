@@ -10,7 +10,7 @@ and Its Dependencies**][07].
 Grab the [latest tarball][06] from the [openssl.org download page][05] and unpack
 it. At the MSYS prompt, run:
 
-		$ cd /c/openssl-1.0.1f
+		$ cd /c/openssl-1.0.1g
 		$ ./config --openssldir=/usr
 		$ make
 		$ make install

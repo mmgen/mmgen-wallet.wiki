@@ -11,7 +11,7 @@ Add the Python base and Scripts directories to your [path][08], e.g.
 Grab the [latest tarball][06] from the [openssl.org download page][05] and unpack
 it. At the MSYS prompt, run:
 
-		$ cd /c/openssl-1.0.1f
+		$ cd /c/openssl-1.0.1g
 		$ ./config --openssldir=/usr
 		$ make
 		$ make install
@@ -101,7 +101,7 @@ in the first two steps of [**Getting Started with MMGen**][13].
 [09]: https://www.python.org/ftp/python/2.7.6/python-2.7.6.msi
 [08]: Editing-the-user-path-in-Windows
 [07]: https://pypi.python.org/pypi/scrypt/
-[06]: http://www.openssl.org/source/openssl-1.0.1f.tar.gz
+[06]: http://www.openssl.org/source/openssl-1.0.1g.tar.gz
 [05]: http://www.openssl.org/source/
 [10]: https://github.com/mmgen/mmgen/archive/master.zip
 [11]: http://slproweb.com/download/Win32OpenSSL-1_0_1f.exe

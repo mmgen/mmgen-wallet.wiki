@@ -2,7 +2,7 @@
 
 > #### [Install on Microsoft Windows](Install-MMGen-on-Microsoft-Windows)
 
-> #### [Install on Debian/Ubuntu Linux](Install-MMGen-on-Debian-or-Ubuntu-Linux)
+> #### [Install on Debian/Ubuntu Linux](Install-MMGen-on-Debian%2FUbuntu-Linux)
 
 
 ### Using MMGen
