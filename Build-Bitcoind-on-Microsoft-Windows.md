@@ -7,7 +7,7 @@
 Note: Skip this step if you already built OpenSSL in Step 2 of [**Install MMGen
 and Its Dependencies**][07].
 
-Grab the [latest tarball][06] from the [openssl.org download page][05] and unpack
+Grab the [latest tarball][08] from the [openssl.org download page][09] and unpack
 it. At the MSYS prompt, run:
 
 		$ cd /c/openssl-1.0.1g
@@ -138,3 +138,5 @@ with an error message instructing you how to create it.
 [06]: http://www.boost.org/users/download/
 [check]: https://github.com/sipa/bitcoin/tree/watchonly
 [07]: Install-MMGen-and-Its-Dependencies-on-Microsoft-Windows
+[08]: http://www.openssl.org/source/openssl-1.0.1g.tar.gz
+[09]: http://www.openssl.org/source/
