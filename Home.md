@@ -9,6 +9,8 @@
 
 > #### See [Getting Started with MMGen](Getting-Started-with-MMGen)
 
+> #### [MMGen command help](cmdhelp/Command-Help)
+
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
 [**Forum**](https://bitcointalk.org/index.php?topic=567069.0) |
