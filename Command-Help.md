@@ -1,5 +1,3 @@
-## MMGen Command Help
-
 * [mmgen-addrgen](mmgen-addrgen)
 * [mmgen-addrimport](mmgen-addrimport)
 * [mmgen-keygen](mmgen-keygen)
