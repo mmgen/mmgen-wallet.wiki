@@ -1,5 +1,3 @@
-Help for 'mmgen-addrgen'
-=======================
     MMGEN-ADDRGEN:  Generate a list or range of addresses from an MMGen wallet,
                     mnemonic, seed or password
     USAGE:          mmgen-addrgen [opts] [infile] <address list>

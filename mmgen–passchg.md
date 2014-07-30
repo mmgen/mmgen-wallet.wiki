@@ -1,4 +1,3 @@
-#### mmgen-passchg --help
     MMGEN-PASSCHG:  Change the passphrase, hash preset or label of an MMGen
                     deterministic wallet
     USAGE:          mmgen-passchg [opts] [filename]

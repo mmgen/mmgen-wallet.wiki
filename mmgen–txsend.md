@@ -1,4 +1,3 @@
-#### mmgen-txsend --help
     MMGEN-TXSEND:  Send a Bitcoin transaction signed by mmgen-txsign
     USAGE:         mmgen-txsend [opts] <signed transaction file>
     OPTIONS:

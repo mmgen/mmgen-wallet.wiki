@@ -1,4 +1,3 @@
-#### mmgen-addrimport --help
     MMGEN-ADDRIMPORT:  Import addresses (both MMGen and non-MMGen) into a bitcoind
                        watching wallet
     USAGE:             mmgen-addrimport [opts] [mmgen address file]

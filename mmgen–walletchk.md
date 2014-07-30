@@ -1,4 +1,3 @@
-#### mmgen-walletchk --help
     MMGEN-WALLETCHK:  Check integrity of an MMGen deterministic wallet, display
                       its information, and export seed and mnemonic data.
     USAGE:            mmgen-walletchk [opts] [filename]

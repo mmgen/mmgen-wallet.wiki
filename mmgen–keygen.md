@@ -1,4 +1,3 @@
-#### mmgen-keygen --help
     MMGEN-KEYGEN:  Generate a list or range of keys from an MMGen wallet,
                     mnemonic, seed or password
     USAGE:         mmgen-keygen [opts] [infile] <address list>

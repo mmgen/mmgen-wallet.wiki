@@ -1,4 +1,3 @@
-#### mmgen-walletgen --help
     MMGEN-WALLETGEN:  Generate an MMGen deterministic wallet
     USAGE:            mmgen-walletgen [opts] [infile]
     OPTIONS:

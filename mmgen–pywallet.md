@@ -1,4 +1,3 @@
-#### mmgen-pywallet --help
     MMGEN-PYWALLET:  Dump contents of a bitcoind wallet to file
     USAGE:           mmgen-pywallet [opts] <bitcoind wallet file>
     OPTIONS:

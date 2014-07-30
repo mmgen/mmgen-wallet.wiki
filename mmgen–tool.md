@@ -1,4 +1,3 @@
-#### mmgen-tool --help
     MMGEN-TOOL:  Perform various BTC-related operations
     USAGE:       mmgen-tool [opts] <command> <args>
     OPTIONS:
