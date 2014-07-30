@@ -9,7 +9,7 @@
 
 > #### See [Getting Started with MMGen](Getting-Started-with-MMGen)
 
-> #### [MMGen command help](Command-Help)
+> #### [MMGen command help](MMGen-command-help)
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
