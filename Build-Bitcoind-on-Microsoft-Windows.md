@@ -1,3 +1,5 @@
+#### Note: the following instructions are **out of date** and apply only to an older patched version of bitcoind supported by MMGen versions v0.7.7 and older.  Windows users are advised to wait for the upcoming release of Bitcoin Core with built-in watch-only address support and install the binary.
+
 ##### Note: If during the compilation process you get "Missing Disk" pop-up error messages and have a card reader installed, you should temporarily disconnect your card reader.
 
 ##### Note: The following instructions assume you'll be unpacking all archives to `C:\`, the root directory on most Windows installations.  If you choose to unpack to another location, the `cd` commands must be adjusted accordingly.

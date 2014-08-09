@@ -92,13 +92,29 @@ Copy this file onto a USB stick and transfer it to your online computer.
 
 #### <a name=04>Import addresses (online computer):</a>
 
-On your online computer, start bitcoind and import the addresses into the
-tracking wallet with the command:
+On your online computer, go to your bitcoind data directory and move any
+existing 'wallet.dat' file out of the way.  Start bitcoind and let it generate
+a new 'wallet.dat', which you'll use as your **tracking wallet**.  Import your
+four addresses into the new tracking wallet with the command:
 
 		$ mmgen-addrimport my_addrs
 
 These addresses will now be tracked by bitcoind.  Any BTC transferred to them
-will show up in your listing of unspent outputs.
+will show up in your listing of address balances.  Balances can be viewed with
+the 'mmgen-tool' utility:
+
+		$ mmgen-tool listaddresses
+		No addresses with balances!
+
+The 'showempty' option shows all tracked addresses, even ones with no balances,
+so the four imported addresses should now show up on the listing:
+
+		$ mmgen-tool listaddresses showempty=1
+		ADDRESS        COMMENT                            BALANCE
+		89ABCDEF:1     Donations                          0
+		89ABCDEF:2     Storage 1                          0
+		89ABCDEF:3     Storage 2                          0
+		89ABCDEF:4     Storage 3                          0
 
 If you have any existing addresses with balances, you'll want to track them too.
 Make a plain list of these addresses, one address per line, and import the list
@@ -106,9 +122,10 @@ into the tracking wallet using 'mmgen-addrimport -l'.
 
 		$ mmgen-addrimport --rescan -l my_existing_addrs_with_balances
 
-NOTE: The '--rescan' option must be used for all addresses with existing
-balances.  Since the rescanning process is slow, you may want to do it in
-stages, a few addresses at a time.
+NOTE: The '--rescan' option forces a rescan of the entire block chain, which is
+required for all addresses with existing balances.  Since the rescanning process
+is very slow, you'll save yourself a great deal of time by always importing
+new addresses BEFORE spending into them.
 
 Continue in this fashion until you've imported all addresses with balances into
 your tracking wallet.
@@ -121,15 +138,17 @@ harmless until they're signed and broadcast to the network, so feel free to
 experiment with different transactions using different combinations of inputs
 and outputs.
 
-First of all you'll want to examine your balances:
+First of all you'll want to examine your balances.  Note that 'mmgen-tool
+listaddresses' shows only MMGen address balances; to view **all** balances,
+including your non-MMGen ones, use the 'mmgen-txcreate' command:
 
 		$ mmgen-txcreate -i
 
-A list of all your unspent outputs will appear, along with a menu allowing you
-to sort the outputs by four criteria: transaction ID, address, amount and
+A list of all unspent outputs will appear, along with a menu allowing you to
+sort the outputs by four criteria: transaction ID, address, amount and
 transaction age.  Your overall balance in BTC appears at the top of the screen.
-The list may be viewed in a pager or printed to file.  If you have ten unspent
-outputs, your display will look something like this:
+The list may be viewed in a pager or printed to file.  For a wallet with ten
+unspent outputs, the display might look something like this:
 
 		UNSPENT OUTPUTS (sort order: reverse amount)  Total BTC: 39.72
 		 Num  TX id  Vout    Address                            Amount (BTC)  Age(days)
@@ -184,18 +203,24 @@ transaction fee of 0.001 BTC:
 The bare address with no amount is the **change address**.  MMGen will compute
 the change amount (3.399 BTC in this case) automatically.
 
-Alternatively, and more conveniently, you can list your three addresses in MMGen
-format:
+Note that the above transaction can be written much more elegantly and concisely
+using MMGen addresses in place of their Bitcoin equivalents:
 
 		$ mmgen-txcreate 89ABCDEF:2,3.3 89ABCDEF:3,3.3 89ABCDEF:4
 
-Now hit ENTER, choose the transaction's input from the list (10 BTC, address
-1F9495H8EJL..., txid 04f97185...,2), and confirm.  If all goes well,
-'mmgen-txcreate' will exit with the message:
+After hitting ENTER you'll be presented with the same display produced by the
+'-i' option above, plus an interactive menu.  After quitting with 'q', you'll
+be prompted to choose the transaction's inputs.
+
+		Enter a range or space-separated list of outputs to spend:
+
+Find the input with the 10 BTC balance in the list.  This is input 1), so type
+'1' and ENTER.  After several more prompts and confirmations 'mmgen-txcreate'
+will exit with the message:
 
 		Transaction data saved to file 'tx_1EDCBA[6.6].raw'
 
-Note that the transaction has a unique ID, and the non-change output amount, 6.6
+Note that the transaction has a unique ID, and the non-change spend amount, 6.6
 BTC, is conveniently included in the filename.
 
 #### <a name=06>Sign a transaction (offline computer):</a>
@@ -253,7 +278,7 @@ running, and execute the command:
 
 		$ mmgen-txsend tx_1EDCBA[6.6].sig
 
-Like all mmgen commands, 'mmgen-txsend' is interactive, so you'll be asked for
+Like all MMGen commands, 'mmgen-txsend' is interactive, so you'll be asked for
 confirmation before the transaction is actually sent.
 
 Once the transaction's confirmed by the network, your three new MMGen addresses

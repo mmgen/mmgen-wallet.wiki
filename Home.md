@@ -7,7 +7,7 @@
 
 ### Using MMGen
 
-> #### See [Getting Started with MMGen](Getting-Started-with-MMGen)
+> #### [Getting Started with MMGen](Getting-Started-with-MMGen)
 
 > #### [MMGen command help](MMGen-command-help)
 
