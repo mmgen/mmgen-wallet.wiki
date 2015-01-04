@@ -11,7 +11,7 @@
                                  Allowed symbols: A-Z, a-z, 0-9, " ", "_", ".")
       -p, --hash-preset       p  Use scrypt.hash() parameters from preset 'p'
                                  (default: '3')
-      -P, --passwd-file       f  Get passphrase from file 'f'
+      -P, --passwd-file       f  Get MMGen wallet passphrase from file 'f'
       -q, --quiet                Produce quieter output; overwrite files without
                                  prompting
       -r, --usr-randchars     n  Get 'n' characters of additional randomness from
@@ -22,6 +22,9 @@
                                  i.e. a "brainwallet", using seed length 'l' and
                                  hash preset 'p' (comma-separated)
       -g, --from-incog           Generate wallet from an incognito-format wallet
+      -G, --from-incog-hidden    f,o,l  Generate keys from incognito data in file
+                                 'f' at offset 'o', with seed length of 'l'
+      -o, --old-incog-fmt        Use old (pre-0.7.8) incog format
       -m, --from-mnemonic        Generate wallet from an Electrum-like mnemonic
       -s, --from-seed            Generate wallet from a seed in .mmseed format
 
@@ -56,3 +59,5 @@
     For a brainwallet passphrase to always generate the same keys and
     addresses, the same 'l' and 'p' parameters to '--from-brain' must be used
     in all future invocations with that passphrase.
+
+    MMGEN v0.7.9                   January 2015               MMGEN-WALLETGEN(1)

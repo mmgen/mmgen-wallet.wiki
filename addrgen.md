@@ -1,18 +1,19 @@
-    MMGEN-ADDRGEN:  Generate a list or range of addresses from an MMGen wallet,
+    MMGEN-ADDRGEN:  Generate a range or list of addresses from an MMGen wallet,
                     mnemonic, seed or password
-    USAGE:          mmgen-addrgen [opts] [infile] <address list>
+    USAGE:          mmgen-addrgen [opts] [infile] <address range or list>
     OPTIONS:
       -h, --help              Print this help message
       -d, --outdir        d   Specify an alternate directory 'd' for output
+      -c, --save-checksum     Save address list checksum to file
       -e, --echo-passphrase   Echo passphrase or mnemonic to screen upon entry
       -H, --show-hash-presets Show information on available hash presets
-      -K, --no-keyconv        Use internal libraries for address generation
-                              instead of 'keyconv'
+      -K, --no-keyconv        Force use of internal libraries for address gener-
+                              ation, even if 'keyconv' is available
       -l, --seed-len      N   Length of seed.  Options: 128, 192, 256
                               (default: 256)
       -p, --hash-preset   p   Use scrypt.hash() parameters from preset 'p' when
                               hashing password (default: '3')
-      -P, --passwd-file   f   Get passphrase from file 'f'
+      -P, --passwd-file   f   Get MMGen wallet passphrase from file 'f'
       -q, --quiet             Suppress warnings; overwrite files without
                               prompting
       -S, --stdout            Print addresses to stdout
@@ -25,6 +26,7 @@
       -X, --from-incog-hex    Generate addresses from incognito hexadecimal wallet
       -G, --from-incog-hidden f,o,l Generate addresses from incognito data in file
                               'f' at offset 'o', with seed length of 'l'
+      -o, --old-incog-fmt     Use old (pre-0.7.8) incog format
       -m, --from-mnemonic     Generate addresses from an electrum-like mnemonic
       -s, --from-seed         Generate addresses from a seed in .mmseed format
 
@@ -54,3 +56,5 @@
     For a brainwallet passphrase to always generate the same keys and addresses,
     the same 'l' and 'p' parameters to '--from-brain' must be used in all future
     invocations with that passphrase
+
+    MMGEN v0.7.9                   January 2015                 MMGEN-ADDRGEN(1)

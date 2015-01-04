@@ -10,7 +10,7 @@
       -L, --label             l Change the wallet's label to 'l'
       -p, --hash-preset       p Change scrypt.hash() parameters to preset 'p'
                                 (default: '3')
-      -P, --passwd-file       f Get new passphrase from file 'f'
+      -P, --passwd-file       f Get new MMGen wallet passphrase from file 'f'
       -r, --usr-randchars     n Get 'n' characters of additional randomness from
                                 user (min=10, max=80)
       -q, --quiet               Suppress warnings; overwrite files without
@@ -19,3 +19,5 @@
 
     NOTE: The key ID will change if either the passphrase or hash preset are
           changed
+
+    MMGEN v0.7.9                   January 2015                 MMGEN-PASSCHG(1)

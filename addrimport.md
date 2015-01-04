@@ -1,9 +1,15 @@
     MMGEN-ADDRIMPORT:  Import addresses (both MMGen and non-MMGen) into a bitcoind
-                       watching wallet
+                       tracking wallet
     USAGE:             mmgen-addrimport [opts] [mmgen address file]
     OPTIONS:
-      -h, --help        Print this help message
-      -l, --addrlist  f Import the non-mmgen Bitcoin addresses listed in file 'f'
-      -q, --quiet       Suppress warnings
-      -r, --rescan      Rescan the blockchain.  Required if address to import is
-                        on the blockchain and has a balance.  Rescanning is slow.
+      -h, --help         Print this help message
+      -l, --addrlist     Address source is a flat list of addresses
+      -k, --keyaddr-file Address source is a key-address file
+      -q, --quiet        Suppress warnings
+      -r, --rescan       Rescan the blockchain.  Required if address to import is
+                         on the blockchain and has a balance.  Rescanning is slow.
+
+    This command can also be used to update the comment fields of addresses already
+    in the tracking wallet.
+
+    MMGEN v0.7.9                   January 2015              MMGEN-ADDRIMPORT(1)

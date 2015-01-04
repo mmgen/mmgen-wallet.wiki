@@ -1,26 +1,25 @@
-    MMGEN-KEYGEN:  Generate a list or range of keys from an MMGen wallet,
+    MMGEN-KEYGEN:  Generate a range or list of keys from an MMGen wallet,
                     mnemonic, seed or password
-    USAGE:         mmgen-keygen [opts] [infile] <address list>
+    USAGE:         mmgen-keygen [opts] [infile] <address range or list>
     OPTIONS:
       -h, --help              Print this help message
-      -A, --no-addresses       Print only secret keys, no addresses
+      -A, --no-addresses      Print only secret keys, no addresses
       -d, --outdir        d   Specify an alternate directory 'd' for output
+      -c, --save-checksum     Save address list checksum to file
       -e, --echo-passphrase   Echo passphrase or mnemonic to screen upon entry
-      -f, --flat-list          Produce a flat list of keys suitable for use with
-                               'mmgen-txsign'
       -H, --show-hash-presets Show information on available hash presets
-      -K, --no-keyconv        Use internal libraries for address generation
-                              instead of 'keyconv'
+      -K, --no-keyconv        Force use of internal libraries for address gener-
+                              ation, even if 'keyconv' is available
       -l, --seed-len      N   Length of seed.  Options: 128, 192, 256
                               (default: 256)
       -p, --hash-preset   p   Use scrypt.hash() parameters from preset 'p' when
                               hashing password (default: '3')
-      -P, --passwd-file   f   Get passphrase from file 'f'
+      -P, --passwd-file   f   Get MMGen wallet passphrase from file 'f'
       -q, --quiet             Suppress warnings; overwrite files without
                               prompting
       -S, --stdout            Print keys to stdout
       -v, --verbose           Produce more verbose output
-      -x, --b16                Print secret keys in hexadecimal too
+      -x, --b16               Print secret keys in hexadecimal too
 
       -b, --from-brain   l,p  Generate keys from a user-created password,
                               i.e. a "brainwallet", using seed length 'l' and
@@ -29,6 +28,7 @@
       -X, --from-incog-hex    Generate keys from incognito hexadecimal wallet
       -G, --from-incog-hidden f,o,l Generate keys from incognito data in file
                               'f' at offset 'o', with seed length of 'l'
+      -o, --old-incog-fmt     Use old (pre-0.7.8) incog format
       -m, --from-mnemonic     Generate keys from an electrum-like mnemonic
       -s, --from-seed         Generate keys from a seed in .mmseed format
 
@@ -60,3 +60,5 @@
     For a brainwallet passphrase to always generate the same keys and addresses,
     the same 'l' and 'p' parameters to '--from-brain' must be used in all future
     invocations with that passphrase
+
+    MMGEN v0.7.9                   January 2015                  MMGEN-KEYGEN(1)
