@@ -71,11 +71,11 @@ labels "Donations", "Storage 1", "Storage 2" and "Storage 3".
 
 Make a copy of the file:
 
-		$ cp '89ABCDEF[1-10].addrs' my_addrs
+		$ cp '89ABCDEF[1-10].addrs' my.addrs
 
 and edit the copy using your favorite text editor to look like this:
 
-		$ cat my_addrs
+		$ cat my.addrs
 		# My first MMGen addresses
 		89ABCDEF {
 		  1    16bNmyYISiptuvJG3X7MPwiiS4HYvD7ksE  Donations
@@ -97,7 +97,7 @@ existing 'wallet.dat' file out of the way.  Start bitcoind and let it generate
 a new 'wallet.dat', which you'll use as your **tracking wallet**.  Import your
 four addresses into the new tracking wallet with the command:
 
-		$ mmgen-addrimport my_addrs
+		$ mmgen-addrimport my.addrs
 
 These addresses will now be tracked by bitcoind.  Any BTC transferred to them
 will show up in your listing of address balances.  Balances can be viewed with
