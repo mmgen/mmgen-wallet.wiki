@@ -7,8 +7,8 @@ Complete hypertexed lists of the required MinGW and MSYS archive files are
 provided below for convenient downloading.  Save the archives into two separate
 temporary directories (`mingw` and `msys`, for example).
 
-	* [MinGW archive list][02]
-	* [MSYS archive list][03]
+> * [MinGW archive list][02]
+> * [MSYS archive list][03]
 
 ##### Note: these lists were up to date at the time of writing (April 2014).  More recent versions may be available in the [MinGW repository][01] as you read this, but hunting for them isn't likely to be worth your time.
 
@@ -51,13 +51,13 @@ MSYS, open the file `/etc/fstab` in your text editor and add the line `c:/mingw
 
 If you're new to Unix, you should learn a few key commands:
 
-	* `ls` - view directory contents (`ls -l` for a long view)
-	* `rm` - remove files (`rm -r` to remove entire directory trees)
-	* `rmdir` - remove an empty directory
-	* `cp` - copy a file (`cp -a` to copy directory trees)
-	* `mv` - move a file or directory
-	* `cat` - output a file to screen
-	* `less` - view a file page-by-page, with scrollback
+> * `ls` - view directory contents (`ls -l` for a long view)
+> * `rm` - remove files (`rm -r` to remove entire directory trees)
+> * `rmdir` - remove an empty directory
+> * `cp` - copy a file (`cp -a` to copy directory trees)
+> * `mv` - move a file or directory
+> * `cat` - output a file to screen
+> * `less` - view a file page-by-page, with scrollback
 
 Command help texts can be accessed with the `--help` switch.  The MSYS root
 directory is `/`.  Drive letter `C:` can be accessed as `/c/`.
