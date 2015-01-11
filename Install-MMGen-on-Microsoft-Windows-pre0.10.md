@@ -1,10 +1,10 @@
 Installing MMGen on Windows can be divided into four steps:
 
-	1. [Install MinGW and MSYS][01], if you haven't already;
-	2. [Install MMGen's dependencies (excluding the bitcoin daemons) and
-	   MMGen itself][02];
-	3. [Install the offline bitcoin daemon (bitcoind)][07]; and
-	4. [Build the online "watch-only" bitcoin daemon][03].
+> 1. [Install MinGW and MSYS][01], if you haven't already;
+> 2. [Install MMGen's dependencies (excluding the bitcoin daemons) and
+>    MMGen itself][02];
+> 3. [Install the offline bitcoin daemon (bitcoind)][07]; and
+> 4. [Build the online "watch-only" bitcoin daemon][03].
 
 Steps 1 and 2 are somewhat lengthy but straightforward.  You may proceed
 directly to them by following the links above and then returning to this page.
