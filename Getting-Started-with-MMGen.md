@@ -236,7 +236,8 @@ well-known pywallet utility) that will conveniently extract it for you:
 		wallet.dat secret keys saved to file wd_EDBC983A[102].keys
 
 You've in fact extracted a list of all of the wallet's 102 keys here, but that's
-not a problem, since the unused keys will be ignored.  Now go ahead and sign the
+not a problem, since the unused keys will be ignored (you can extract only the
+keys you need using the '--keys-for-addrs' option).  Now go ahead and sign the
 transaction using this list of keys.
 
 		$ mmgen-txsign -k wd_EDBC983A[102].keys tx_1EDCBA[6.6].raw
