@@ -1,79 +1,79 @@
-    MMGEN-TOOL:  Perform various BTC-related operations
-    USAGE:       mmgen-tool [opts] <command> <command args>
-    OPTIONS:
-      -d, --outdir        d Specify an alternate directory 'd' for output
-      -h, --help            Print this help message
-      -q, --quiet           Produce quieter output
-      -r, --usr-randchars n Get 'n' characters of additional randomness from
-                            user (min=10, max=80)
-      -v, --verbose         Produce more verbose output
+	  MMGEN-TOOL:  Perform various MMGen- and Bitcoin-related operations
+	  USAGE:       mmgen-tool [opts] <command> <command args>
+	  OPTIONS:
+	    -d, --outdir        d Specify an alternate directory 'd' for output
+	    -h, --help            Print this help message
+	    -q, --quiet           Produce quieter output
+	    -r, --usr-randchars n Get 'n' characters of additional randomness from
+	                          user (min=10, max=80)
+	    -v, --verbose         Produce more verbose output
 
-    COMMANDS:
-      Bitcoin address/key operations (compressed public keys supported):
-      addr2hexaddr - convert Bitcoin address from base58 to hex format
-      hex2wif      - convert a private key from hex to WIF format
-      hexaddr2addr - convert Bitcoin address from hex to base58 format
-      privhex2addr - generate Bitcoin address from private key in hex format
-      pubkey2addr  - convert Bitcoin public key to address
-      pubkey2hexaddr - convert Bitcoin public key to address in hex format
-      randpair     - generate a random private key/address pair
-      randwif      - generate a random private key in WIF format
-      wif2addr     - generate a Bitcoin address from a key in WIF format
-      wif2hex      - convert a private key from WIF to hex format
+	  COMMANDS:
+	    Bitcoin address/key operations (compressed public keys supported):
+	    addr2hexaddr - convert Bitcoin address from base58 to hex format
+	    hex2wif      - convert a private key from hex to WIF format
+	    hexaddr2addr - convert Bitcoin address from hex to base58 format
+	    privhex2addr - generate Bitcoin address from private key in hex format
+	    pubkey2addr  - convert Bitcoin public key to address
+	    pubkey2hexaddr - convert Bitcoin public key to address in hex format
+	    randpair     - generate a random private key/address pair
+	    randwif      - generate a random private key in WIF format
+	    wif2addr     - generate a Bitcoin address from a key in WIF format
+	    wif2hex      - convert a private key from WIF to hex format
 
-      Wallet/TX operations (bitcoind must be running):
-      getbalance    - like 'bitcoind getbalance' but shows confirmed/unconfirmed,
-                      spendable/unspendable balances for individual MMGen wallets
-      listaddresses - list MMGen addresses and their balances
-      txview        - show raw/signed MMGen transaction in human-readable form
+	    Wallet/TX operations (bitcoind must be running):
+	    getbalance    - like 'bitcoind getbalance' but shows confirmed/unconfirmed,
+	                    spendable/unspendable balances for individual MMGen wallets
+	    listaddresses - list MMGen addresses and their balances
+	    txview        - show raw/signed MMGen transaction in human-readable form
 
-      General utilities:
-      hexdump      - encode data into formatted hexadecimal form (file or stdin)
-      unhexdump    - decode formatted hexadecimal data (file or stdin)
-      bytespec     - convert a byte specifier such as '1GB' into an integer
-      hexlify      - display string in hexadecimal format
-      hexreverse   - reverse bytes of a hexadecimal string
-      rand2file    - write 'n' bytes of random data to specified file
-      randhex      - print 'n' bytes (default 32) of random data in hex format
-      sha256x2     - compute a double sha256 hash of data
-      b58randenc   - generate a random 32-byte number and convert it to base 58
-      b58tostr     - convert a base 58 number to a string
-      strtob58     - convert a string to base 58
-      b58tohex     - convert a base 58 number to hexadecimal
-      hextob58     - convert a hexadecimal number to base 58
-      b32tohex     - convert a base 32 number to hexadecimal
-      hextob32     - convert a hexadecimal number to base 32
+	    General utilities:
+	    hexdump      - encode data into formatted hexadecimal form (file or stdin)
+	    unhexdump    - decode formatted hexadecimal data (file or stdin)
+	    bytespec     - convert a byte specifier such as '1GB' into an integer
+	    hexlify      - display string in hexadecimal format
+	    hexreverse   - reverse bytes of a hexadecimal string
+	    rand2file    - write 'n' bytes of random data to specified file
+	    randhex      - print 'n' bytes (default 32) of random data in hex format
+	    sha256x2     - compute a double sha256 hash of data
+	    b58randenc   - generate a random 32-byte number and convert it to base 58
+	    b58tostr     - convert a base 58 number to a string
+	    strtob58     - convert a string to base 58
+	    b58tohex     - convert a base 58 number to hexadecimal
+	    hextob58     - convert a hexadecimal number to base 58
+	    b32tohex     - convert a base 32 number to hexadecimal
+	    hextob32     - convert a hexadecimal number to base 32
 
-      File encryption:
-      encrypt      - encrypt a file
-      decrypt      - decrypt a file
-        MMGen encryption suite:
-          * Key: Scrypt (user-configurable hash parameters, 32-byte salt)
-          * Enc: AES256_CTR, 16-byte rand IV, sha256 hash + 32-byte nonce + data
-          * The encrypted file is indistinguishable from random data
+	    File encryption:
+	    encrypt      - encrypt a file
+	    decrypt      - decrypt a file
+	      MMGen encryption suite:
+	        * Key: Scrypt (user-configurable hash parameters, 32-byte salt)
+	        * Enc: AES256_CTR, 16-byte rand IV, sha256 hash + 32-byte nonce + data
+	        * The encrypted file is indistinguishable from random data
 
-      MMGen-specific operations:
-      addrfile_chksum    - compute checksum for MMGen address file
-      keyaddrfile_chksum - compute checksum for MMGen key-address file
-      find_incog_data    - Use an Incog ID to find hidden incognito wallet data
-      id6          - generate 6-character MMGen ID for a file (or stdin)
-      id8          - generate 8-character MMGen ID for a file (or stdin)
-      str2id6      - generate 6-character MMGen ID for a string, ignoring spaces
+	    MMGen-specific operations:
+	    addrfile_chksum    - compute checksum for MMGen address file
+	    keyaddrfile_chksum - compute checksum for MMGen key-address file
+	    find_incog_data    - Use an Incog ID to find hidden incognito wallet data
+	    id6          - generate 6-character MMGen ID for a file (or stdin)
+	    id8          - generate 8-character MMGen ID for a file (or stdin)
+	    str2id6      - generate 6-character MMGen ID for a string, ignoring spaces
 
-      Mnemonic operations (choose "electrum" (default), "tirosh" or "all"
-      wordlists):
-      mn_rand128   - generate random 128-bit mnemonic
-      mn_rand192   - generate random 192-bit mnemonic
-      mn_rand256   - generate random 256-bit mnemonic
-      mn_stats     - show stats for mnemonic wordlist
-      mn_printlist - print mnemonic wordlist
-      hex2mn       - convert a 16, 24 or 32-byte number in hex format to a mnemonic
-      mn2hex       - convert a 12, 18 or 24-word mnemonic to a number in hex format
+	    Mnemonic operations (choose "electrum" (default), "tirosh" or "all"
+	    wordlists):
+	    mn_rand128   - generate random 128-bit mnemonic
+	    mn_rand192   - generate random 192-bit mnemonic
+	    mn_rand256   - generate random 256-bit mnemonic
+	    mn_stats     - show stats for mnemonic wordlist
+	    mn_printlist - print mnemonic wordlist
+	    hex2mn       - convert a 16, 24 or 32-byte number in hex format to a mnemonic
+	    mn2hex       - convert a 12, 18 or 24-word mnemonic to a number in hex format
 
-      IMPORTANT NOTE: Though MMGen mnemonics use the Electrum wordlist, they're
-      computed using a different algorithm and are NOT Electrum-compatible!
+	    IMPORTANT NOTE: Though MMGen mnemonics use the Electrum wordlist, they're
+	    computed using a different algorithm and are NOT Electrum-compatible!
 
-    Type 'mmgen-tool <command> --help for usage information on a particular
-    command
+	  Type 'mmgen-tool usage <command> for usage information on a particular
+	  command
 
-    MMGEN v0.7.9                   January 2015                    MMGEN-TOOL(1)
+	  MMGEN v0.7.9                   January 2015                    MMGEN-TOOL(1)
