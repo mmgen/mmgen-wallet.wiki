@@ -196,15 +196,15 @@ To refresh your memory, here are the three destination addresses in question:
 
 The following command does just this, sending 6.6 BTC of the transaction's 10
 BTC input to the first two addresses and the remainder to the third address,
-for which we've specified no amount:
+for which no amount has been specified:
 
 		$ mmgen-txcreate 1AmkUxrfy5dMrfmeYwTxLxfIswUCcpeysc,3.3 1HgYCsfqYzIg7LVVfDTp7gYJocJEiDAy6N,3.3 14Tu3z1tiexXDonNsFIkvzqutE5E3pTK8s
 
 The address with no amount is the **change address**; MMGen will calculate
 the amount sent to it automatically by subtracting the sum of the outputs
-plus transaction fee, if any, from the inputs.  In our example, this will be
-3.39995 BTC (= 10 - (3.3 + 3.3) - .00005), with .00005 BTC representing
-the default transaction fee as of this writing.
+plus transaction fee, if any, from the inputs.  In our example, 3.39995 BTC (10
+BTC - (3.3 + 3.3 BTC) - .00005 BTC default transaction fee) will go to this
+address.
 
 Note that the above transaction can be expressed much more concisely by
 replacing the Bitcoin addresses with their MMGen equivalents:
@@ -222,9 +222,9 @@ After quitting the menu with 'q' you'll see the following prompt:
 		Enter a range or space-separated list of outputs to spend:
 
 Type your remembered '1' here and hit ENTER.  After several more prompts and
-confirmations, 'mmgen-txcreate' will write out your transaction:
+confirmations, your transaction will be saved:
 
-		Transaction written to file 'tx_1EDCBA[6.6].raw'
+		Transaction written to file 'tx_FEDCBA[6.6].raw'
 
 Note that the transaction has a unique ID, and the non-change spend amount of
 6.6 BTC is included in the filename.
@@ -234,8 +234,9 @@ Note that the transaction has a unique ID, and the non-change spend amount of
 Now copy the raw transaction you've just created to a USB stick and transfer it
 to your offline computer for signing.  For this you'll need the key corresponding
 to the transaction's input address, 1F93Znz....  If the key in question is in a
-bitcoind 'wallet.dat', the included command 'mmgen-pywallet' (a modified version
-of the well-known pywallet utility) will conveniently extract it for you:
+bitcoind 'wallet.dat', copy 'wallet.dat' to your offline machine as well and use
+the included command 'mmgen-pywallet' (a modified version of the well-known
+pywallet utility) to extract the required key from it.
 
 		$ mmgen-pywallet -k wallet.dat
 		...
@@ -243,12 +244,12 @@ of the well-known pywallet utility) will conveniently extract it for you:
 
 You've in fact extracted a list of all of the wallet's 102 keys here, but that's
 not a problem, since the unused keys will be ignored (if you wish, you can
-extract only the required keys using the '--keys-for-addrs' option).  Now go
+extract only the one key you need using the '--keys-for-addrs' option).  Now go
 ahead and sign the transaction using this key list:
 
-		$ mmgen-txsign -k wd_EDBC983A[102].keys tx_1EDCBA[6.6].raw
+		$ mmgen-txsign -k wd_EDBC983A[102].keys tx_FEDCBA[6.6].raw
 		...
-		Signed transaction written to file 'tx_ABCDEF[0.1].sig'
+		Signed transaction written to file 'tx_FEDCBA[6.6].sig'
 
 Note that 'mmgen-pywallet's output is just a flat list of keys.  So if you have
 several Bitcoin wallets with balances, you can just concatenate these lists into
@@ -265,23 +266,21 @@ needed.  Instead, you'll sign transactions by listing an MMGen seed source
 (wallet, mnemonic or seed file) on the command line after the transaction,
 and the required keys will be generated on the fly, as in this example:
 
-		$ mmgen-txsign tx_9D2C3A[1.23].raw B73B58EA-125FB230[256,3].mmdat
-		...
-		Signed transaction written to file 'tx_9D2C3A[1.23].sig'
+		$ mmgen-txsign tx_ABCDE[1.2345].raw 1234567A-BCDEF123[256,3].mmdat
 
 Transactions may contain a mixture of MMGen and non-MMGen inputs, as well as
-inputs with more than one MMGen Seed ID.  Just provide a seed source for each
-MMGen input on the command line, as in this example:
+inputs with more than one MMGen Seed ID.  Just list a seed source for each
+MMGen input on the command line after the transaction, as in this example:
 
 		$ mmgen-txsign -k key_list my_tx.raw a.mmdat b.mmwords c.mmseed
 
 #### <a name=07>Send a transaction (online computer):</a>
 
 Now you're ready for the final step: broadcasting the transaction to the
-network.  Copy the 'tx_*.sig' file to your online computer, start bitcoind and
-issue the command:
+network.  Copy just-created signed transaction file to your online computer,
+start bitcoind and issue the command:
 
-		$ mmgen-txsend tx_1EDCBA[6.6].sig
+		$ mmgen-txsend tx_FEDCBA[6.6].sig
 
 Like all MMGen commands, 'mmgen-txsend' is interactive, so you'll be prompted
 before the transaction is actually sent.
