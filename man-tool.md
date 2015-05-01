@@ -78,4 +78,4 @@
 	  Type 'mmgen-tool usage <command> for usage information on a particular
 	  command
 
-	  MMGEN v0.8.1rc1                May 2015                        MMGEN-TOOL(1)
+	  MMGEN v0.8.1                   May 2015                        MMGEN-TOOL(1)
