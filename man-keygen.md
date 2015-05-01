@@ -1,0 +1,55 @@
+	  MMGEN-KEYGEN:  Generate a range or list of keys from an MMGen wallet,
+	                  mnemonic, seed or password
+	  USAGE:         mmgen-keygen [opts] [infile] <address range or list>
+	  OPTIONS:
+	    -h, --help            Print this help message.
+	    -A, --no-addresses    Print only secret keys, no addresses.
+	    -c, --print-checksum  Print address list checksum and exit.
+	    -d, --outdir       d  Output files to directory 'd' instead of working dir.
+	    -e, --echo-passphrase Echo passphrase or mnemonic to screen upon entry.
+	    -i, --in-fmt       f  Input is from wallet format 'f' (see FMT CODES below).
+	    -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
+	                          'f' at offset 'o' (comma-separated).
+	    -O, --old-incog-fmt   Specify old-format incognito input.
+	    -K, --no-keyconv      Force use of internal libraries for address genera-
+	                          tion, even if 'keyconv' is available.
+	    -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
+	                          is required only for brainwallet and incognito inputs
+	                          with non-standard (< 256-bit) seed lengths.
+	    -p, --hash-preset  p  Use the scrypt hash parameters defined by preset 'p'
+	                          for password hashing (default: '3').
+	    -z, --show-hash-presets Show information on available hash presets.
+	    -P, --passwd-file  f  Get wallet passphrase from file 'f'.
+	    -q, --quiet           Produce quieter output; suppress some warnings.
+	    -S, --stdout          Print keys to stdout.
+	    -v, --verbose         Produce more verbose output.
+	    -x, --b16             Print secret keys in hexadecimal too.
+
+	  Addresses are given in a comma-separated list.  Hyphen-separated ranges are
+	  also allowed.
+
+	  By default, both addresses and secret keys are generated.
+
+	  For passphrases all combinations of whitespace are equal and leading and
+	  trailing space is ignored.  This permits reading passphrase or brainwallet
+	  data from a multi-line file with free spacing and indentation.
+
+	  BRAINWALLET NOTE:
+
+	  To thwart dictionary attacks, it's recommended to use a strong hash preset
+	  with brainwallets.  For a brainwallet passphrase to generate the correct
+	  seed, the same seed length and hash preset parameters must always be used.
+
+	  FMT CODES:
+	    Format             Valid codes
+	    ------             -----------
+	    Brainwallet        mmbrain,brainwallet,brain,bw,b
+	    IncogWallet        mmincog,incog,icg,i
+	    IncogWalletHex     mmincox,incox,incog_hex,xincog,ix,xi
+	    IncogWalletHidden  incog_hidden,hincog,ih,hi
+	    Mnemonic           mmwords,words,mnemonic,mnem,mn,m
+	    SeedFile           mmseed,seed,s
+	    Wallet             wallet,w
+
+
+	  MMGEN v0.8.1rc1                May 2015                      MMGEN-KEYGEN(1)

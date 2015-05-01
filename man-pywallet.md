@@ -11,4 +11,4 @@
 	    -P, --passwd-file   f  Get passphrase from file 'f'
 	    -S, --stdout           Dump to stdout rather than file
 
-	  MMGEN v0.7.9                   January 2015                MMGEN-PYWALLET(1)
+	  MMGEN v0.8.1rc1                May 2015                    MMGEN-PYWALLET(1)

@@ -53,6 +53,8 @@
 	        * The encrypted file is indistinguishable from random data
 
 	    MMGen-specific operations:
+	    add_label          - add descriptive label for MMGen address in tracking wallet
+	    remove_label       - remove descriptive label from MMGen address in tracking wallet
 	    addrfile_chksum    - compute checksum for MMGen address file
 	    keyaddrfile_chksum - compute checksum for MMGen key-address file
 	    find_incog_data    - Use an Incog ID to find hidden incognito wallet data
@@ -76,4 +78,4 @@
 	  Type 'mmgen-tool usage <command> for usage information on a particular
 	  command
 
-	  MMGEN v0.7.9                   January 2015                    MMGEN-TOOL(1)
+	  MMGEN v0.8.1rc1                May 2015                        MMGEN-TOOL(1)

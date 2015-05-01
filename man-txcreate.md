@@ -15,7 +15,7 @@
 	  via an interactive menu.
 
 	  Ages of transactions are approximate based on an average block creation
-	  interval of 8.5 minutes.
+	  interval of 9 minutes.
 
 	  Addresses on the command line can be Bitcoin addresses or MMGen addresses
 	  of the form <seed ID>:<number>.
@@ -23,4 +23,4 @@
 	  To send all inputs (minus TX fee) to a single output, specify one address
 	  with no amount on the command line.
 
-	  MMGEN v0.7.9                   January 2015                MMGEN-TXCREATE(1)
+	  MMGEN v0.8.1rc1                May 2015                    MMGEN-TXCREATE(1)

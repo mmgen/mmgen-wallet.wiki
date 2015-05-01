@@ -524,13 +524,10 @@ real offset.
 Hidden incog wallets are nearly as convenient to use as ordinary ones.
 Generating ten addresses with your hidden incog data is as easy as this:
 
-		$ mmgen-addrgen -G random.dat,123456789,256 101-110
+		$ mmgen-addrgen -H random.dat,123456789 101-110
 
 Transaction signing uses the same syntax:
 
-		$ mmgen-txsign -G random.dat,123456789,256 tx_ABCDEE[0.1].raw
+		$ mmgen-txsign -H random.dat,123456789 tx_ABCDEF[0.1].raw
 		...
-		Signed transaction written to file 'tx_ABCDEE[0.1].sig'
-
-Note that the seed length parameter here will always be '256' unless you're
-using a non-default seed length.
+		Signed transaction written to file 'tx_ABCDEF[0.1].sig'
