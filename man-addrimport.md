@@ -3,6 +3,7 @@
 	  USAGE:             mmgen-addrimport [opts] [mmgen address file]
 	  OPTIONS:
 	    -h, --help         Print this help message
+	    -b, --batch        Batch mode.  Import all addresses in one RPC call
 	    -l, --addrlist     Address source is a flat list of addresses
 	    -k, --keyaddr-file Address source is a key-address file
 	    -q, --quiet        Suppress warnings
@@ -13,4 +14,4 @@
 	  This command can also be used to update the comment fields of addresses already
 	  in the tracking wallet.
 
-	  MMGEN v0.8.1                   May 2015                  MMGEN-ADDRIMPORT(1)
+	  MMGEN v0.8.3                   February 2016             MMGEN-ADDRIMPORT(1)

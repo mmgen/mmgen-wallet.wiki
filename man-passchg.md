@@ -40,5 +40,4 @@
 	    SeedFile           mmseed,seed,s
 	    Wallet             wallet,w
 
-
-	  MMGEN v0.8.1                   May 2015                     MMGEN-PASSCHG(1)
+	  MMGEN v0.8.3                   February 2016                MMGEN-PASSCHG(1)

@@ -3,6 +3,7 @@
 	  OPTIONS:
 	    -d, --outdir        d Specify an alternate directory 'd' for output
 	    -h, --help            Print this help message
+	    -P, --passwd-file  f  Get passphrase from file 'f'.
 	    -q, --quiet           Produce quieter output
 	    -r, --usr-randchars n Get 'n' characters of additional randomness from
 	                          user (min=10, max=80)
@@ -53,8 +54,8 @@
 	        * The encrypted file is indistinguishable from random data
 
 	    MMGen-specific operations:
-	    add_label          - add descriptive label for MMGen address in tracking wallet
-	    remove_label       - remove descriptive label from MMGen address in tracking wallet
+	    add_label    - add descriptive label for MMGen address in tracking wallet
+	    remove_label - remove descriptive label for MMGen address in tracking wallet
 	    addrfile_chksum    - compute checksum for MMGen address file
 	    keyaddrfile_chksum - compute checksum for MMGen key-address file
 	    find_incog_data    - Use an Incog ID to find hidden incognito wallet data
@@ -62,7 +63,7 @@
 	    id8          - generate 8-character MMGen ID for a file (or stdin)
 	    str2id6      - generate 6-character MMGen ID for a string, ignoring spaces
 
-	    Mnemonic operations (choose "electrum" (default), "tirosh" or "all"
+	    Mnemonic operations (choose 'electrum' (default), 'tirosh' or 'all'
 	    wordlists):
 	    mn_rand128   - generate random 128-bit mnemonic
 	    mn_rand192   - generate random 192-bit mnemonic
@@ -78,4 +79,4 @@
 	  Type 'mmgen-tool usage <command> for usage information on a particular
 	  command
 
-	  MMGEN v0.8.1                   May 2015                        MMGEN-TOOL(1)
+	  MMGEN v0.8.3                   February 2016                   MMGEN-TOOL(1)
