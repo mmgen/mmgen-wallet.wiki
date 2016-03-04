@@ -2,11 +2,11 @@
 
 Install the pip Python installer:
 
-		$ sudo apt-get install python-pip python-dev
+		$ sudo apt-get install python-pip python-dev libssl-dev
 
 Install required Python modules:
 
-		$ sudo pip install ecdsa scrypt pycrypto bitcoin-python
+		$ sudo pip install ecdsa scrypt pycrypto
 
 Install the pexpect Python module:
 
