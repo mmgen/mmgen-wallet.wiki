@@ -31,4 +31,4 @@
 	  To send the value of all inputs (minus TX fee) to a single output, specify
 	  one address with no amount on the command line.
 
-	  MMGEN v0.8.5                   July 2016                   MMGEN-TXCREATE(1)
+	  MMGEN v0.8.5                   August 2016                 MMGEN-TXCREATE(1)
