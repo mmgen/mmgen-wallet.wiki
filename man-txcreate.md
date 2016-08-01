@@ -2,25 +2,33 @@
 	  USAGE:           mmgen-txcreate [opts]  <addr,amt> ... [change addr] [addr file] ...
 	  OPTIONS:
 	    -h, --help            Print this help message
+	    -a, --tx-fee-adj    f Adjust transaction fee by factor 'f' (see below)
 	    -c, --comment-file  f Source the transaction's comment from file 'f'
+	    -C, --tx-confs      c Desired number of confirmations (default: 3)
 	    -d, --outdir        d Specify an alternate directory 'd' for output
 	    -e, --echo-passphrase Print passphrase to screen when typing it
-	    -f, --tx-fee        f Transaction fee (default: 0.00005 BTC)
+	    -f, --tx-fee        f Transaction fee (default: 0.0003 BTC (but see below))
 	    -i, --info            Display unspent outputs and exit
-	    -q, --quiet           Suppress warnings; overwrite files without
-	                          prompting
+	    -q, --quiet           Suppress warnings; overwrite files without prompting
 	    -v, --verbose         Produce more verbose output
 
 	  Transaction inputs are chosen from a list of the user's unpent outputs
 	  via an interactive menu.
 
-	  Ages of transactions are approximate based on an average block creation
+	  If the transaction fee is not specified by the user, it will be calculated
+	  using bitcoind's "estimatefee" function for the default (or user-specified)
+	  number of confirmations.  If "estimatefee" fails, the global default fee of
+	  0.0003 BTC will be used.
+
+	  Dynamic fees will be multiplied by the value of '--tx-fee-adj', if specified.
+
+	  Ages of transactions are approximate based on an average block discovery
 	  interval of 9 minutes.
 
-	  Addresses on the command line can be Bitcoin addresses or MMGen addresses
-	  of the form <seed ID>:<number>.
+	  All addresses on the command line can be either Bitcoin addresses or MMGen
+	  addresses of the form <seed ID>:<index>.
 
-	  To send all inputs (minus TX fee) to a single output, specify one address
-	  with no amount on the command line.
+	  To send the value of all inputs (minus TX fee) to a single output, specify
+	  one address with no amount on the command line.
 
-	  MMGEN v0.8.3                   February 2016               MMGEN-TXCREATE(1)
+	  MMGEN v0.8.5                   July 2016                   MMGEN-TXCREATE(1)

@@ -41,14 +41,14 @@
 	  seed, the same seed length and hash preset parameters must always be used.
 
 	  FMT CODES:
-	    Format             Valid codes
-	    ------             -----------
-	    Brainwallet        mmbrain,brainwallet,brain,bw,b
-	    IncogWallet        mmincog,incog,icg,i
-	    IncogWalletHex     mmincox,incox,incog_hex,xincog,ix,xi
-	    IncogWalletHidden  incog_hidden,hincog,ih,hi
-	    Mnemonic           mmwords,words,mnemonic,mnem,mn,m
-	    SeedFile           mmseed,seed,s
-	    Wallet             wallet,w
+	    Format             FileExt   Valid codes
+	    ------             -------   -----------
+	    Brainwallet        .mmbrain  mmbrain,brainwallet,brain,bw,b
+	    IncogWallet        .mmincog  mmincog,incog,icg,i
+	    IncogWalletHex     .mmincox  mmincox,incox,incog_hex,xincog,ix,xi
+	    IncogWalletHidden  None      incog_hidden,hincog,ih,hi
+	    Mnemonic           .mmwords  mmwords,words,mnemonic,mnem,mn,m
+	    SeedFile           .mmseed   mmseed,seed,s
+	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.8.3                   February 2016                 MMGEN-KEYGEN(1)
+	  MMGEN v0.8.5                   July 2016                     MMGEN-KEYGEN(1)

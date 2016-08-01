@@ -3,9 +3,7 @@
 	  OPTIONS:
 	    -h, --help            Print this help message.
 	    -b, --brain-params l,p Use seed length 'l' and hash preset 'p' for brain-
-	                          wallet input.  Required only if these parameters dif-
-	                          fer from those of an incognito wallet also being used
-	                          as a seed source.
+	                          wallet input.
 	    -d, --outdir       d  Specify an alternate directory 'd' for output.
 	    -D, --tx-id           Display transaction ID and exit.
 	    -e, --echo-passphrase Print passphrase to screen when typing it.
@@ -34,7 +32,6 @@
 	    -I, --info            Display information about the transaction and exit.
 	    -t, --terse-info      Like '--info', but produce more concise output.
 	    -v, --verbose         Produce more verbose output
-	    -w, --use-wallet-dat  Get keys from a running bitcoind
 
 	  Transactions with either MMGen or non-MMGen input addresses may be signed.
 	  For non-MMGen inputs, the bitcoind wallet.dat is used as the key source.
@@ -62,14 +59,14 @@
 	     brainwallet: '.mmbrain'
 
 	  FMT CODES:
-	    Format             Valid codes
-	    ------             -----------
-	    Brainwallet        mmbrain,brainwallet,brain,bw,b
-	    IncogWallet        mmincog,incog,icg,i
-	    IncogWalletHex     mmincox,incox,incog_hex,xincog,ix,xi
-	    IncogWalletHidden  incog_hidden,hincog,ih,hi
-	    Mnemonic           mmwords,words,mnemonic,mnem,mn,m
-	    SeedFile           mmseed,seed,s
-	    Wallet             wallet,w
+	    Format             FileExt   Valid codes
+	    ------             -------   -----------
+	    Brainwallet        .mmbrain  mmbrain,brainwallet,brain,bw,b
+	    IncogWallet        .mmincog  mmincog,incog,icg,i
+	    IncogWalletHex     .mmincox  mmincox,incox,incog_hex,xincog,ix,xi
+	    IncogWalletHidden  None      incog_hidden,hincog,ih,hi
+	    Mnemonic           .mmwords  mmwords,words,mnemonic,mnem,mn,m
+	    SeedFile           .mmseed   mmseed,seed,s
+	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.8.3                   February 2016                 MMGEN-TXSIGN(1)
+	  MMGEN v0.8.5                   July 2016                     MMGEN-TXSIGN(1)

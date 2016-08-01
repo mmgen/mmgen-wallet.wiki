@@ -14,4 +14,4 @@
 	  This command can also be used to update the comment fields of addresses already
 	  in the tracking wallet.
 
-	  MMGEN v0.8.3                   February 2016             MMGEN-ADDRIMPORT(1)
+	  MMGEN v0.8.5                   July 2016                 MMGEN-ADDRIMPORT(1)

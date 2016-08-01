@@ -23,10 +23,11 @@
 	    wif2hex      - convert a private key from WIF to hex format
 
 	    Wallet/TX operations (bitcoind must be running):
-	    getbalance    - like 'bitcoind getbalance' but shows confirmed/unconfirmed,
+	    getbalance    - like 'bitcoin-cli getbalance' but shows confirmed/unconfirmed,
 	                    spendable/unspendable balances for individual MMGen wallets
 	    listaddresses - list MMGen addresses and their balances
 	    txview        - show raw/signed MMGen transaction in human-readable form
+	    twview        - view tracking wallet
 
 	    General utilities:
 	    hexdump      - encode data into formatted hexadecimal form (file or stdin)
@@ -76,7 +77,6 @@
 	    IMPORTANT NOTE: Though MMGen mnemonics use the Electrum wordlist, they're
 	    computed using a different algorithm and are NOT Electrum-compatible!
 
-	  Type 'mmgen-tool usage <command> for usage information on a particular
-	  command
+	  Type 'mmgen-tool help <command> for help on a particular command
 
-	  MMGEN v0.8.3                   February 2016                   MMGEN-TOOL(1)
+	  MMGEN v0.8.5                   July 2016                       MMGEN-TOOL(1)
