@@ -9,13 +9,13 @@ been spent to your MMGen wallet.
 Make a plain list of the addresses, one address per line, and import the list
 into the tracking wallet:
 
-		$ mmgen-addrimport --rescan --batch -l my_existing_addrs
+		$ mmgen-addrimport --rescan -l my_existing_addrs
 
 NOTE: The '--rescan' option forces a rescan of the entire block chain, which is
-required for all addresses with existing balances.  Though the '--batch' option
-helps speed things up greatly, the rescanning process is still very slow.  This
-is why you should always import new addresses into the tracking wallet
-*before* spending into them, whenever possible.
+required for all addresses with existing balances.  The rescanning process is
+very slow, and Bitcoin Core unfortunately doesn't support rescanning in batch
+mode.  This is why you should always import new addresses into the tracking
+wallet *before* spending into them, whenever possible.
 
 #### Create a keylist file for signing transactions (online computer):
 
@@ -36,9 +36,9 @@ Therefore, it should be backed up to a safe location—to a USB stick, say, or
 your offline computer.  After backing up, securely delete all copies of the list
 on your online computer using a utility such as 'wipe'.
 
-If the address(es) in question came from another source, you may create your own
-'my_secret.keys' (or whatever) file in a plain text editor and list the
-corresponding keys in this file in WIF format, one key per line.
+You may also create your own 'my_secret.keys' (or whatever you choose to call
+it) file in a plain text editor.  In it, just list the WIF-format keys
+corresponding to the addresses you've imported, one key per line.
 
 #### Sign a transaction using the keylist (offline computer):
 
