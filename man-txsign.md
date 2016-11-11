@@ -18,8 +18,8 @@
 	                          for password hashing (default: '3').
 	    -z, --show-hash-presets Show information on available hash presets.
 	    -k, --keys-from-file f Provide additional keys for non-MMGen addresses
-	    -K, --no-keyconv      Force use of internal libraries for address gener-
-	                          ation, even if 'keyconv' is available.
+	    -K, --key-generator m Use method 'm' for public key generation.
+	                          Options: 1:python-ecdsa 2:keyconv 3:secp256k1 (default: 3)
 	    -M, --mmgen-keys-from-file f Provide keys for MMGen addresses in a key-
 	                          address file (output of 'mmgen-keygen'). Permits
 	                          online signing without an MMGen seed source.
@@ -69,4 +69,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.8.5                   August 2016                   MMGEN-TXSIGN(1)
+	  MMGEN v0.8.7                   November 2016                 MMGEN-TXSIGN(1)

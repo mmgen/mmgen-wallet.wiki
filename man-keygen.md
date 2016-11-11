@@ -11,8 +11,8 @@
 	    -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
 	                          'f' at offset 'o' (comma-separated).
 	    -O, --old-incog-fmt   Specify old-format incognito input.
-	    -K, --no-keyconv      Force use of internal libraries for address genera-
-	                          tion, even if 'keyconv' is available.
+	    -K, --key-generator m Use method 'm' for public key generation.
+	                          Options: 1:python-ecdsa 2:keyconv 3:secp256k1 (default: 3)
 	    -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
 	                          is required only for brainwallet and incognito inputs
 	                          with non-standard (< 256-bit) seed lengths.
@@ -51,4 +51,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.8.5                   August 2016                   MMGEN-KEYGEN(1)
+	  MMGEN v0.8.7                   November 2016                 MMGEN-KEYGEN(1)

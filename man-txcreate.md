@@ -6,8 +6,9 @@
 	    -c, --comment-file  f Source the transaction's comment from file 'f'
 	    -C, --tx-confs      c Desired number of confirmations (default: 3)
 	    -d, --outdir        d Specify an alternate directory 'd' for output
-	    -e, --echo-passphrase Print passphrase to screen when typing it
+	    -e, --clear-screen    Clear screen before displaying unspent outputs
 	    -f, --tx-fee        f Transaction fee (default: 0.0003 BTC (but see below))
+	    -m, --minconf       n Minimum number of confirmations required to spend outputs (default: 1)
 	    -i, --info            Display unspent outputs and exit
 	    -q, --quiet           Suppress warnings; overwrite files without prompting
 	    -v, --verbose         Produce more verbose output
@@ -31,4 +32,4 @@
 	  To send the value of all inputs (minus TX fee) to a single output, specify
 	  one address with no amount on the command line.
 
-	  MMGEN v0.8.5                   August 2016                 MMGEN-TXCREATE(1)
+	  MMGEN v0.8.7                   November 2016               MMGEN-TXCREATE(1)
