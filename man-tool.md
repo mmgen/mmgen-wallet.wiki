@@ -7,6 +7,7 @@
 	    -q, --quiet           Produce quieter output
 	    -r, --usr-randchars n Get 'n' characters of additional randomness from
 	                          user (min=10, max=80)
+	        --testnet         Use Bitcoin testnet instead of mainnet
 	    -v, --verbose         Produce more verbose output
 
 	  COMMANDS:
@@ -79,4 +80,4 @@
 
 	  Type 'mmgen-tool help <command> for help on a particular command
 
-	  MMGEN v0.8.7                   November 2016                   MMGEN-TOOL(1)
+	  MMGEN v0.8.7a                  November 2016                   MMGEN-TOOL(1)

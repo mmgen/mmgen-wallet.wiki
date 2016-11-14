@@ -10,10 +10,11 @@
 	    -r, --rescan       Rescan the blockchain.  Required if address to import is
 	                       on the blockchain and has a balance.  Rescanning is slow.
 	    -t, --test         Simulate operation; don't actually import addresses
+	        --testnet      Use Bitcoin testnet instead of mainnet
 
 	  This command can also be used to update the comment fields of addresses already
 	  in the tracking wallet.
 
 	  The --batch option cannot be used with the --rescan option.
 
-	  MMGEN v0.8.7                   November 2016             MMGEN-ADDRIMPORT(1)
+	  MMGEN v0.8.7a                  November 2016             MMGEN-ADDRIMPORT(1)

@@ -3,14 +3,15 @@
 	  OPTIONS:
 	    -h, --help            Print this help message
 	    -a, --tx-fee-adj    f Adjust transaction fee by factor 'f' (see below)
+	    -B, --no-blank        Don't blank screen before displaying unspent outputs
 	    -c, --comment-file  f Source the transaction's comment from file 'f'
 	    -C, --tx-confs      c Desired number of confirmations (default: 3)
 	    -d, --outdir        d Specify an alternate directory 'd' for output
-	    -e, --clear-screen    Clear screen before displaying unspent outputs
 	    -f, --tx-fee        f Transaction fee (default: 0.0003 BTC (but see below))
 	    -m, --minconf       n Minimum number of confirmations required to spend outputs (default: 1)
 	    -i, --info            Display unspent outputs and exit
 	    -q, --quiet           Suppress warnings; overwrite files without prompting
+	        --testnet         Create transaction for Bitcoin testnet instead of mainnet
 	    -v, --verbose         Produce more verbose output
 
 	  Transaction inputs are chosen from a list of the user's unpent outputs
@@ -32,4 +33,4 @@
 	  To send the value of all inputs (minus TX fee) to a single output, specify
 	  one address with no amount on the command line.
 
-	  MMGEN v0.8.7                   November 2016               MMGEN-TXCREATE(1)
+	  MMGEN v0.8.7a                  November 2016               MMGEN-TXCREATE(1)

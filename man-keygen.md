@@ -22,6 +22,7 @@
 	    -P, --passwd-file  f  Get wallet passphrase from file 'f'.
 	    -q, --quiet           Produce quieter output; suppress some warnings.
 	    -S, --stdout          Print keys to stdout.
+	        --testnet         Generate testnet keys/addresses instead of mainnet ones
 	    -v, --verbose         Produce more verbose output.
 	    -x, --b16             Print secret keys in hexadecimal too.
 
@@ -51,4 +52,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.8.7                   November 2016                 MMGEN-KEYGEN(1)
+	  MMGEN v0.8.7a                  November 2016                 MMGEN-KEYGEN(1)

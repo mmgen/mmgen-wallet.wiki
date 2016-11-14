@@ -21,6 +21,7 @@
 	    -P, --passwd-file  f  Get wallet passphrase from file 'f'.
 	    -q, --quiet           Produce quieter output; suppress some warnings.
 	    -S, --stdout          Print addresses to stdout.
+	        --testnet         Generate testnet keys/addresses instead of mainnet ones
 	    -v, --verbose         Produce more verbose output.
 
 	  Addresses are given in a comma-separated list.  Hyphen-separated ranges are
@@ -50,4 +51,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.8.7                   November 2016                MMGEN-ADDRGEN(1)
+	  MMGEN v0.8.7a                  November 2016                MMGEN-ADDRGEN(1)

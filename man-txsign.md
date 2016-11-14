@@ -31,6 +31,7 @@
 	                          prompting
 	    -I, --info            Display information about the transaction and exit.
 	    -t, --terse-info      Like '--info', but produce more concise output.
+	        --testnet         Transaction is for Bitcoin testnet rather than mainnet
 	    -v, --verbose         Produce more verbose output
 
 	  Transactions with either MMGen or non-MMGen input addresses may be signed.
@@ -69,4 +70,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.8.7                   November 2016                 MMGEN-TXSIGN(1)
+	  MMGEN v0.8.7a                  November 2016                 MMGEN-TXSIGN(1)
