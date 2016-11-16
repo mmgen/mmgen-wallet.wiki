@@ -20,7 +20,9 @@ Install the secp256k1 library:
 Install MMGen:
 
 		$ git clone https://github.com/mmgen/mmgen.git
-		$ cd mmgen; sudo ./setup.py install
+		$ cd mmgen
+		$ git checkout -b stable stable_linux
+		$ sudo ./setup.py install
 
 Install vanitygen (optional):
 
