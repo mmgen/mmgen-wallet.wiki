@@ -1,27 +1,27 @@
 	  MMGEN-WALLETGEN:  Generate an MMGen wallet from a random seed
 	  USAGE:            mmgen-walletgen [opts]
 	  OPTIONS:
-	    -h, --help            Print this help message.
-	    -d, --outdir       d  Output files to directory 'd' instead of working dir.
-	    -e, --echo-passphrase Echo passphrases and other user input to screen.
-	    -o, --out-fmt      f  Output to wallet format 'f' (see FMT CODES below).
-	    -J, --hidden-incog-output-params f,o  Write hidden incognito data to file
-	                          'f' at offset 'o' (comma-separated).  If file 'f'
-	                          doesn't exist, it will be created and filled with
-	                          random data.
+	    -h, --help            Print this help message
+	        --longhelp        Print help message for long options (common options)
+	    -d, --outdir       d  Output files to directory 'd' instead of working dir
+	    -e, --echo-passphrase Echo passphrases and other user input to screen
+	    -o, --out-fmt      f  Output to wallet format 'f' (see FMT CODES below)
+	    -J, --hidden-incog-output-params f,o  Write hidden incognito data to file 'f'
+	                          at offset 'o' (comma-separated).  File 'f' will be cre-
+	                          ated and filled with random data if it doesn't exist.
 	    -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
 	                          is required only for brainwallet and incognito inputs
 	                          with non-standard (< 256-bit) seed lengths.
-	    -L, --label        l  Specify a label 'l' for output wallet.
+	    -L, --label        l  Specify a label 'l' for output wallet
 	    -p, --hash-preset  p  Use the scrypt hash parameters defined by preset 'p'
-	                          for password hashing (default: '3').
-	    -z, --show-hash-presets Show information on available hash presets.
-	    -P, --passwd-file  f  Get wallet passphrase from file 'f'.
-	    -q, --quiet           Produce quieter output; suppress some warnings.
+	                          for password hashing (default: '3')
+	    -z, --show-hash-presets Show information on available hash presets
+	    -P, --passwd-file  f  Get wallet passphrase from file 'f'
+	    -q, --quiet           Produce quieter output; suppress some warnings
 	    -r, --usr-randchars n Get 'n' characters of additional randomness from user
-	                          (min=10, max=80, default=30).
-	    -S, --stdout          Write wallet data to stdout instead of file.
-	    -v, --verbose         Produce more verbose output.
+	                          (min=10, max=80, default=30)
+	    -S, --stdout          Write wallet data to stdout instead of file
+	    -v, --verbose         Produce more verbose output
 
 	  For passphrases all combinations of whitespace are equal and leading and
 	  trailing space is ignored.  This permits reading passphrase or brainwallet

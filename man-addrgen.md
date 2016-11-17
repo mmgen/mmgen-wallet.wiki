@@ -2,27 +2,29 @@
 	                  mnemonic, seed or password
 	  USAGE:          mmgen-addrgen [opts] [infile] <address range or list>
 	  OPTIONS:
-	    -h, --help            Print this help message.
-	    -c, --print-checksum  Print address list checksum and exit.
-	    -d, --outdir       d  Output files to directory 'd' instead of working dir.
-	    -e, --echo-passphrase Echo passphrase or mnemonic to screen upon entry.
-	    -i, --in-fmt       f  Input is from wallet format 'f' (see FMT CODES below).
+	    -h, --help            Print this help message
+	        --longhelp        Print help message for long options (common options)
+	    -c, --print-checksum  Print address list checksum and exit
+	    -d, --outdir       d  Output files to directory 'd' instead of working dir
+	    -e, --echo-passphrase Echo passphrase or mnemonic to screen upon entry
+	    -i, --in-fmt       f  Input is from wallet format 'f' (see FMT CODES below)
 	    -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
-	                          'f' at offset 'o' (comma-separated).
-	    -O, --old-incog-fmt   Specify old-format incognito input.
-	    -K, --key-generator m Use method 'm' for public key generation.
+	                          'f' at offset 'o' (comma-separated)
+	    -O, --old-incog-fmt   Specify old-format incognito input
+	    -K, --key-generator m Use method 'm' for public key generation
 	                          Options: 1:python-ecdsa 2:keyconv 3:secp256k1 (default: 3)
 	    -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
 	                          is required only for brainwallet and incognito inputs
-	                          with non-standard (< 256-bit) seed lengths.
+	                          with non-standard (< 256-bit) seed lengths
 	    -p, --hash-preset  p  Use the scrypt hash parameters defined by preset 'p'
-	                          for password hashing (default: '3').
-	    -z, --show-hash-presets Show information on available hash presets.
-	    -P, --passwd-file  f  Get wallet passphrase from file 'f'.
-	    -q, --quiet           Produce quieter output; suppress some warnings.
-	    -S, --stdout          Print addresses to stdout.
-	        --testnet         Generate testnet keys/addresses instead of mainnet ones
-	    -v, --verbose         Produce more verbose output.
+	                          for password hashing (default: '3')
+	    -z, --show-hash-presets Show information on available hash presets
+	    -P, --passwd-file  f  Get wallet passphrase from file 'f'
+	    -q, --quiet           Produce quieter output; suppress some warnings
+	    -r, --usr-randchars n Get 'n' characters of additional randomness from user
+	                          (min=10, max=80, default=30)
+	    -S, --stdout          Print addresses to stdout
+	    -v, --verbose         Produce more verbose output
 
 	  Addresses are given in a comma-separated list.  Hyphen-separated ranges are
 	  also allowed.

@@ -1,29 +1,30 @@
 	  MMGEN-PASSCHG:  Change the password, hash preset or label of an MMGen wallet
 	  USAGE:          mmgen-passchg [opts] [infile]
 	  OPTIONS:
-	    -h, --help            Print this help message.
-	    -d, --outdir       d  Output files to directory 'd' instead of working dir.
-	    -e, --echo-passphrase Echo passphrases and other user input to screen.
-	    -i, --in-fmt       f  Input from wallet format 'f' (see FMT CODES below).
+	    -h, --help            Print this help message
+	        --longhelp        Print help message for long options (common options)
+	    -d, --outdir       d  Output files to directory 'd' instead of working dir
+	    -e, --echo-passphrase Echo passphrases and other user input to screen
+	    -i, --in-fmt       f  Input from wallet format 'f' (see FMT CODES below)
 	    -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
-	                          'f' at offset 'o' (comma-separated).
-	    -O, --old-incog-fmt   Specify old-format incognito input.
-	    -k, --keep-passphrase Reuse passphrase of input wallet for output wallet.
-	    -K, --keep-hash-preset Reuse hash preset of input wallet for output wallet.
+	                          'f' at offset 'o' (comma-separated)
+	    -O, --old-incog-fmt   Specify old-format incognito input
+	    -k, --keep-passphrase Reuse passphrase of input wallet for output wallet
+	    -K, --keep-hash-preset Reuse hash preset of input wallet for output wallet
 	    -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
 	                          is required only for brainwallet and incognito inputs
 	                          with non-standard (< 256-bit) seed lengths.
-	    -L, --label        l  Specify a label 'l' for output wallet.
-	    -m, --keep-label      Reuse label of input wallet for output wallet.
+	    -L, --label        l  Specify a label 'l' for output wallet
+	    -m, --keep-label      Reuse label of input wallet for output wallet
 	    -p, --hash-preset  p  Use the scrypt hash parameters defined by preset 'p'
-	                          for password hashing (default: '3').
-	    -z, --show-hash-presets Show information on available hash presets.
-	    -P, --passwd-file  f  Get wallet passphrase from file 'f'.
-	    -q, --quiet           Produce quieter output; suppress some warnings.
+	                          for password hashing (default: '3')
+	    -z, --show-hash-presets Show information on available hash presets
+	    -P, --passwd-file  f  Get wallet passphrase from file 'f'
+	    -q, --quiet           Produce quieter output; suppress some warnings
 	    -r, --usr-randchars n Get 'n' characters of additional randomness from user
-	                          (min=10, max=80, default=30).
-	    -S, --stdout          Write wallet data to stdout instead of file.
-	    -v, --verbose         Produce more verbose output.
+	                          (min=10, max=80, default=30)
+	    -S, --stdout          Write wallet data to stdout instead of file
+	    -v, --verbose         Produce more verbose output
 
 	  For passphrases all combinations of whitespace are equal and leading and
 	  trailing space is ignored.  This permits reading passphrase or brainwallet

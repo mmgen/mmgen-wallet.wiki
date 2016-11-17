@@ -1,23 +1,24 @@
 	  MMGEN-WALLETCHK:  Check validity of an MMGen wallet
 	  USAGE:            mmgen-walletchk [opts] [infile]
 	  OPTIONS:
-	    -h, --help            Print this help message.
-	    -e, --echo-passphrase Echo passphrases and other user input to screen.
-	    -i, --in-fmt       f  Input from wallet format 'f' (see FMT CODES below).
+	    -h, --help            Print this help message
+	        --longhelp        Print help message for long options (common options)
+	    -e, --echo-passphrase Echo passphrases and other user input to screen
+	    -i, --in-fmt       f  Input from wallet format 'f' (see FMT CODES below)
 	    -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
-	                          'f' at offset 'o' (comma-separated).
-	    -O, --old-incog-fmt   Specify old-format incognito input.
+	                          'f' at offset 'o' (comma-separated)
+	    -O, --old-incog-fmt   Specify old-format incognito input
 	    -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
 	                          is required only for brainwallet and incognito inputs
 	                          with non-standard (< 256-bit) seed lengths.
 	    -p, --hash-preset  p  Use the scrypt hash parameters defined by preset 'p'
-	                          for password hashing (default: '3').
-	    -z, --show-hash-presets Show information on available hash presets.
-	    -P, --passwd-file  f  Get wallet passphrase from file 'f'.
-	    -q, --quiet           Produce quieter output; suppress some warnings.
+	                          for password hashing (default: '3')
+	    -z, --show-hash-presets Show information on available hash presets
+	    -P, --passwd-file  f  Get wallet passphrase from file 'f'
+	    -q, --quiet           Produce quieter output; suppress some warnings
 	    -r, --usr-randchars n Get 'n' characters of additional randomness from user
-	                          (min=10, max=80, default=30).
-	    -v, --verbose         Produce more verbose output.
+	                          (min=10, max=80, default=30)
+	    -v, --verbose         Produce more verbose output
 
 	  For passphrases all combinations of whitespace are equal and leading and
 	  trailing space is ignored.  This permits reading passphrase or brainwallet

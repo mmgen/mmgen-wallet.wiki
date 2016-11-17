@@ -2,6 +2,7 @@
 	  USAGE:           mmgen-txcreate [opts]  <addr,amt> ... [change addr] [addr file] ...
 	  OPTIONS:
 	    -h, --help            Print this help message
+	        --longhelp        Print help message for long options (common options)
 	    -a, --tx-fee-adj    f Adjust transaction fee by factor 'f' (see below)
 	    -B, --no-blank        Don't blank screen before displaying unspent outputs
 	    -c, --comment-file  f Source the transaction's comment from file 'f'
@@ -11,7 +12,6 @@
 	    -m, --minconf       n Minimum number of confirmations required to spend outputs (default: 1)
 	    -i, --info            Display unspent outputs and exit
 	    -q, --quiet           Suppress warnings; overwrite files without prompting
-	        --testnet         Create transaction for Bitcoin testnet instead of mainnet
 	    -v, --verbose         Produce more verbose output
 
 	  Transaction inputs are chosen from a list of the user's unpent outputs
