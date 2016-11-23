@@ -29,7 +29,7 @@ the entire set of MMGen operations without risking real funds (free testnet
 coins may be obtained at [https://tpfaucet.appspot.com/][2]). To use this
 feature, start bitcoind with the -testnet option and sync the testnet blockchain
 (about 9GB at this time of writing).  To make MMGen use testnet instead of
-mainnet, supply the `--testnet` option as the first argument to all MMGen
+mainnet, supply the `--testnet=1` option as the first argument to all MMGen
 commands you run.  To save typing, the option may also be set in the MMGen
 configuration file.*
 

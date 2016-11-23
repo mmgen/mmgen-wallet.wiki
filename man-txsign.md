@@ -32,32 +32,29 @@
 	    -t, --terse-info      Like '--info', but produce more concise output
 	    -v, --verbose         Produce more verbose output
 
-	  Transactions with either MMGen or non-MMGen input addresses may be signed.
-	  For non-MMGen inputs, the bitcoind wallet.dat is used as the key source.
-	  For MMGen inputs, key data is generated from your seed as with the
-	  mmgen-addrgen and mmgen-keygen utilities.
+	  Transactions may contain both MMGen or non-MMGen input addresses.
 
-	  Data for the --from-<what> options will be taken from a file if a second
-	  file is specified on the command line.  Otherwise, the user will be
-	  prompted to enter the data.
+	  To sign non-MMGen inputs, a bitcoind wallet dump or flat key list is used
+	  as the key source ('--keys-from-file' option).
 
-	  In cases of transactions with mixed MMGen and non-MMGen inputs, non-MMGen
-	  keys must be supplied in a separate file (WIF format, one key per line)
-	  using the '--keys-from-file' option.  Alternatively, one may get keys from
-	  a running bitcoind using the '--force-wallet-dat' option.  First import the
-	  required MMGen keys using 'bitcoind importprivkey'.
+	  To sign MMGen inputs, key data is generated from a seed as with the
+	  mmgen-addrgen and mmgen-keygen commands.  Alternatively, a key-address file
+	  may be used (--mmgen-keys-from-file option).
 
-	  For transaction outputs that are MMGen addresses, MMGen-to-Bitcoin address
-	  mappings are verified.  Therefore, seed material or a key-address file for
-	  these addresses must be supplied on the command line.
+	  Multiple wallets or other seed files can be listed on the command line in
+	  any order.  If the seeds required to sign the transaction's inputs are not
+	  found in these files (or in the default wallet), the user will be prompted
+	  for seed data interactively.
 
-	  Seed data supplied in files must have the following extensions:
-	     wallet:      '.mmdat'
-	     seed:        '.mmseed'
-	     mnemonic:    '.mmwords'
-	     brainwallet: '.mmbrain'
+	  To prevent an attacker from crafting transactions with bogus MMGen-to-Bitcoin
+	  address mappings, all outputs to MMGen addresses are verified with a seed
+	  source.  Therefore, seed files or a key-address file for all MMGen outputs
+	  must also be supplied on the command line if the data can't be found in the
+	  default wallet.
 
-	  FMT CODES:
+	  Seed source files must have the canonical extensions listed in the 'FileExt'
+	  column below:
+
 	    Format             FileExt   Valid codes
 	    ------             -------   -----------
 	    Brainwallet        .mmbrain  mmbrain,brainwallet,brain,bw,b
@@ -68,4 +65,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.8.7a                  November 2016                 MMGEN-TXSIGN(1)
+	  MMGEN v0.8.8                   November 2016                 MMGEN-TXSIGN(1)

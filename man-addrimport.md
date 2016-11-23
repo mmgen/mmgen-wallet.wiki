@@ -15,6 +15,6 @@
 	  This command can also be used to update the comment fields of addresses already
 	  in the tracking wallet.
 
-	  The --batch option cannot be used with the --rescan option.
+	  The --batch and --rescan options cannot be used together.
 
-	  MMGEN v0.8.7a                  November 2016             MMGEN-ADDRIMPORT(1)
+	  MMGEN v0.8.8                   November 2016             MMGEN-ADDRIMPORT(1)

@@ -1,10 +1,11 @@
-	  MMGEN-PASSCHG:  Change the password, hash preset or label of an MMGen wallet
+	  MMGEN-PASSCHG:  Change the passphrase, hash preset or label of an MMGen wallet
 	  USAGE:          mmgen-passchg [opts] [infile]
 	  OPTIONS:
 	    -h, --help            Print this help message
 	        --longhelp        Print help message for long options (common options)
 	    -d, --outdir       d  Output files to directory 'd' instead of working dir
 	    -e, --echo-passphrase Echo passphrases and other user input to screen
+	    -f, --force-update    Force update of wallet even if nothing has changed
 	    -i, --in-fmt       f  Input from wallet format 'f' (see FMT CODES below)
 	    -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
 	                          'f' at offset 'o' (comma-separated)
@@ -41,4 +42,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.8.7a                  November 2016                MMGEN-PASSCHG(1)
+	  MMGEN v0.8.8                   November 2016                MMGEN-PASSCHG(1)

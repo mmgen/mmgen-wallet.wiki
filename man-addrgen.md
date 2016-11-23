@@ -1,6 +1,6 @@
 	  MMGEN-ADDRGEN:  Generate a range or list of addresses from an MMGen wallet,
 	                  mnemonic, seed or password
-	  USAGE:          mmgen-addrgen [opts] [infile] <address range or list>
+	  USAGE:          mmgen-addrgen [opts] [infile] <range or list of address indexes>
 	  OPTIONS:
 	    -h, --help            Print this help message
 	        --longhelp        Print help message for long options (common options)
@@ -26,8 +26,7 @@
 	    -S, --stdout          Print addresses to stdout
 	    -v, --verbose         Produce more verbose output
 
-	  Addresses are given in a comma-separated list.  Hyphen-separated ranges are
-	  also allowed.
+	  Address indexes are given in a comma-separated list and/or hyphen-separated ranges.
 
 	  If available, the external 'keyconv' program will be used for address
 	  generation.
@@ -53,4 +52,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.8.7a                  November 2016                MMGEN-ADDRGEN(1)
+	  MMGEN v0.8.8                   November 2016                MMGEN-ADDRGEN(1)

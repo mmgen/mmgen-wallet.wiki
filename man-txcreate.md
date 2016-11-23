@@ -14,8 +14,8 @@
 	    -q, --quiet           Suppress warnings; overwrite files without prompting
 	    -v, --verbose         Produce more verbose output
 
-	  Transaction inputs are chosen from a list of the user's unpent outputs
-	  via an interactive menu.
+	  The transaction's outputs are specified on the command line, while its inputs
+	  are chosen from a list of the user's unpent outputs via an interactive menu.
 
 	  If the transaction fee is not specified by the user, it will be calculated
 	  using bitcoind's "estimatefee" function for the default (or user-specified)
@@ -33,4 +33,4 @@
 	  To send the value of all inputs (minus TX fee) to a single output, specify
 	  one address with no amount on the command line.
 
-	  MMGEN v0.8.7a                  November 2016               MMGEN-TXCREATE(1)
+	  MMGEN v0.8.8                   November 2016               MMGEN-TXCREATE(1)
