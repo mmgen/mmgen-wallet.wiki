@@ -2,7 +2,6 @@
 * [mmgen-addrimport](man-addrimport)
 * [mmgen-keygen](man-keygen)
 * [mmgen-passchg](man-passchg)
-* [mmgen-pywallet](man-pywallet)
 * [mmgen-tool](man-tool)
 * [mmgen-txcreate](man-txcreate)
 * [mmgen-txsend](man-txsend)
