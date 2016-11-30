@@ -1,7 +1,7 @@
-***Warning: the MMGen installation process on Windows is not for the faint of
-heart, success is not guaranteed and the user experience is less than optimal.
-You're urged to use the prebuilt [MMGenLive][00] USB image instead.  It's now
-the preferred way for all non-Linux users to run MMGen.***
+***Warning: the MMGen installation process on Windows is not easy, and the user
+experience is less than optimal.  You're urged to use the prebuilt
+[MMGenLive][00] USB image instead.  It's now the preferred way for all non-Linux
+users to run MMGen.***
 
 Install MMGen on Windows by completing the following three steps:
 
@@ -10,8 +10,8 @@ Install MMGen on Windows by completing the following three steps:
 >    MMGen itself][02]; and
 > 3. [Install the offline and online bitcoin daemons (bitcoind)][07].
 
-Congratulations, your MMGen installation is now complete!  Now move on to
-[**Getting Started with MMGen**][08].
+Congratulations, your MMGen installation is now complete!  Now you can
+proceed to [**Getting Started with MMGen**][08].
 
 [01]: Install-MinGW-and-MSYS-on-Microsoft-Windows
 [02]: Install-MMGen-and-Its-Dependencies-on-Microsoft-Windows

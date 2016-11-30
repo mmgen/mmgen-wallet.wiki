@@ -1,115 +1,127 @@
-***Warning: the MMGen installation process on Windows is not for the faint of
-heart, success is not guaranteed and the user experience is less than optimal.
-You're urged to use the prebuilt [MMGenLive][20] USB image instead.  It's now
-the preferred way for all non-Linux users to run MMGen.***
+***Warning: the MMGen installation process on Windows is not easy, and the user
+experience is less than optimal.  You're urged to use the prebuilt
+[MMGenLive][20] USB image instead.  It's now the preferred way for all non-Linux
+users to run MMGen.***
 
-##### Note: The following instructions assume you'll be unpacking all archives to `C:\`, the root directory on most Windows installations.  If you choose to unpack to another location, the `cd` commands must be adjusted accordingly.
-
-#### 1. Install the Python interpreter:
+### 1. Install the Python interpreter:
 
 Grab the [Windows 32-bit installer][09] and run it, accepting the defaults.
 Add the Python base and Scripts directories to your [path][08], e.g.
 `C:\Python27;C:\Python27\Scripts`.
 
-#### 2. Build OpenSSL:
+### 1. Create the build directory:
 
-Grab the [latest tarball][06] from the [openssl.org download page][05] and unpack
-it. At the MSYS prompt, run:
+Enter your MSYS environment, create the directory `/c/build` and move to it.
+This is where you'll be unpacking and building archives:
 
-		$ cd /c/openssl-1.0.1g
+		$ mkdir /c/build
+		$ cd /c/build
+
+### 2. Build OpenSSL:
+
+Grab the v1.0.x [tarball][06sc] from openssl.org, unpack and build:
+
+		$ tar.exe -xzf <path to openssl archive>/openssl-1.0.2j.tar.gz
+		$ cd openssl-1.0.2j
 		$ ./config --openssldir=/usr
 		$ make
 		$ make install
 
-#### 3. Build the Scrypt Python module:
+### 3. Build the Scrypt Python module:
 
-Grab the [latest tarball][07] from python.org and unpack it. At the MSYS prompt,
-run:
+The latest scrypt tarball available from [Python][07] at this writing
+(scrypt-0.8.0.tar.gz) has missing files and doesn't build, so unless this has
+been fixed, you must grab the source from the scrypt repository using mercurial
+(you'll have to install mercurial for Windows if it's not installed) and copy it
+to your build directory:
 
-		$ cd /c/scrypt-0.6.1
+		From Windows:
+		> hg clone https://bitbucket.org/mhallin/py-scrypt
+		... copy to c:\build
 
-Open `setup.py` in your text editor and make the following changes:
+		From MSYS:
+		$ cd /c/build/py-script
 
-> Change the line:
+Open the file `setup.py` in your text editor.  Right before the line beginning
+with
 
-			library_dirs = ['c:\OpenSSL-Win32\lib\MinGW']
+		scrypt_module = Extension(
 
-> to read:
+add the following lines (with no indentation):
 
-			library_dirs = ['c:\msys\lib','c:\WINDOWS\system32']
+		library_dirs = ['c:\msys\lib','c:\windows\system32']
+		includes = ['c:\msys\include']
 
-> Change the line:
-
-			includes = ['c:\OpenSSL-Win32\include']
-
-> to read:
-
-			includes = ['c:\msys\include']
-
-Save the file. At the MSYS prompt, run:
+Save `setup.py`, build and install:
 
 		$ python setup.py build --compiler=mingw32
-
-Ignore the warning messages at the end and run:
-
 		$ python setup.py install
 
-#### 4. Install the Pycrypto Python module:
+You can ignore the error messages at the end of the build.
 
-Source code is available from the [Pycrypto home page][00], but it appears to
-build only with MS Visual Studio, not MinGW.  Until this situation is fixed,
-you can install the precompiled binaries available from [Voidspace][01].
-Download and run the [Windows installer][02], accepting the defaults.
+Now, to solve a problem with the interpreter not finding the scrypt extension
+module, we have to do this little workaround:
 
-#### 5. Install the ecdsa Python module:
+		$ cd /c/Python27/lib/site-packages
+		$ unzip scrypt*.egg
 
-Grab the [tarball][03] and unpack it.  At the MSYS prompt, run:
+### 4. Build the pycrypto Python module:
 
-		$ cd /c/ecdsa-0.11
+Download the latest pycrypto [tarball][02sc] from the Python website, unpack and build:
+
+		$ cd /c/build
+		$ tar -xzf <path to pycrypto archive>/pycrypto-2.6.1.tar.gz
+		$ cd pycrypto-2.6.1
+		$ python setup.py build --compiler=mingw32
 		$ python setup.py install
 
-#### 6. Install the bitcoin-python Python module:
+### 5. Install the ecdsa Python module:
 
-Grab the [tarball][04] and unpack it.  At the MSYS prompt, run:
+Grab the latest python-ecdsa [tarball][03sc], unpack and build:
 
-		$ cd /c/bitcoin-python-0.3
-		$ cp -a src/bitcoinrpc /c/Python27/Lib/site-packages
-
-This is a workaround for a dependency issue with the package's setup script.
-If your Python is installed in a different location, you'll have to adjust the
-destination path accordingly.
-
-#### 7. Install the colorama Python module (optional but recommended):
-
-Grab the [tarball][14] and unpack it.  At the MSYS prompt, run:
-
-		$ cd /c/colorama-0.3.3
+		$ cd /c/build
+		$ tar -xzf <path to ecdsa archive>/ecdsa-0.13.tar.gz
+		$ cd ecdsa-0.13
 		$ python setup.py install
 
-#### 8. Install MMGen:
+### 7. Install the colorama Python module (optional but recommended):
 
-Get the [zip archive][10b] from GitHub and unpack it.  At the MSYS prompt, run:
+Grab the colorama [tarball][14sc], unpack and build:
 
-		$ cd /c/mmgen-stable_mswin
+		$ cd /c/build
+		$ tar -xzf <path to colorama archive>/colorama-0.3.7.tar.gz
+		$ cd /c/colorama-0.3.7
+		$ python setup.py install
+
+### 8. Install MMGen:
+
+Get the [zip archive][10b] from GitHub, unpack and install:
+
+		$ cd /c/build
+		$ unzip.exe <path to mmgen archive>/stable_mswin.zip
+		$ cd mmgen-stable_mswin
 		$ sudo ./setup.py install
 
-Type:
+If you wish, you may run the MMGen test suite to make sure everything's working:
 
-		$ echo $PATH
-
-The `C:\Python27;C:\Python27\Scripts` you added to your path in Step 1 of this
-page should be included in your PATH variable.  If not, then exit MSYS and open
-a new MSYS window to update your path.
+		$ test/test.py
 
 [00]: https://www.dlitz.net/software/pycrypto/
 [01]: http://www.voidspace.org.uk/python/modules.shtml#pycrypto
-[02]: http://www.voidspace.org.uk/downloads/pycrypto26/pycrypto-2.6.win32-py2.7.exe)
+[02x]: http://www.voidspace.org.uk/downloads/pycrypto26/pycrypto-2.6.win32-py2.7.exe)
+[02]: https://pypi.python.org/pypi/pycrypto
+[02sc]: https://pypi.python.org/packages/60/db/645aa9af249f059cc3a368b118de33889219e0362141e75d4eaf6f80f163/pycrypto-2.6.1.tar.gz#md5=55a61a054aa66812daf5161a0d5d7eda
 [03]: https://pypi.python.org/pypi/ecdsa
+[03sc]: https://pypi.python.org/packages/f9/e5/99ebb176e47f150ac115ffeda5fedb6a3dbb3c00c74a59fd84ddf12f5857/ecdsa-0.13.tar.gz#md5=1f60eda9cb5c46722856db41a3ae6670
 [04]: https://pypi.python.org/pypi/bitcoin-python/0.3
-[09]: https://www.python.org/ftp/python/2.7.6/python-2.7.6.msi
+[09]: https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi
 [08]: Editing-the-user-path-in-Windows
 [07]: https://pypi.python.org/pypi/scrypt/
-[06]: http://www.openssl.org/source/openssl-1.0.1g.tar.gz
+[07exe]: https://pypi.python.org/packages/b7/4b/b11eac2aa846231ade35f323e7ad5c98f3c5f77c3b6b2ca33e24afe9518c/scrypt-0.8.0.win32-py2.7.exe#md5=db04ef2223c0594e4429698744690d99
+[07exe64]: https://pypi.python.org/packages/3e/b8/e09f4f557ce21459a691d8bf3072affac31379941586229f857788b2034a/scrypt-0.8.0.win-amd64-py2.7.exe#md5=f5faeecfcd9be3412a6d10ec2e5a373b
+[07sc]: https://pypi.python.org/packages/af/82/44b030646b9de44ba5a5c7e87b0419a4d44318ba18468f5292b9c16737ac/scrypt-0.8.0.tar.gz#md5=0704e59cc3afb3845c27bb3827baeea9
+[06sc]: https://www.openssl.org/source/openssl-1.0.2j.tar.gz
+[06x]: https://www.openssl.org/source/openssl-1.1.0c.tar.gz
 [05]: http://www.openssl.org/source/
 [10]: https://github.com/mmgen/mmgen/archive/master.zip
 [10b]: https://github.com/mmgen/mmgen/archive/stable_mswin.zip
@@ -117,4 +129,5 @@ a new MSYS window to update your path.
 [12]: http://www.openssl.org/related/binaries.html
 [13]: Getting-Started-with-MMGen
 [14]: https://pypi.python.org/pypi/colorama
+[14sc]: https://pypi.python.org/packages/f0/d0/21c6449df0ca9da74859edc40208b3a57df9aca7323118c913e58d442030/colorama-0.3.7.tar.gz#md5=349d2b02618d3d39e5c6aede36fe3c1a
 [20]: https://github.com/mmgen/MMGenLive

@@ -1,5 +1,6 @@
-> 1. Right-click on your "My Computer" icon and select "Properties".
-> 2. Click on the "Advanced" tab, then on the "Environment Variables" button.
+> 1. Right-click (Windows XP) or double-click (Windows 7) on the “My Computer”
+>    icon and select “Properties” or “System Properties”.
+> 2. Click on the “Advanced” tab, then on the “Environment Variables” button.
 > 3. A dialogue window will pop up.  Edit the path variable in the **top** text
 >    box, adding your entry (`c:\mingw\bin`, for example) to the end.  If
 >    there is no PATH variable listed there, create it.  Path entries are
