@@ -1,7 +1,7 @@
 The text file editors that come with Windows, “edit” and “notepad”, are
 unsuitable for editing files in an MSYS environment for many reasons, but above
-all because they can't handle Unix text-file line endings.  So it's imperative
-you install a Unix-capable text editor such as Nano or Vim.
+all because they can't handle Unix line endings.  So it's imperative you install
+a Unix-capable text editor such as Nano or Vim.
 
 [Nano][00] is an easy-to-use editor designed for less experienced users.  It's
 available [here][04] as a precompiled Windows binary.  Just extract `nano.exe`
@@ -16,9 +16,8 @@ After installing Vim, you should add its executable path
 `C:\Program Files\Vim\vim80` (this may be different for your version)
 to your PATH variable.  Editing user paths is explained [here][06].
 
-[06]: Editing-the-user-path-in-Windows
-[04x]: http://mingw-and-ndk.googlecode.com/files/win-mingw-nano.7z
-[04]: https://www.nano-editor.org/dist/v1.0/NT/nano-1.0.9.zip
-[05]: http://www.vim.org/download.php
 [00]: http://www.nano-editor.org/
 [01]: http://www.vim.org/
+[04]: https://www.nano-editor.org/dist/v1.0/NT/nano-1.0.9.zip
+[05]: http://www.vim.org/download.php
+[06]: Editing-the-user-path-in-Windows
