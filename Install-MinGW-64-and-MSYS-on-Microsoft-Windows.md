@@ -10,22 +10,23 @@ provided by the MinGW-64 team.  To unpack the latter you'll need the program
 After unzipping both archives to `C:\` (assuming that's the root of your
 filesystem), you'll have two new directory trees at `C:\msys` and `C:\mingw64`.
 
-Open Power Shell and launch your MSYS environment with the command
-`C:\msys\bin\bash.exe --login`.  You'll now be in the home directory of your
-MSYS environment.
+Open Power Shell and type the command `C:\msys\bin\bash.exe --login` to launch
+your MSYS environment.
 
 To avoid having to type this command by hand each time you enter MSYS, you're
 advised to create a launcher icon.  Copy the “PowerShell” icon, rename the copy
 to “MSYS”, right click on the icon, and add the above command to the end of the
 existing command line after a space.
 
-Note: At this point you must install a [text editor][00] before continuing
-with your installation.
+Note: The Vim editor comes preinstalled with this version of MSYS.  If you're
+comfortable using Vim, proceed onward.  Otherwise, you must install a different
+[text editor][00] before continuing with the installation.
 
 Using your text editor within MSYS, create the file `/etc/fstab.conf` with a
 single line: `c:/mingw64 /mingw`.  Execute the command `mount /mingw`
 
-If you're new to Unix, you're advised to learn [a few basic Unix commands][04].
+MSYS is a Unix-like environment.  If you're new to Unix, you're advised to learn
+[a few basic commands][04].
 
 [00]: A-word-on-text-editors
 [01]: https://sourceforge.net/projects/mingw-w64/files/External%20binary%20packages%20%28Win64%20hosted%29/MSYS%20%2832-bit%29/MSYS-20111123.zip

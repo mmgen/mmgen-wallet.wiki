@@ -42,9 +42,8 @@ and unpack each MSYS archive in the same way:
 Add `C:\mingw\bin` to your user path.  Consult [this page][05] for instructions
 on how to do that.
 
-Close the command prompt window and open a new one. Launch the MSYS shell with
-the command `C:\msys\bin\bash.exe --login`.  You'll now be in the home
-directory of your MSYS environment.
+Close the Command Prompt window and open a new one.  Type the command
+`C:\msys\bin\bash.exe --login` to launch your MSYS environment.
 
 To avoid having to type this command by hand each time you enter MSYS, you're
 advised to create a launcher icon.  Copy the “Command Prompt” icon, rename the
@@ -57,7 +56,8 @@ with your installation.
 Using your text editor within MSYS, create the file `/etc/fstab` with a
 single line: `c:/mingw /mingw`. Execute the command `mount /mingw`
 
-If you're new to Unix, you're advised to learn [a few basic Unix commands][04].
+MSYS is a Unix-like environment.  If you're new to Unix, you're advised to learn
+[a few basic commands][04].
 
 [00]: A-word-on-text-editors
 [01]: http://sourceforge.net/projects/mingw/files/

@@ -73,19 +73,19 @@ module, we have to do this little fixup:
 
 ### 4. Build the pycrypto Python module:
 
-Download the latest pycrypto [tarball][02] from the Python website, unpack and build:
+Download the latest pycrypto [tarball][02] from the Python website and unpack it:
 
 		$ cd /c/build
 		$ tar -xzf <path to pycrypto archive>/pycrypto-2.6.1.tar.gz
 		$ cd pycrypto-2.6.1
 
 Open the file `setup.py` in your text editor. Remove *exactly* four spaces at
-the beginning of the line reading
+the beginning of this line:
 
 		self.__remove_extensions(["CryptoPublicKey._fastmath"])
 
-so that it's now one level of indentation further to the left.  Save the file
-and exit the editor.  Now build and install:
+to move it one level of indentation to the left.  Save the file and exit the
+editor.  Now build and install:
 
 		$ python setup.py build --compiler=mingw32
 		$ python setup.py install
