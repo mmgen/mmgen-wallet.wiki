@@ -25,28 +25,9 @@ low-powered netbook as your online machine.
 
 > **Windows users:**
 
->> Run the Windows installer. When setup is finished, append the following path
->> to your PATH variable: `C:\Program Files\Bitcoin\daemon`
-
->> From your MSYS environment, create a new bitcoin configuration file in your
->> text editor:
-
-		$ cd $APPDATA
-		$ nano Bitcoin/bitcoin.conf
-
->> and add the following two lines to it:
-
-		rpcuser=<some username>
-		rpcpassword=<some password>
-
->> Save the file and exit the editor.  Create a bitcoin datadir in your MSYS
->> environment:
-
-		$ mkdir ~/.bitcoin
-
->> and copy your just-created file to it:
-
-		$ cp Bitcoin/bitcoin.conf ~/.bitcoin
+>> Run the Windows installer.  When it's finished, determine where it installed
+>> 'bitcoind.exe' (probably in `C:\Program Files\Bitcoin\daemon`) and append
+>> that path to your [PATH variable][05].
 
 > **Linux users:**
 
@@ -79,8 +60,9 @@ low-powered netbook as your online machine.
 >> quickly and uses practically no CPU once running.
 
 >> *Note for Windows users:* Under Windows, the bitcoind daemon doesn't fork to
->> run as a background process, so you'll have to keep a separate terminal window
->> open for it.
+>> run as a background process, so you'll have to run it in a separate terminal
+>> window
 
 [01]: https://bitcoin.org/en/download
 [bd]: https://bitcoin.org/bin/blockchain/
+[05]: Editing-the-user-path-in-Windows
