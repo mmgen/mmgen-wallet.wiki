@@ -7,17 +7,17 @@ Complete hypertexted lists of the required MinGW and MSYS archive files are
 provided below for convenient downloading.  Save the archives into two separate
 temporary directories (`mingw` and `msys`, for example).
 
-These lists were checked and known to work at the time of this writing (November
+These lists were checked and known to work at the time of this writing (December
 2016).  More recent versions of the files are available in the [MinGW
 repository][01], and an auto-installer can be found there as well.  However,
-these instructions are designed to work on an offline computer, for which the
-auto-installer cannot be used.
+these instructions will work on an offline computer, while the auto-installer
+will not.
 
 > * [MinGW archive list][02]
 > * [MSYS archive list][03]
 
 Unpack the basic-bsdtar archive (in the MinGW archives) and copy the executable
-`basic-bsdtar.exe` to your path (e.g. `C:\windows\system32`).
+`basic-bsdtar.exe` to your path (e.g. `C:\windows`).
 
 From the DOS prompt (i.e. “Command Line”), create the two base directories and
 move to the first of them:

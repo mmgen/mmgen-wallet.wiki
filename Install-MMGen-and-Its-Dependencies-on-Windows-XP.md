@@ -14,8 +14,8 @@ Add the Python base and Scripts directories to your [path][08], e.g.
 Enter your MSYS environment, create the directory `/c/build` and move to it.
 This is where you'll be unpacking and building archives:
 
-		$ mkdir /c/build
-		$ cd /c/build
+		$ mkdir /build
+		$ cd /build
 
 ### 2. Build OpenSSL:
 
@@ -64,7 +64,7 @@ module, we have to do this little workaround:
 
 Download the latest pycrypto [tarball][02] from the Python website, unpack and build:
 
-		$ cd /c/build
+		$ cd /build
 		$ tar -xzf <path to pycrypto archive>/pycrypto-2.6.1.tar.gz
 		$ cd pycrypto-2.6.1
 		$ python setup.py build --compiler=mingw32
@@ -74,7 +74,7 @@ Download the latest pycrypto [tarball][02] from the Python website, unpack and b
 
 Grab the latest python-ecdsa [tarball][03], unpack and build:
 
-		$ cd /c/build
+		$ cd /build
 		$ tar -xzf <path to ecdsa archive>/ecdsa-0.13.tar.gz
 		$ cd ecdsa-0.13
 		$ python setup.py install
@@ -83,22 +83,53 @@ Grab the latest python-ecdsa [tarball][03], unpack and build:
 
 Grab the colorama [tarball][14], unpack and build:
 
-		$ cd /c/build
+		$ cd /build
 		$ tar -xzf <path to colorama archive>/colorama-0.3.7.tar.gz
 		$ cd /c/colorama-0.3.7
 		$ python setup.py install
 
-### 8. Install MMGen:
+### 8. Install the pexpect Python module (needed for test suite):
+
+Grab the latest pexpect [tarball][15], unpack and build:
+
+		$ cd /build
+		$ tar -xzf <path to pexpect archive>/pexpect-4.2.1.tar.gz
+		$ cd pexpect-4.2.1
+		$ python setup.py install
+
+### 9. Build libsecp256k1:
+
+First we need to fix up some filenames for our build to work:
+
+		$ cd /mingw/bin
+		$ cp autoconf-* autoconf
+		$ cp automake-* automake
+		$ cp aclocal-* aclocal
+		$ cp autoreconf-* autoreconf
+
+Now get the latest libsecp256k1 [zip archive][11] from GitHub, unpack, build and
+install:
+
+		$ cd /build
+		$ unzip.exe <path to libsecp256k1 archive>/master.zip
+		$ cd secp256k1-master
+		$ ./autogen.sh
+		$ ./configure
+		$ make
+		$ make install
+
+### 10. Install MMGen:
 
 Get the [zip archive][10] from GitHub, unpack and install:
 
-		$ cd /c/build
+		$ cd /build
 		$ unzip.exe <path to mmgen archive>/stable_mswin.zip
 		$ cd mmgen-stable_mswin
 		$ python setup.py build --compiler=mingw32
 		$ python setup.py install
 
-If you wish, you may run the MMGen test suite to make sure everything's working:
+After first installing and starting the [Bitcoin daemon][77], you may then run
+the MMGen test suite to make sure your installation's working:
 
 		$ test/test.py
 
@@ -113,3 +144,4 @@ If you wish, you may run the MMGen test suite to make sure everything's working:
 [13]: Getting-Started-with-MMGen
 [14]: https://pypi.python.org/packages/f0/d0/21c6449df0ca9da74859edc40208b3a57df9aca7323118c913e58d442030/colorama-0.3.7.tar.gz#md5=349d2b02618d3d39e5c6aede36fe3c1a
 [20]: https://github.com/mmgen/MMGenLive
+[77]: Install-Bitcoind

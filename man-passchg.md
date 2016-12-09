@@ -42,4 +42,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.8.8                   November 2016                MMGEN-PASSCHG(1)
+	  MMGEN v0.8.9                   December 2016                MMGEN-PASSCHG(1)
