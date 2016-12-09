@@ -99,7 +99,7 @@ Grab the latest pexpect [tarball][15], unpack and build:
 
 ### 9. Build libsecp256k1:
 
-First we need to fix up some filenames for our build to work:
+First you need to fix up some filenames for your build to work:
 
 		$ cd /mingw/bin
 		$ cp autoconf-* autoconf
