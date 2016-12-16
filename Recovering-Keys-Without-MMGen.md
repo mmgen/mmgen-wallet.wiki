@@ -6,7 +6,7 @@ recover my coins?”
 Let's take this scenario to its logical extreme and assume you've lost all
 backup copies of the software, MMGen's project page has disappeared from Github
 (or been hacked) and no other repositories or copies are available on the
-Internet.  The following primer will show you how to recover your keys in the
+Internet.  The following tutorial will show you how to recover your keys in the
 event this unlikely combination of circumstances ever occurs.
 
 #### Obtaining the raw seed
