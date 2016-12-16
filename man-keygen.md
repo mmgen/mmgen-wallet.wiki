@@ -46,6 +46,7 @@
 	    Format             FileExt   Valid codes
 	    ------             -------   -----------
 	    Brainwallet        .mmbrain  mmbrain,brainwallet,brain,bw,b
+	    HexSeedFile        .mmhex    seedhex,hexseed,hex,mmhex
 	    IncogWallet        .mmincog  mmincog,incog,icg,i
 	    IncogWalletHex     .mmincox  mmincox,incox,incog_hex,xincog,ix,xi
 	    IncogWalletHidden  None      incog_hidden,hincog,ih,hi

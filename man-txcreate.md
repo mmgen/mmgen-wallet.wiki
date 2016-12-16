@@ -1,4 +1,4 @@
-	  MMGEN-TXCREATE:  Create a BTC transaction with outputs to specified addresses
+	  MMGEN-TXCREATE:  Create a transaction with outputs to specified Bitcoin or MMGen addresses
 	  USAGE:           mmgen-txcreate [opts]  <addr,amt> ... [change addr] [addr file] ...
 	  OPTIONS:
 	    -h, --help            Print this help message
