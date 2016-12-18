@@ -6,5 +6,6 @@
 * [mmgen-txcreate](man-txcreate)
 * [mmgen-txsend](man-txsend)
 * [mmgen-txsign](man-txsign)
+* [mmgen-txdo](man-txdo)
 * [mmgen-walletchk](man-walletchk)
 * [mmgen-walletgen](man-walletgen)
