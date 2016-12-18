@@ -80,4 +80,4 @@
 
 	  Type 'mmgen-tool help <command> for help on a particular command
 
-	  MMGEN v0.8.9                   December 2016                   MMGEN-TOOL(1)
+	  MMGEN v0.9.0                   December 2016                   MMGEN-TOOL(1)
