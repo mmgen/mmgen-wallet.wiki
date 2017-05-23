@@ -31,6 +31,7 @@
 	    -I, --info            Display information about the transaction and exit
 	    -t, --terse-info      Like '--info', but produce more concise output
 	    -v, --verbose         Produce more verbose output
+	    -y, --yes             Answer 'yes' to all prompts, suppress non-essential output
 
 	  Transactions may contain both MMGen or non-MMGen input addresses.
 
@@ -66,4 +67,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.0                   December 2016                 MMGEN-TXSIGN(1)
+	  MMGEN v0.9.1                   May 2017                      MMGEN-TXSIGN(1)

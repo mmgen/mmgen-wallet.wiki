@@ -54,4 +54,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.0                   December 2016                 MMGEN-KEYGEN(1)
+	  MMGEN v0.9.1                   May 2017                      MMGEN-KEYGEN(1)

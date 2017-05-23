@@ -6,9 +6,9 @@
 	    -d, --outdir       d  Output files to directory 'd' instead of working dir
 	    -e, --echo-passphrase Echo passphrases and other user input to screen
 	    -o, --out-fmt      f  Output to wallet format 'f' (see FMT CODES below)
-	    -J, --hidden-incog-output-params f,o  Write hidden incognito data to file 'f'
-	                          at offset 'o' (comma-separated).  File 'f' will be cre-
-	                          ated and filled with random data if it doesn't exist.
+	    -J, --hidden-incog-output-params f,o  Write hidden incognito data to file
+	                          'f' at offset 'o' (comma-separated). File 'f' will be
+	                          created if necessary and filled with random data.
 	    -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
 	                          is required only for brainwallet and incognito inputs
 	                          with non-standard (< 256-bit) seed lengths.
@@ -45,4 +45,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.0                   December 2016              MMGEN-WALLETGEN(1)
+	  MMGEN v0.9.1                   May 2017                   MMGEN-WALLETGEN(1)

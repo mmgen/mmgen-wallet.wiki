@@ -9,9 +9,9 @@
 	    -o, --out-fmt      f  Convert to wallet format 'f' (see FMT CODES below)
 	    -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
 	                          'f' at offset 'o' (comma-separated)
-	    -J, --hidden-incog-output-params f,o  Write hidden incognito data to file 'f'
-	                          at offset 'o' (comma-separated).  File 'f' will be cre-
-	                          ated and filled with random data if it doesn't exist.
+	    -J, --hidden-incog-output-params f,o  Write hidden incognito data to file
+	                          'f' at offset 'o' (comma-separated). File 'f' will be
+	                          created if necessary and filled with random data.
 	    -O, --old-incog-fmt   Specify old-format incognito input
 	    -k, --keep-passphrase Reuse passphrase of input wallet for output wallet
 	    -K, --keep-hash-preset Reuse hash preset of input wallet for output wallet
@@ -52,4 +52,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.0                   December 2016             MMGEN-WALLETCONV(1)
+	  MMGEN v0.9.1                   May 2017                  MMGEN-WALLETCONV(1)
