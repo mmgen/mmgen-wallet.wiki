@@ -3,6 +3,7 @@
 * [mmgen-keygen](man-keygen)
 * [mmgen-passchg](man-passchg)
 * [mmgen-tool](man-tool)
+* [mmgen-txbump](man-txbump)
 * [mmgen-txcreate](man-txcreate)
 * [mmgen-txsend](man-txsend)
 * [mmgen-txsign](man-txsign)

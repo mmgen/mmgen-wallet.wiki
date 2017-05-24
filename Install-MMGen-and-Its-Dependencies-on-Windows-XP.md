@@ -3,6 +3,10 @@ experience is less than optimal.  You're urged to use the prebuilt
 [MMGenLive][20] USB image instead.  It's now the preferred way for all non-Linux
 users to run MMGen.***
 
+***Windows XP warning: MMGen is no longer officially supported on Windows XP due
+to incompatibilities with the Crypto.Random module.  The scripts run, but the
+security of your random numbers cannot be guaranteed.  Use at your own risk.***
+
 ### 1. Install the Python interpreter:
 
 Grab the [Windows 32-bit installer][09] and run it, accepting the defaults.
