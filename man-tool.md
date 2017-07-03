@@ -60,6 +60,7 @@
 	    remove_label - remove descriptive label for MMGen address in tracking wallet
 	    addrfile_chksum    - compute checksum for MMGen address file
 	    keyaddrfile_chksum - compute checksum for MMGen key-address file
+	    passwdfile_chksum  - compute checksum for MMGen password file
 	    find_incog_data    - Use an Incog ID to find hidden incognito wallet data
 	    id6          - generate 6-character MMGen ID for a file (or stdin)
 	    id8          - generate 8-character MMGen ID for a file (or stdin)

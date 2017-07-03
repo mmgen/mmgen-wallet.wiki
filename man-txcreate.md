@@ -1,30 +1,34 @@
 	  MMGEN-TXCREATE:  Create a transaction with outputs to specified Bitcoin or MMGen addresses
 	  USAGE:           mmgen-txcreate [opts]  <addr,amt> ... [change addr] [addr file] ...
 	  OPTIONS:
-	    -h, --help            Print this help message
-	        --longhelp        Print help message for long options (common options)
-	    -a, --tx-fee-adj    f Adjust transaction fee by factor 'f' (see below)
-	    -B, --no-blank        Don't blank screen before displaying unspent outputs
-	    -c, --comment-file  f Source the transaction's comment from file 'f'
-	    -C, --tx-confs      c Desired number of confirmations (default: 3)
-	    -d, --outdir        d Specify an alternate directory 'd' for output
-	    -f, --tx-fee        f Transaction fee (default: 0.0003 BTC (but see below))
-	    -i, --info            Display unspent outputs and exit
-	    -m, --minconf       n Minimum number of confirmations required to spend outputs (default: 1)
-	    -q, --quiet           Suppress warnings; overwrite files without prompting
-	    -r, --rbf             Make transaction BIP 125 replaceable (replace-by-fee)
-	    -v, --verbose         Produce more verbose output
-	    -y, --yes             Answer 'yes' to all prompts, suppress non-essential output
+	    -h, --help           Print this help message
+	        --longhelp       Print help message for long options (common options)
+	    -a, --tx-fee-adj   f Adjust transaction fee by factor 'f' (see below)
+	    -B, --no-blank       Don't blank screen before displaying unspent outputs
+	    -c, --comment-file f Source the transaction's comment from file 'f'
+	    -C, --tx-confs     c Desired number of confirmations (default: 3)
+	    -d, --outdir       d Specify an alternate directory 'd' for output
+	    -f, --tx-fee       f Transaction fee, as a decimal BTC amount or in satoshis
+	                         per byte (an integer followed by 's').  If omitted, fee
+	                         will be calculated using bitcoind's 'estimatefee' call
+	    -i, --info           Display unspent outputs and exit
+	    -m, --minconf      n Minimum number of confirmations required to spend
+	                         outputs (default: 1)
+	    -q, --quiet          Suppress warnings; overwrite files without prompting
+	    -r, --rbf            Make transaction BIP 125 replaceable (replace-by-fee)
+	    -v, --verbose        Produce more verbose output
+	    -y, --yes            Answer 'yes' to prompts, suppress non-essential output
 
 	  The transaction's outputs are specified on the command line, while its inputs
 	  are chosen from a list of the user's unpent outputs via an interactive menu.
 
-	  If the transaction fee is not specified by the user (see FEE SPECIFICATION
-	  below), it will be calculated using bitcoind's "estimatefee" function for the
-	  default (or user-specified) number of confirmations.  If "estimatefee" fails,
-	  the global default fee of 0.0003 BTC will be used.
+	  If the transaction fee is not specified on the command line (see FEE
+	  SPECIFICATION below), it will be calculated dynamically using bitcoind's
+	  "estimatefee" function for the default (or user-specified) number of
+	  confirmations.  If "estimatefee" fails, the user will be prompted for a fee.
 
-	  Dynamic fees will be multiplied by the value of '--tx-fee-adj', if specified.
+	  Dynamic ("estimatefee") fees will be multiplied by the value of '--tx-fee-adj',
+	  if specified.
 
 	  Ages of transactions are approximate based on an average block discovery
 	  interval of 9 minutes.

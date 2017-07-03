@@ -3,8 +3,8 @@
 	  OPTIONS:
 	    -h, --help            Print this help message
 	        --longhelp        Print help message for long options (common options)
-	    -b, --brain-params l,p Use seed length 'l' and hash preset 'p' for brainwallet
-	                          input
+	    -b, --brain-params l,p Use seed length 'l' and hash preset 'p' for
+	                          brainwallet input
 	    -d, --outdir       d  Specify an alternate directory 'd' for output
 	    -D, --tx-id           Display transaction ID and exit
 	    -e, --echo-passphrase Print passphrase to screen when typing it
@@ -31,7 +31,7 @@
 	    -I, --info            Display information about the transaction and exit
 	    -t, --terse-info      Like '--info', but produce more concise output
 	    -v, --verbose         Produce more verbose output
-	    -y, --yes             Answer 'yes' to all prompts, suppress non-essential output
+	    -y, --yes             Answer 'yes' to prompts, suppress non-essential output
 
 	  Transactions may contain both MMGen or non-MMGen input addresses.
 

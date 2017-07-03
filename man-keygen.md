@@ -1,6 +1,6 @@
-	  MMGEN-KEYGEN:  Generate a range or list of keys from an MMGen wallet,
-	                  mnemonic, seed or password
-	  USAGE:         mmgen-keygen [opts] [infile] <range or list of address indexes>
+	  MMGEN-KEYGEN:  Generate a range or list of secret keys from an MMGen wallet,
+	                  mnemonic, seed or brainwallet
+	  USAGE:         mmgen-keygen [opts] [seed source] <index list or range(s)>
 	  OPTIONS:
 	    -h, --help            Print this help message
 	        --longhelp        Print help message for long options (common options)
@@ -28,9 +28,18 @@
 	    -v, --verbose         Produce more verbose output
 	    -x, --b16             Print secret keys in hexadecimal too
 
-	  Address indexes are given in a comma-separated list and/or hyphen-separated ranges.
+
+	                             NOTES FOR THIS COMMAND
+
+	  Address indexes are given as a comma-separated list and/or hyphen-separated
+	  range(s).
 
 	  By default, both addresses and secret keys are generated.
+
+	  If available, the secp256k1 library will be used for address generation.
+
+
+	                        NOTES FOR ALL GENERATOR COMMANDS
 
 	  For passphrases all combinations of whitespace are equal and leading and
 	  trailing space is ignored.  This permits reading passphrase or brainwallet

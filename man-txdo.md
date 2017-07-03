@@ -11,7 +11,10 @@
 	    -C, --tx-confs       c Desired number of confirmations (default: 3)
 	    -d, --outdir         d Specify an alternate directory 'd' for output
 	    -e, --echo-passphrase  Print passphrase to screen when typing it
-	    -f, --tx-fee f         Transaction fee (default: 0.0003 BTC (but see below))
+	    -f, --tx-fee         f Transaction fee, as a decimal BTC amount or in
+	                           satoshis per byte (an integer followed by 's').
+	                           If omitted, bitcoind's 'estimatefee' will be used
+	                           to calculate the fee.
 	    -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
 	                          'f' at offset 'o' (comma-separated)
 	    -i, --in-fmt         f Input is from wallet format 'f' (see FMT CODES below)
@@ -36,18 +39,19 @@
 	    -r, --rbf              Make transaction BIP 125 (replace-by-fee) replaceable
 	    -q, --quiet            Suppress warnings; overwrite files without prompting
 	    -v, --verbose          Produce more verbose output
-	    -y, --yes              Answer 'yes' to all prompts, suppress non-essential output
+	    -y, --yes             Answer 'yes' to prompts, suppress non-essential output
 	    -z, --show-hash-presets Show information on available hash presets
 
 	  The transaction's outputs are specified on the command line, while its inputs
 	  are chosen from a list of the user's unpent outputs via an interactive menu.
 
-	  If the transaction fee is not specified by the user (see FEE SPECIFICATION
-	  below), it will be calculated using bitcoind's "estimatefee" function for the
-	  default (or user-specified) number of confirmations.  If "estimatefee" fails,
-	  the global default fee of 0.0003 BTC will be used.
+	  If the transaction fee is not specified on the command line (see FEE
+	  SPECIFICATION below), it will be calculated dynamically using bitcoind's
+	  "estimatefee" function for the default (or user-specified) number of
+	  confirmations.  If "estimatefee" fails, the user will be prompted for a fee.
 
-	  Dynamic fees will be multiplied by the value of '--tx-fee-adj', if specified.
+	  Dynamic ("estimatefee") fees will be multiplied by the value of '--tx-fee-adj',
+	  if specified.
 
 	  Ages of transactions are approximate based on an average block discovery
 	  interval of 9 minutes.

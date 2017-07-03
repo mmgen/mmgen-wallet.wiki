@@ -8,7 +8,8 @@
 	    -c, --comment-file   f Source the transaction's comment from file 'f'
 	    -d, --outdir         d Specify an alternate directory 'd' for output
 	    -e, --echo-passphrase  Print passphrase to screen when typing it
-	    -f, --tx-fee         f Transaction fee (default: 0.0003 BTC (but see below))
+	    -f, --tx-fee         f Transaction fee, as a decimal BTC amount or in
+	                           satoshis per byte (an integer followed by 's')
 	    -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
 	                          'f' at offset 'o' (comma-separated)
 	    -i, --in-fmt         f Input is from wallet format 'f' (see FMT CODES below)
@@ -34,7 +35,7 @@
 	    -s, --send             Sign and send the transaction (the default if seed
 	                           data is provided)
 	    -v, --verbose          Produce more verbose output
-	    -y, --yes              Answer 'yes' to all prompts, suppress non-essential output
+	    -y, --yes             Answer 'yes' to prompts, suppress non-essential output
 	    -z, --show-hash-presets Show information on available hash presets
 
 	  FEE SPECIFICATION: Transaction fees, both on the command line and at the
