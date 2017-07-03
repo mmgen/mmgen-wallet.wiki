@@ -2,6 +2,7 @@
 * [mmgen-addrimport](man-addrimport)
 * [mmgen-keygen](man-keygen)
 * [mmgen-passchg](man-passchg)
+* [mmgen-passgen](man-passgen)
 * [mmgen-tool](man-tool)
 * [mmgen-txbump](man-txbump)
 * [mmgen-txcreate](man-txcreate)
