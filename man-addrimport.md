@@ -4,6 +4,7 @@
 	  OPTIONS:
 	    -h, --help         Print this help message
 	        --longhelp     Print help message for long options (common options)
+	    -a, --address a    Import the single Bitcoin address 'a'
 	    -b, --batch        Import all addresses in one RPC call.
 	    -l, --addrlist     Address source is a flat list of (non-MMGen) Bitcoin addresses
 	    -k, --keyaddr-file Address source is a key-address file
@@ -17,4 +18,4 @@
 
 	  The --batch and --rescan options cannot be used together.
 
-	  MMGEN v0.9.1                   May 2017                  MMGEN-ADDRIMPORT(1)
+	  MMGEN v0.9.2                   July 2017                 MMGEN-ADDRIMPORT(1)

@@ -10,27 +10,33 @@
 	                          user (min=10, max=80)
 	    -v, --verbose         Produce more verbose output
 
-	  COMMANDS:
-	    Bitcoin address/key operations (compressed public keys supported):
-	    addr2hexaddr - convert Bitcoin address from base58 to hex format
-	    hex2wif      - convert a private key from hex to WIF format
-	    hexaddr2addr - convert Bitcoin address from hex to base58 format
-	    privhex2addr - generate Bitcoin address from private key in hex format
-	    pubkey2addr  - convert Bitcoin public key to address
-	    pubkey2hexaddr - convert Bitcoin public key to address in hex format
-	    randpair     - generate a random private key/address pair
-	    randwif      - generate a random private key in WIF format
-	    wif2addr     - generate a Bitcoin address from a key in WIF format
-	    wif2hex      - convert a private key from WIF to hex format
+	                                 COMMANDS
 
-	    Wallet/TX operations (bitcoind must be running):
+	  Bitcoin address/key operations (compressed public keys supported):
+	    addr2hexaddr   - convert Bitcoin address from base58 to hex format
+	    hex2wif        - convert a private key from hex to WIF format
+	    hexaddr2addr   - convert Bitcoin address from hex to base58 format
+	    privhex2addr   - generate Bitcoin address from private key in hex format
+	    privhex2pubhex - generate a hex public key from a hex private key
+	    pubhex2addr    - convert a hex pubkey to an address
+	    pubhex2redeem_script - convert a hex pubkey to a witness redeem script
+	    wif2redeem_script - convert a WIF private key to a witness redeem script
+	    wif2segwit_pair - generate both a Segwit redeem script and address from WIF
+	    pubkey2addr    - convert Bitcoin public key to address
+	    randpair       - generate a random private key/address pair
+	    randwif        - generate a random private key in WIF format
+	    wif2addr       - generate a Bitcoin address from a key in WIF format
+	    wif2hex        - convert a private key from WIF to hex format
+
+	  Wallet/TX operations (bitcoind must be running):
 	    getbalance    - like 'bitcoin-cli getbalance' but shows confirmed/unconfirmed,
 	                    spendable/unspendable balances for individual MMGen wallets
+	    listaddress   - list the specified MMGen address and its balance
 	    listaddresses - list MMGen addresses and their balances
 	    txview        - show raw/signed MMGen transaction in human-readable form
 	    twview        - view tracking wallet
 
-	    General utilities:
+	  General utilities:
 	    hexdump      - encode data into formatted hexadecimal form (file or stdin)
 	    unhexdump    - decode formatted hexadecimal data (file or stdin)
 	    bytespec     - convert a byte specifier such as '1GB' into an integer
@@ -38,7 +44,8 @@
 	    hexreverse   - reverse bytes of a hexadecimal string
 	    rand2file    - write 'n' bytes of random data to specified file
 	    randhex      - print 'n' bytes (default 32) of random data in hex format
-	    sha256x2     - compute a double sha256 hash of data
+	    hash256      - compute sha256(sha256(data)) (double sha256)
+	    hash160      - compute ripemd160(sha256(data)) (converts hexpubkey to hexaddr)
 	    b58randenc   - generate a random 32-byte number and convert it to base 58
 	    b58tostr     - convert a base 58 number to a string
 	    strtob58     - convert a string to base 58
@@ -47,7 +54,7 @@
 	    b32tohex     - convert a base 32 number to hexadecimal
 	    hextob32     - convert a hexadecimal number to base 32
 
-	    File encryption:
+	  File encryption:
 	    encrypt      - encrypt a file
 	    decrypt      - decrypt a file
 	      MMGen encryption suite:
@@ -55,7 +62,7 @@
 	        * Enc: AES256_CTR, 16-byte rand IV, sha256 hash + 32-byte nonce + data
 	        * The encrypted file is indistinguishable from random data
 
-	    MMGen-specific operations:
+	  MMGen-specific operations:
 	    add_label    - add descriptive label for MMGen address in tracking wallet
 	    remove_label - remove descriptive label for MMGen address in tracking wallet
 	    addrfile_chksum    - compute checksum for MMGen address file
@@ -66,7 +73,7 @@
 	    id8          - generate 8-character MMGen ID for a file (or stdin)
 	    str2id6      - generate 6-character MMGen ID for a string, ignoring spaces
 
-	    Mnemonic operations (choose 'electrum' (default), 'tirosh' or 'all'
+	  Mnemonic operations (choose 'electrum' (default), 'tirosh' or 'all'
 	    wordlists):
 	    mn_rand128   - generate random 128-bit mnemonic
 	    mn_rand192   - generate random 192-bit mnemonic
@@ -79,6 +86,9 @@
 	    IMPORTANT NOTE: Though MMGen mnemonics use the Electrum wordlist, they're
 	    computed using a different algorithm and are NOT Electrum-compatible!
 
+	    To force a command to read from STDIN in place of its first argument (for
+	    supported commands), use '-' as the first argument.
+
 	  Type 'mmgen-tool help <command> for help on a particular command
 
-	  MMGEN v0.9.1                   May 2017                        MMGEN-TOOL(1)
+	  MMGEN v0.9.2                   July 2017                       MMGEN-TOOL(1)

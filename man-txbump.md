@@ -18,8 +18,8 @@
 	                           with non-standard (< 256-bit) seed lengths.
 	    -k, --keys-from-file f Provide additional keys for non-MMGen addresses
 	    -K, --key-generator  m Use method 'm' for public key generation
-	                           Options: 1:python-ecdsa 2:keyconv 3:secp256k1
-	                           (default: 3)
+	                           Options: 1:python-ecdsa 2:secp256k1
+	                           (default: 2)
 	    -M, --mmgen-keys-from-file f Provide keys for MMGen addresses in a key-
 	                           address file (output of 'mmgen-keygen'). Permits
 	                           online signing without an MMGen seed source. The
@@ -77,4 +77,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.1                   May 2017                      MMGEN-TXBUMP(1)
+	  MMGEN v0.9.2                   July 2017                     MMGEN-TXBUMP(1)

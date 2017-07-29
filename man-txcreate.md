@@ -44,4 +44,4 @@
 	  plain decimal number, or as satoshis per byte, using an integer followed by
 	  the letter 's'.
 
-	  MMGEN v0.9.1                   May 2017                    MMGEN-TXCREATE(1)
+	  MMGEN v0.9.2                   July 2017                   MMGEN-TXCREATE(1)

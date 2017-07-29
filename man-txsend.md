@@ -7,4 +7,4 @@
 	    -q, --quiet     Suppress warnings; overwrite files without prompting
 	    -y, --yes       Answer 'yes' to prompts, suppress non-essential output
 
-	  MMGEN v0.9.1                   May 2017                      MMGEN-TXSEND(1)
+	  MMGEN v0.9.2                   July 2017                     MMGEN-TXSEND(1)

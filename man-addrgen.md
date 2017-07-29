@@ -12,7 +12,7 @@
 	                          'f' at offset 'o' (comma-separated)
 	    -O, --old-incog-fmt   Specify old-format incognito input
 	    -K, --key-generator m Use method 'm' for public key generation
-	                          Options: 1:python-ecdsa 2:keyconv 3:secp256k1 (default: 3)
+	                          Options: 1:python-ecdsa 2:secp256k1 (default: 2)
 	    -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
 	                          is required only for brainwallet and incognito inputs
 	                          with non-standard (< 256-bit) seed lengths
@@ -24,6 +24,8 @@
 	    -r, --usr-randchars n Get 'n' characters of additional randomness from user
 	                          (min=10, max=80, default=30)
 	    -S, --stdout          Print addresses to stdout
+	    -t, --type t          Choose address type. Options: see ADDRESS TYPES below
+	                          (default: 'L' or 'legacy')
 	    -v, --verbose         Produce more verbose output
 
 
@@ -34,6 +36,9 @@
 
 	  If available, the secp256k1 library will be used for address generation.
 
+	  ADDRESS TYPES:
+	    'S', 'segwit'
+	    'L', 'legacy'
 
 	                        NOTES FOR ALL GENERATOR COMMANDS
 
@@ -59,4 +64,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.1                   May 2017                     MMGEN-ADDRGEN(1)
+	  MMGEN v0.9.2                   July 2017                    MMGEN-ADDRGEN(1)

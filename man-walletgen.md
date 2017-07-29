@@ -45,4 +45,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.1                   May 2017                   MMGEN-WALLETGEN(1)
+	  MMGEN v0.9.2                   July 2017                  MMGEN-WALLETGEN(1)

@@ -12,7 +12,9 @@
 	                          'f' at offset 'o' (comma-separated)
 	    -O, --old-incog-fmt   Specify old-format incognito input
 	    -L, --passwd-len   l  Specify length of generated passwords
-	                          (default: 20 chars [base58], 24 chars [base32])
+	                          (default: 20 chars [base58], 24 chars [base32]).
+	                          An argument of 'h' will generate passwords of half
+	                          the default length.
 	    -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
 	                          is required only for brainwallet and incognito inputs
 	                          with non-standard (< 256-bit) seed lengths
@@ -76,4 +78,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.1                   May 2017                     MMGEN-PASSGEN(1)
+	  MMGEN v0.9.2                   July 2017                    MMGEN-PASSGEN(1)
