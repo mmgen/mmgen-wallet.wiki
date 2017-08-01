@@ -104,11 +104,11 @@ make *all* commands use testnet.  With testnet you can safely practice all the
 operations below, including the offline ones, on an online computer.
 
 **Regtest mode** is a more convenient alternative to testnet that requires no
-Internet connection. In regtest mode, bitcoind creates a private blockchain on
-which you can mine, send and receive transactions.  MMGen commands support
-regtest mode with the `--regtest=1` option or the `regtest` option in
-`mmgen.cfg`.  The following is a brief guide to get you started with regtest
-mode:
+Internet connection and no blockchain sync time.  In regtest mode, bitcoind
+creates a private blockchain on which you can mine, send and receive
+transactions.  MMGen commands support regtest mode with the `--regtest=1` option
+or the `regtest` option in `mmgen.cfg`.  The following is a brief guide to get
+you started with regtest mode:
 
 Start the bitcoin daemon, generate 432 blocks to activate Segwit on the regtest
 chain and stop:
@@ -162,7 +162,7 @@ require a wallet or other seed source.*
 
 *You may not want this feature if you plan to store your MMGen wallet in a
 location other than your MMGen data directory.  Otherwise, it’s recommended,
-as it frees you from having to type your wallet file on the command line.*
+as it frees you from having to type your wallet filename on the command line.*
 
 *The following examples suppose that you’ve chosen to use a default wallet.
 If you haven't, then you must include the path to a wallet file or other seed

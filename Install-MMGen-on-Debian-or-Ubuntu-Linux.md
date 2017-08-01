@@ -27,14 +27,6 @@ Install MMGen:
 		$ sudo ./setup.py install
 		$ cd ..
 
-Install vanitygen (optional):
-
-		$ sudo apt-get install libpcre3-dev
-		$ git clone https://github.com/samr7/vanitygen.git
-		$ cd vanitygen; make
-		(copy the "keyconv" executable to your execution path)
-		$ cd ..
-
 Install bitcoind:
 
 > To install prebuilt binaries, click [here][01].  To install from source,
