@@ -287,10 +287,9 @@ Import your ten addresses into the new tracking wallet with the command:
 These addresses will now be tracked: any BTC transferred to them will show up in
 your listing of address balances.  Balances can be viewed using `mmgen-tool
 listaddresses` (the `showempty` option requests the inclusion of addresses with
-empty balances, and `showbtcaddrs` causes Bitcoin addresses to be displayed
-also).
+empty balances).
 
-		$ mmgen-tool listaddresses showempty=1 showbtcaddrs=1
+		$ mmgen-tool listaddresses showempty=1
 		MMGenID       ADDRESS                             COMMENT    BALANCE
 		89ABCDEF:L:1  16bNmyYISiptuvJG3X7MPwiiS4HYvD7ksE  Donations    0
 		89ABCDEF:L:2  1AmkUxrfy5dMrfmeYwTxLxfIswUCcpeysc  Storage 1    0

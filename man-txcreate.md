@@ -1,23 +1,23 @@
 	  MMGEN-TXCREATE:  Create a transaction with outputs to specified Bitcoin or MMGen addresses
 	  USAGE:           mmgen-txcreate [opts]  <addr,amt> ... [change addr] [addr file] ...
 	  OPTIONS:
-	    -h, --help           Print this help message
-	        --longhelp       Print help message for long options (common options)
-	    -a, --tx-fee-adj   f Adjust transaction fee by factor 'f' (see below)
-	    -B, --no-blank       Don't blank screen before displaying unspent outputs
-	    -c, --comment-file f Source the transaction's comment from file 'f'
-	    -C, --tx-confs     c Desired number of confirmations (default: 3)
-	    -d, --outdir       d Specify an alternate directory 'd' for output
-	    -f, --tx-fee       f Transaction fee, as a decimal BTC amount or in satoshis
-	                         per byte (an integer followed by 's').  If omitted, fee
-	                         will be calculated using bitcoind's 'estimatefee' call
-	    -i, --info           Display unspent outputs and exit
-	    -m, --minconf      n Minimum number of confirmations required to spend
-	                         outputs (default: 1)
-	    -q, --quiet          Suppress warnings; overwrite files without prompting
-	    -r, --rbf            Make transaction BIP 125 replaceable (replace-by-fee)
-	    -v, --verbose        Produce more verbose output
-	    -y, --yes            Answer 'yes' to prompts, suppress non-essential output
+	  -h, --help           Print this help message
+	      --longhelp       Print help message for long options (common options)
+	  -a, --tx-fee-adj   f Adjust transaction fee by factor 'f' (see below)
+	  -B, --no-blank       Don't blank screen before displaying unspent outputs
+	  -c, --comment-file f Source the transaction's comment from file 'f'
+	  -C, --tx-confs     c Desired number of confirmations (default: 3)
+	  -d, --outdir       d Specify an alternate directory 'd' for output
+	  -f, --tx-fee       f Transaction fee, as a decimal BTC amount or in satoshis
+	                       per byte (an integer followed by 's').  If omitted, fee
+	                       will be calculated using bitcoind's 'estimatefee' call
+	  -i, --info           Display unspent outputs and exit
+	  -m, --minconf      n Minimum number of confirmations required to spend
+	                       outputs (default: 1)
+	  -q, --quiet          Suppress warnings; overwrite files without prompting
+	  -r, --rbf            Make transaction BIP 125 replaceable (replace-by-fee)
+	  -v, --verbose        Produce more verbose output
+	  -y, --yes            Answer 'yes' to prompts, suppress non-essential output
 
 	  The transaction's outputs are specified on the command line, while its inputs
 	  are chosen from a list of the user's unpent outputs via an interactive menu.
@@ -40,8 +40,8 @@
 	  one address with no amount on the command line.
 
 	  FEE SPECIFICATION: Transaction fees, both on the command line and at the
-	  interactive prompt, may be specified as either absolute BTC amounts, using a
-	  plain decimal number, or as satoshis per byte, using an integer followed by
+	  interactive prompt, may be specified as either absolute BTC amounts, using
+	  a plain decimal number, or as satoshis per byte, using an integer followed by
 	  the letter 's'.
 
-	  MMGEN v0.9.2                   July 2017                   MMGEN-TXCREATE(1)
+	  MMGEN v0.9.3                   August 2017                 MMGEN-TXCREATE(1)

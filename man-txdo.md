@@ -1,46 +1,47 @@
 	  MMGEN-TXDO:  Create, sign and send an MMGen transaction
 	  USAGE:       mmgen-txdo [opts]  <addr,amt> ... [change addr] [addr file] ... [seed source] ...
 	  OPTIONS:
-	    -h, --help             Print this help message
-	        --longhelp         Print help message for long options (common options)
-	    -a, --tx-fee-adj     f Adjust transaction fee by factor 'f' (see below)
-	    -b, --brain-params l,p Use seed length 'l' and hash preset 'p' for
-	                           brainwallet input
-	    -B, --no-blank         Don't blank screen before displaying unspent outputs
-	    -c, --comment-file   f Source the transaction's comment from file 'f'
-	    -C, --tx-confs       c Desired number of confirmations (default: 3)
-	    -d, --outdir         d Specify an alternate directory 'd' for output
-	    -e, --echo-passphrase  Print passphrase to screen when typing it
-	    -f, --tx-fee         f Transaction fee, as a decimal BTC amount or in
-	                           satoshis per byte (an integer followed by 's').
-	                           If omitted, bitcoind's 'estimatefee' will be used
-	                           to calculate the fee.
-	    -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
-	                          'f' at offset 'o' (comma-separated)
-	    -i, --in-fmt         f Input is from wallet format 'f' (see FMT CODES below)
-	    -l, --seed-len       l Specify wallet seed length of 'l' bits. This option
-	                           is required only for brainwallet and incognito inputs
-	                           with non-standard (< 256-bit) seed lengths.
-	    -k, --keys-from-file f Provide additional keys for non-MMGen addresses
-	    -K, --key-generator  m Use method 'm' for public key generation
-	                           Options: 1:python-ecdsa 2:secp256k1
-	                           (default: 2)
-	    -m, --minconf n        Minimum number of confirmations required to spend
-	                           outputs (default: 1)
-	    -M, --mmgen-keys-from-file f Provide keys for MMGen addresses in a key-
-	                           address file (output of 'mmgen-keygen'). Permits
-	                           online signing without an MMGen seed source. The
-	                           key-address file is also used to verify MMGen-to-BTC
-	                           mappings, so the user should record its checksum.
-	    -O, --old-incog-fmt    Specify old-format incognito input
-	    -p, --hash-preset    p Use the scrypt hash parameters defined by preset 'p'
-	                           for password hashing (default: '3')
-	    -P, --passwd-file    f Get MMGen wallet passphrase from file 'f'
-	    -r, --rbf              Make transaction BIP 125 (replace-by-fee) replaceable
-	    -q, --quiet            Suppress warnings; overwrite files without prompting
-	    -v, --verbose          Produce more verbose output
-	    -y, --yes             Answer 'yes' to prompts, suppress non-essential output
-	    -z, --show-hash-presets Show information on available hash presets
+	  -h, --help             Print this help message
+	      --longhelp         Print help message for long options (common options)
+	  -A, --aug1hf           Sign transaction for the Aug. 1 2017 UAHF chain
+	  -a, --tx-fee-adj     f Adjust transaction fee by factor 'f' (see below)
+	  -b, --brain-params l,p Use seed length 'l' and hash preset 'p' for
+	                         brainwallet input
+	  -B, --no-blank         Don't blank screen before displaying unspent outputs
+	  -c, --comment-file   f Source the transaction's comment from file 'f'
+	  -C, --tx-confs       c Desired number of confirmations (default: 3)
+	  -d, --outdir         d Specify an alternate directory 'd' for output
+	  -e, --echo-passphrase  Print passphrase to screen when typing it
+	  -f, --tx-fee         f Transaction fee, as a decimal BTC amount or in
+	                         satoshis per byte (an integer followed by 's').
+	                         If omitted, bitcoind's 'estimatefee' will be used
+	                         to calculate the fee.
+	  -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
+	                        'f' at offset 'o' (comma-separated)
+	  -i, --in-fmt         f Input is from wallet format 'f' (see FMT CODES below)
+	  -l, --seed-len       l Specify wallet seed length of 'l' bits. This option
+	                         is required only for brainwallet and incognito inputs
+	                         with non-standard (< 256-bit) seed lengths.
+	  -k, --keys-from-file f Provide additional keys for non-MMGen addresses
+	  -K, --key-generator  m Use method 'm' for public key generation
+	                         Options: 1:python-ecdsa 2:secp256k1
+	                         (default: 2)
+	  -m, --minconf n        Minimum number of confirmations required to spend
+	                         outputs (default: 1)
+	  -M, --mmgen-keys-from-file f Provide keys for MMGen addresses in a key-
+	                         address file (output of 'mmgen-keygen'). Permits
+	                         online signing without an MMGen seed source. The
+	                         key-address file is also used to verify MMGen-to-BTC
+	                         mappings, so the user should record its checksum.
+	  -O, --old-incog-fmt    Specify old-format incognito input
+	  -p, --hash-preset    p Use the scrypt hash parameters defined by preset 'p'
+	                         for password hashing (default: '3')
+	  -P, --passwd-file    f Get MMGen wallet passphrase from file 'f'
+	  -r, --rbf              Make transaction BIP 125 (replace-by-fee) replaceable
+	  -q, --quiet            Suppress warnings; overwrite files without prompting
+	  -v, --verbose          Produce more verbose output
+	  -y, --yes             Answer 'yes' to prompts, suppress non-essential output
+	  -z, --show-hash-presets Show information on available hash presets
 
 	  The transaction's outputs are specified on the command line, while its inputs
 	  are chosen from a list of the user's unpent outputs via an interactive menu.
@@ -63,8 +64,8 @@
 	  one address with no amount on the command line.
 
 	  FEE SPECIFICATION: Transaction fees, both on the command line and at the
-	  interactive prompt, may be specified as either absolute BTC amounts, using a
-	  plain decimal number, or as satoshis per byte, using an integer followed by
+	  interactive prompt, may be specified as either absolute BTC amounts, using
+	  a plain decimal number, or as satoshis per byte, using an integer followed by
 	  the letter 's'.
 
 	  Transactions may contain both MMGen or non-MMGen input addresses.
@@ -101,4 +102,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.2                   July 2017                       MMGEN-TXDO(1)
+	  MMGEN v0.9.3                   August 2017                     MMGEN-TXDO(1)

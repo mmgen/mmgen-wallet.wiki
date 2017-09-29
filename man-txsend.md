@@ -1,10 +1,11 @@
 	  MMGEN-TXSEND:  Send a Bitcoin transaction signed by mmgen-txsign
 	  USAGE:         mmgen-txsend [opts] <signed transaction file>
 	  OPTIONS:
-	    -h, --help      Print this help message
-	        --longhelp  Print help message for long options (common options)
-	    -d, --outdir  d Specify an alternate directory 'd' for output
-	    -q, --quiet     Suppress warnings; overwrite files without prompting
-	    -y, --yes       Answer 'yes' to prompts, suppress non-essential output
+	  -h, --help      Print this help message
+	      --longhelp  Print help message for long options (common options)
+	  -d, --outdir  d Specify an alternate directory 'd' for output
+	  -q, --quiet     Suppress warnings; overwrite files without prompting
+	  -s, --status    Get status of a sent transaction
+	  -y, --yes       Answer 'yes' to prompts, suppress non-essential output
 
-	  MMGEN v0.9.2                   July 2017                     MMGEN-TXSEND(1)
+	  MMGEN v0.9.3                   August 2017                   MMGEN-TXSEND(1)

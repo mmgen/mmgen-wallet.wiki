@@ -2,33 +2,33 @@
 	                  mnemonic, seed or brainwallet
 	  USAGE:         mmgen-keygen [opts] [seed source] <index list or range(s)>
 	  OPTIONS:
-	    -h, --help            Print this help message
-	        --longhelp        Print help message for long options (common options)
-	    -A, --no-addresses    Print only secret keys, no addresses
-	    -c, --print-checksum  Print address list checksum and exit
-	    -d, --outdir       d  Output files to directory 'd' instead of working dir
-	    -e, --echo-passphrase Echo passphrase or mnemonic to screen upon entry
-	    -i, --in-fmt       f  Input is from wallet format 'f' (see FMT CODES below)
-	    -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
-	                          'f' at offset 'o' (comma-separated)
-	    -O, --old-incog-fmt   Specify old-format incognito input
-	    -K, --key-generator m Use method 'm' for public key generation
-	                          Options: 1:python-ecdsa 2:secp256k1 (default: 2)
-	    -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
-	                          is required only for brainwallet and incognito inputs
-	                          with non-standard (< 256-bit) seed lengths
-	    -p, --hash-preset  p  Use the scrypt hash parameters defined by preset 'p'
-	                          for password hashing (default: '3')
-	    -z, --show-hash-presets Show information on available hash presets
-	    -P, --passwd-file  f  Get wallet passphrase from file 'f'
-	    -q, --quiet           Produce quieter output; suppress some warnings
-	    -r, --usr-randchars n Get 'n' characters of additional randomness from user
-	                          (min=10, max=80, default=30)
-	    -S, --stdout          Print keys to stdout
-	    -t, --type t          Choose address type. Options: see ADDRESS TYPES below
-	                          (default: 'L' or 'legacy')
-	    -v, --verbose         Produce more verbose output
-	    -x, --b16             Print secret keys in hexadecimal too
+	  -h, --help            Print this help message
+	      --longhelp        Print help message for long options (common options)
+	  -A, --no-addresses    Print only secret keys, no addresses
+	  -c, --print-checksum  Print address list checksum and exit
+	  -d, --outdir       d  Output files to directory 'd' instead of working dir
+	  -e, --echo-passphrase Echo passphrase or mnemonic to screen upon entry
+	  -i, --in-fmt       f  Input is from wallet format 'f' (see FMT CODES below)
+	  -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
+	                        'f' at offset 'o' (comma-separated)
+	  -O, --old-incog-fmt   Specify old-format incognito input
+	  -K, --key-generator m Use method 'm' for public key generation
+	                        Options: 1:python-ecdsa 2:secp256k1 (default: 2)
+	  -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
+	                        is required only for brainwallet and incognito inputs
+	                        with non-standard (< 256-bit) seed lengths
+	  -p, --hash-preset  p  Use the scrypt hash parameters defined by preset 'p'
+	                        for password hashing (default: '3')
+	  -z, --show-hash-presets Show information on available hash presets
+	  -P, --passwd-file  f  Get wallet passphrase from file 'f'
+	  -q, --quiet           Produce quieter output; suppress some warnings
+	  -r, --usr-randchars n Get 'n' characters of additional randomness from user
+	                        (min=10, max=80, default=30)
+	  -S, --stdout          Print keys to stdout
+	  -t, --type t          Choose address type. Options: see ADDRESS TYPES below
+	                        (default: 'L' or 'legacy')
+	  -v, --verbose         Produce more verbose output
+	  -x, --b16             Print secret keys in hexadecimal too
 
 
 	                             NOTES FOR THIS COMMAND
@@ -41,8 +41,10 @@
 	  If available, the secp256k1 library will be used for address generation.
 
 	  ADDRESS TYPES:
-	    'S', 'segwit'
-	    'L', 'legacy'
+	    'C','compressed'  - Compressed Bitcoin P2PKH address
+	    'S','segwit'      - Bitcoin Segwit P2SH-P2WPK address
+	    'L','legacy'      - Legacy uncompressed Bitcoin address
+
 
 	                        NOTES FOR ALL GENERATOR COMMANDS
 
@@ -68,4 +70,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.2                   July 2017                     MMGEN-KEYGEN(1)
+	  MMGEN v0.9.3                   August 2017                   MMGEN-KEYGEN(1)

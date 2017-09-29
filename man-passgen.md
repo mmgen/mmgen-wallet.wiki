@@ -2,31 +2,31 @@
 	                  mnemonic, seed or brainwallet for the given ID string
 	  USAGE:          mmgen-passgen [opts] [seed source] <ID string> <index list or range(s)>
 	  OPTIONS:
-	    -h, --help            Print this help message
-	        --longhelp        Print help message for long options (common options)
-	    -b, --base32          Generate passwords in Base32 format instead of Base58
-	    -d, --outdir       d  Output files to directory 'd' instead of working dir
-	    -e, --echo-passphrase Echo passphrase or mnemonic to screen upon entry
-	    -i, --in-fmt       f  Input is from wallet format 'f' (see FMT CODES below)
-	    -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
-	                          'f' at offset 'o' (comma-separated)
-	    -O, --old-incog-fmt   Specify old-format incognito input
-	    -L, --passwd-len   l  Specify length of generated passwords
-	                          (default: 20 chars [base58], 24 chars [base32]).
-	                          An argument of 'h' will generate passwords of half
-	                          the default length.
-	    -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
-	                          is required only for brainwallet and incognito inputs
-	                          with non-standard (< 256-bit) seed lengths
-	    -p, --hash-preset  p  Use the scrypt hash parameters defined by preset 'p'
-	                          for password hashing (default: '3')
-	    -z, --show-hash-presets Show information on available hash presets
-	    -P, --passwd-file  f  Get wallet passphrase from file 'f'
-	    -q, --quiet           Produce quieter output; suppress some warnings
-	    -r, --usr-randchars n Get 'n' characters of additional randomness from user
-	                          (min=10, max=80, default=30)
-	    -S, --stdout          Print passwords to stdout
-	    -v, --verbose         Produce more verbose output
+	  -h, --help            Print this help message
+	      --longhelp        Print help message for long options (common options)
+	  -b, --base32          Generate passwords in Base32 format instead of Base58
+	  -d, --outdir       d  Output files to directory 'd' instead of working dir
+	  -e, --echo-passphrase Echo passphrase or mnemonic to screen upon entry
+	  -i, --in-fmt       f  Input is from wallet format 'f' (see FMT CODES below)
+	  -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
+	                        'f' at offset 'o' (comma-separated)
+	  -O, --old-incog-fmt   Specify old-format incognito input
+	  -L, --passwd-len   l  Specify length of generated passwords
+	                        (default: 20 chars [base58], 24 chars [base32]).
+	                        An argument of 'h' will generate passwords of half
+	                        the default length.
+	  -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
+	                        is required only for brainwallet and incognito inputs
+	                        with non-standard (< 256-bit) seed lengths
+	  -p, --hash-preset  p  Use the scrypt hash parameters defined by preset 'p'
+	                        for password hashing (default: '3')
+	  -z, --show-hash-presets Show information on available hash presets
+	  -P, --passwd-file  f  Get wallet passphrase from file 'f'
+	  -q, --quiet           Produce quieter output; suppress some warnings
+	  -r, --usr-randchars n Get 'n' characters of additional randomness from user
+	                        (min=10, max=80, default=30)
+	  -S, --stdout          Print passwords to stdout
+	  -v, --verbose         Produce more verbose output
 
 
 	                             NOTES FOR THIS COMMAND
@@ -78,4 +78,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.2                   July 2017                    MMGEN-PASSGEN(1)
+	  MMGEN v0.9.3                   August 2017                  MMGEN-PASSGEN(1)
