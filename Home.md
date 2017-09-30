@@ -9,6 +9,8 @@
 
 > #### [Getting Started with MMGen](Getting-Started-with-MMGen)
 
+> #### [MMGen Quick Start with Regtest Mode](MMGen-Quick-Start-with-Regtest-Mode)
+
 > #### [MMGen command help](MMGen-command-help)
 
 > #### [Recovering your keys without the MMGen software](Recovering-Keys-Without-MMGen)

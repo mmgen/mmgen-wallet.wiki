@@ -84,8 +84,8 @@ Linux or other Unix-like system.
 
 		$ echo -n segwit | openssl dgst -r -sha256 -mac hmac -macopt hexkey:456d7f5f1c4bfe3bc916b87560ae6a3e | xxd -r -p > cooked-seed.bin
 
-> If your addresses are of the compressed ('C') type, just use string 'compressed'
-> instead of 'segwit' as the 'echo' command's argument.
+> If your addresses are of the compressed ('C') type, just use the string
+> 'compressed' instead of 'segwit' as the 'echo' command's argument.
 
 > Now add the ten rounds of sha256:
 
@@ -137,7 +137,7 @@ Or, in the Segwit case:
 		3LpkKqtGkcCukRrgEFWyCajSApioiEWeTw # matches FE3C6545:S:1 above
 
 But since we're trying to do this without the MMGen software, we need to find
-some other way to convert our hex key to a WIF key.  We could use one of many
+some other way to do the hex-to-WIF conversion.  We could use one of many
 key-manipulation tools available on the Internet, such as [this one][01], or
 [this one][02]. Or we can do it ourselves: that will be covered in the next
 section.
@@ -202,13 +202,11 @@ with lowercase 'l', he dropped those characters, leaving the following 58:
 		123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz
 
 With '0' gone, '1' now represents decimal zero, '2' represents decimal one, and
-so forth all the way up to 'z', representing decimal fifty-seven.  So the
-familiar '1' at the beginning of most Bitcoin addresses is actually just a
-prepended zero!
+so forth all the way up to 'z', representing decimal fifty-seven.
 
-Now all that remains is to convert our hexadecimal key to decimal and then to
-Base 58 using this alphabet. This can be done in just four lines of code you can
-try out at the Python prompt:
+Now all that remains is to convert our hexadecimal key to decimal and then Base
+58 using this alphabet. This can be done in just four lines of code you can try
+out at the Python prompt:
 
 		# uncompressed example:
 		$ python
@@ -225,10 +223,10 @@ try out at the Python prompt:
 		L3R8Fn21PsY3PWgT8BMggFwXswA2EZntwEGFS5mfDJpSiLq29a9F # matches key for FE3C6545:S:1 above
 
 Explanation: the variable 'b58a' holds the Base 58 alphabet; 'num' holds the key
-converted from hexidecimal to decimal using Python's `int()` function; the third
-line is the base conversion routine proper; and the last line formats the result
-by reversing it, converting it to a string and stripping off the leading zeroes
-('1's).
+in decimal, converted from hexidecimal by Python's `int()` function; the third
+line does the base-58 conversion; and the last line formats the result by
+reversing the order of the digits, converting it to a string and stripping off
+the leading zeroes ('1's).
 
 Programmers unfamiliar with Python might find the following base conversion code
 clearer:
@@ -270,7 +268,7 @@ If a number has more than one digit, its value is the sum of its digits
 multiplied by increasing powers of ten, beginning with the rightmost, least
 significant digit (the “ones column”).
 
-Thus the number 1234, for example, can be summed as follows:
+Thus the number 1234, for example, can be represented as follows:
 
 		4 x 1 +
 		3 x 10 +
@@ -284,8 +282,8 @@ Or in exponential notation:
 		2 x 10^2 +
 		1 x 10^3
 
-An MMGen seed mnemonic is a number too, only the “digits” it's made up come from
-an alphabetically sorted series of 1626 words, the [Electrum wordlist][03],
+An MMGen seed mnemonic is a number too, only the “digits” it's comprised of come
+from an alphabetically sorted series of 1626 words, the [Electrum wordlist][03],
 which begins like this:
 
 		able (0), about (1), above (2), abuse (3), accept (4) ...
@@ -296,8 +294,8 @@ and ends like this:
 
 (Type `mmgen-tool mn_printlist` to see the full list)
 
-The words of the Electrum wordlist thus comprise a base-1626 numbering system,
-fully analogous to the digits of our familiar base-10 system.
+The words of the Electrum wordlist thus make up a base-1626 numbering system,
+just like the ten digits that make up our familiar base-10 system.
 
 Here's the mnemonic of our seed (FE3C6545):
 
@@ -335,7 +333,8 @@ the results:
 		562  x 1626^10 +
 		439  x 1626^11
 
-With a bit of Python code we can automate the process:
+While we could do this with pencil and paper, a few lines of Python code will
+make life much easier:
 
 		$ python
 		>>> sum = power = 0
@@ -343,9 +342,9 @@ With a bit of Python code we can automate the process:
 		>>> 	sum += word * 1626 ** power
 		>>> 	power += 1
 		>>> print sum
-		92285275468192044354531703963345906238 # the value in decimal
+		92285275468192044354531703963345906238 # the result in decimal
 		>>> print '{:x}'.format(sum)
-		456d7f5f1c4bfe3bc916b87560ae6a3e # the value in hexadecimal: matches our original hex seed above
+		456d7f5f1c4bfe3bc916b87560ae6a3e # the result in hexadecimal: matches our original hex seed above
 
 In case you're wondering why 1626 was chosen as the base: 1626 is just large
 enough to allow a 128-bit seed to be represented by twelve words.  This can also
