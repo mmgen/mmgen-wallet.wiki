@@ -13,4 +13,4 @@
 
 > #### [MMGen command help](MMGen-command-help)
 
-> #### [Recovering your keys without the MMGen software](Recovering-Keys-Without-MMGen)
+> #### [Recovering your keys without the MMGen software](Recovering-Your-Keys-Without-the-MMGen-Software)
