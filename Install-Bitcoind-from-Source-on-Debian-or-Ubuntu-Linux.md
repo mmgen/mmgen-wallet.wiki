@@ -70,10 +70,9 @@ ARM binaries are available for both Bitcoin Core and Bitcoin ABC.  See the
 		$ curl -O 'https://raw.githubusercontent.com/mmgen/MMGenLive/master/home.mmgen/bin/mmlive-node-{start,stop}'
 		$ sudo install mmlive-node-{start,stop} /usr/local/bin
 
-Refer to **Run:** on the [binary installation page][01] for instructions on
-running your freshly compiled bitcoin daemon(s).
+Refer to [Run][02] on the binary installation page for instructions on running
+the bitcoin daemon(s).
 
 [01]: Install-Bitcoind
-[dl]: https://bitcoin.org/en/download
-[gs]: Getting-Started-with-MMGen
+[02]: Install-Bitcoind#a_r
 [bu]: https://github.com/bitcoin/bitcoin/blob/master/doc/build-unix.md

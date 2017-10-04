@@ -16,65 +16,93 @@ synchronize often (once a week, for example) and take care to import your
 addresses **before** spending into them, then it's possible to use a
 low-powered netbook as your online machine.
 
-### Download:
+### <a name='a_d'>Download:</a>
 
 > **Bitcoin Core:**
 
->> Go to the Bitcoin Core [main download page][01].  Choose the 32-bit or 64-bit
->> versions appropriate for your online and offline computers.
+>> Go to the Bitcoin Core [download page][01].  Choose the 32-bit or 64-bit
+>> versions appropriate for your online and offline computers.  Windows users
+>> should choose the executable installer.
 
 > **Bitcoin ABC (optional):**
 
->> If you wish to transact BCH, a.k.a "Bitcoin Cash” or “Bcash”, then download
->> the appropriate [Bitcoin ABC binary][abc] for your system as well.  Windows
->> users should download the zip file rather than the installer.  Both Windows
->> and Linux users **must** rename the binary to 'bitcoind-abc' before
->> installing it in their executable path.
+>> If you wish to transact BCH (Bcash), then download the appropriate [Bitcoin
+>> ABC binary][abc] for your system as well.  Windows users should choose the
+>> executable installer.
 
 >> *Regard the Bitcoin ABC binaries as untrusted software.  The author of the
 >> MMGen project makes no guarantees regarding their safety or reliability.*
 
-### Install (both online and offline computers):
+### <a name='a_i'>Install (both online and offline computers):</a>
 
-> **Windows users:**
+> **Bitcoin Core:**
 
->> Run the Windows installer.  When it's finished, determine where it installed
->> 'bitcoind.exe' (probably in `C:\Program Files\Bitcoin\daemon`) and append
->> that path to your [PATH variable][05].
+>> **Windows users:** Run the Windows installer with the default settings.
+>> **Linux users:** Unpack the archive and copy the bitcoind and bitcoin-cli
+>> binaries to /usr/local/bin.
 
-> **Linux users:**
+> **Bitcoin ABC (optional):**
 
->> Unpack the tar archive and copy the bitcoind executable in bin/ to your
->> execution path or just run it in place.
+>> **Windows users:** Run the Windows installer, installing into the alternate
+>> folder C:\Program Files\Bitcoin_ABC.  **Linux users:** Unpack the archive and
+>> rename bitcoind to bitcoind-abc. Copy it to /usr/local/bin.
 
-### Run (both Windows and Linux):
+### <a name='a_r'>Run (both online and offline computers):</a>
 
-> **On the online computer:**
+> **Windows:**
 
->> Open a terminal and start bitcoind with the command:
+>> In the Windows command-line environment processes don't fork to run in the
+>> background, so you'll have to run each daemon in a separate terminal window.
+>> If you're running Core only, open an MSYS terminal and start the daemon with
+>> the command:
+
+		$ bitcoind
+
+>> To run Bitcoin Core and Bitcoin ABC simultaneously, open two MSYS terminals.
+>> In the first, run the command:
+
+		$ /c/Program\ Files/Bitcoin/daemon/bitcoind.exe
+
+>> In the second, run:
+
+		$ mkdir /c/Users/yourusername/AppData/Roaming/Bitcoin_ABC
+		$ /c/Program\ Files/Bitcoin_ABC/daemon/bitcoind.exe -rpcport=8442 -datadir=/c/Users/yourusername/AppData/Roaming/Bitcoin_ABC
+
+> **Linux:**
+
+>> Run the Core daemon:
 
 		$ bitcoind -daemon
 
->> Warning: If you're using an existing Bitcoin Core installation, **move your
->> wallet.dat out of harm's way** before starting bitcoind.  The new wallet now
->> created will be used as your **tracking wallet**.
+>> Run the ABC daemon (if applicable):
 
->> If you're connected to the Internet, bitcoind will begin downloading and
->> verifying the blockchain.  This can take from several hours to several days
->> (depending on the speed of your computer) for an initial download.
+		$ mkdir ~/.bitcoin-abc
+		$ bitcoind-abc -daemon -rpcport=8442 -datadir=~/.bitcoin-abc
 
-> **On the offline computer:**
+> Communicate with your daemons like this:
 
->> Open a terminal and start bitcoind with the command:
+>> Core:
 
-		$ bitcoind -daemon -maxconnections=0 -listen=0
+		$ bitcoin-cli help
 
->> Note that in the absence of a blockchain the offline daemon starts very
->> quickly and uses practically no CPU once running.
+>> ABC:
 
->> *Note for Windows users:* Under Windows, the bitcoind daemon doesn't fork to
->> run as a background process, so you'll have to run it in a separate terminal
->> window
+		$ bitcoin-cli -rpcport=8442 help
+
+> Warning: If you're using an existing Bitcoin Core or ABC installation, **move
+> your wallet.dat out of harm's way** before starting the daemon.  The new
+> wallet now created will be used as your **tracking wallet**.
+
+> If you're connected to the Internet, bitcoind will begin downloading and
+> verifying the blockchain.  This can take from several hours to several days
+> depending on the speed of your computer and Internet connection.  The initial
+> block download can be sped up enormously by adding the `-assumevalid` option,
+> followed by a recent block hash, to the command line.  The block hash can be
+> found on a blockchain explorer site.
+
+> For the offline daemon you may add the options `-maxconnections=0 -listen=0`
+> to the command line.  Note that in the absence of a blockchain the offline
+> daemon starts very quickly and uses practically no CPU once running.
 
 [01]: https://bitcoin.org/en/download
 [bd]: https://bitcoin.org/bin/blockchain/

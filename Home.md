@@ -14,3 +14,5 @@
 > #### [MMGen command help](MMGen-command-help)
 
 > #### [Recovering your keys without the MMGen software](Recovering-Your-Keys-Without-the-MMGen-Software)
+
+> #### [Bitcoin Cash (BCH) support](Getting-Started-with-MMGen#a_bch)
