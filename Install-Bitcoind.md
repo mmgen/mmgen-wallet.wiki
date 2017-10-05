@@ -2,19 +2,20 @@
 
 The bitcoin daemon on the **offline computer** is used solely to sign
 transactions and runs without a blockchain.  Thus even a low-powered computer
-such as a netbook will suffice as your offline machine.
+such as a Raspberry Pi or an old netbook can serve nicely as your offline
+machine.
 
 The bitcoin daemon on the **online computer** requires a complete and
 up-to-date blockchain for tracking addresses.  Since its work is more CPU and
 disk intensive, a more powerful computer is recommended here.  You'll also
-need plenty of free disk space for the rapidly growing blockchain (~100GB at
+need plenty of free disk space for the rapidly growing blockchain (~150GB at
 the time of writing).
 
 Two blockchain operations are especially resource-intensive: **synchronizing
 the blockchain** and **importing existing addresses with balances**.  If you
 synchronize often (once a week, for example) and take care to import your
 addresses **before** spending into them, then it's possible to use a
-low-powered netbook as your online machine.
+low-powered computer as your online machine.
 
 ### <a name='a_d'>Download:</a>
 
@@ -30,7 +31,7 @@ low-powered netbook as your online machine.
 >> ABC binary][abc] for your system as well.  Windows users should choose the
 >> executable installer.
 
->> *Regard the Bitcoin ABC binaries as untrusted software.  The author of the
+>> *Consider the Bitcoin ABC binaries untrusted software.  The author of the
 >> MMGen project makes no guarantees regarding their safety or reliability.*
 
 ### <a name='a_i'>Install (both online and offline computers):</a>

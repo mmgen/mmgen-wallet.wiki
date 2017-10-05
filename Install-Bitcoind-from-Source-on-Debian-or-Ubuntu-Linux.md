@@ -35,15 +35,13 @@ ARM binaries are available for both Bitcoin Core and Bitcoin ABC.  See the
 > it, along with the 'bitcoin-cli' utility, into your executable path:
 
 		$ cd src
-		$ strip bitcoind bitcoin-cli
-		$ sudo cp bitcoind /usr/local/bin
-		$ sudo cp bitcoin-cli /usr/local/bin
+		$ sudo install -sv bitcoind bitcoin-cli /usr/local/bin
 
 ### Compile and install Bitcoin ABC (optional):
 
-> *Regard Bitcoin ABC as experimental software.  The author of the MMGen project
-> has only partially reviewed its codebase and makes no guarantees regarding its
-> safety or reliability.*
+> *Consider Bitcoin ABC to be experimental software.  The author of the MMGen
+> project has only partially reviewed its codebase and makes no guarantees
+> regarding its safety or reliability.*
 
 > If you want to transact BCH, also known as “Bitcoin Cash” or “Bcash”, then
 > clone the Bitcoin ABC repository, and configure and build exactly as you did
@@ -59,8 +57,7 @@ ARM binaries are available for both Bitcoin Core and Bitcoin ABC.  See the
 > under a different name to avoid overwriting your Core daemon:
 
 		$ cd src
-		$ strip bitcoind bitcoin-cli
-		$ sudo cp bitcoind /usr/local/bin/bitcoind-abc
+		$ sudo install -sv bitcoind /usr/local/bin/bitcoind-abc
 
 > From now on, you'll invoke the daemon as 'bitcoind-abc' instead of 'bitcoind'.
 > Or alternatively, to simplify the starting and stopping of two daemons on the
@@ -68,7 +65,7 @@ ARM binaries are available for both Bitcoin Core and Bitcoin ABC.  See the
 > MMGenLive project:
 
 		$ curl -O 'https://raw.githubusercontent.com/mmgen/MMGenLive/master/home.mmgen/bin/mmlive-node-{start,stop}'
-		$ sudo install mmlive-node-{start,stop} /usr/local/bin
+		$ sudo install -v mmlive-node-{start,stop} /usr/local/bin
 
 Refer to [Run][02] on the binary installation page for instructions on running
 the bitcoin daemon(s).
