@@ -31,7 +31,7 @@
 	  if specified.
 
 	  Ages of transactions are approximate based on an average block discovery
-	  interval of 9 minutes.
+	  interval of one per 600 seconds.
 
 	  All addresses on the command line can be either Bitcoin addresses or MMGen
 	  addresses of the form <seed ID>:<index>.
@@ -44,4 +44,4 @@
 	  a plain decimal number, or as satoshis per byte, using an integer followed by
 	  the letter 's'.
 
-	  MMGEN v0.9.3                   October 2017                MMGEN-TXCREATE(1)
+	  MMGEN v0.9.4                   October 2017                MMGEN-TXCREATE(1)

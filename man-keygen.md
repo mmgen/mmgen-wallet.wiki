@@ -41,9 +41,9 @@
 	  If available, the secp256k1 library will be used for address generation.
 
 	  ADDRESS TYPES:
-	    'C','compressed'  - Compressed Bitcoin P2PKH address
-	    'S','segwit'      - Bitcoin Segwit P2SH-P2WPK address
-	    'L','legacy'      - Legacy uncompressed Bitcoin address
+	    'C','compressed'  - Compressed P2PKH address
+	    'S','segwit'      - Segwit P2SH-P2WPK address
+	    'L','legacy'      - Legacy uncompressed address
 
 
 	                        NOTES FOR ALL GENERATOR COMMANDS
@@ -70,4 +70,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.3                   October 2017                  MMGEN-KEYGEN(1)
+	  MMGEN v0.9.4                   October 2017                  MMGEN-KEYGEN(1)

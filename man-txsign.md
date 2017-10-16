@@ -3,7 +3,6 @@
 	  OPTIONS:
 	  -h, --help            Print this help message
 	      --longhelp        Print help message for long options (common options)
-	  -A, --aug1hf          Sign transaction for the Aug. 1 2017 UAHF chain
 	  -b, --brain-params l,p Use seed length 'l' and hash preset 'p' for
 	                        brainwallet input
 	  -d, --outdir       d  Specify an alternate directory 'd' for output
@@ -68,4 +67,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.3                   October 2017                  MMGEN-TXSIGN(1)
+	  MMGEN v0.9.4                   October 2017                  MMGEN-TXSIGN(1)

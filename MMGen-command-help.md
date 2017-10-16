@@ -1,5 +1,6 @@
 * [mmgen-addrgen](man-addrgen)
 * [mmgen-addrimport](man-addrimport)
+* [mmgen-autosign](man-autosign)
 * [mmgen-keygen](man-keygen)
 * [mmgen-passchg](man-passchg)
 * [mmgen-passgen](man-passgen)
