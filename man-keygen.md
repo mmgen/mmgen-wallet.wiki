@@ -42,7 +42,7 @@
 
 	  ADDRESS TYPES:
 	    'C','compressed'  - Compressed P2PKH address
-	    'S','segwit'      - Segwit P2SH-P2WPK address
+	    'S','segwit'      - Segwit P2SH-P2WPKH address
 	    'L','legacy'      - Legacy uncompressed address
 
 
@@ -70,4 +70,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.4                   October 2017                  MMGEN-KEYGEN(1)
+	  MMGEN v0.9.5                   November 2017                 MMGEN-KEYGEN(1)

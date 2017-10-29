@@ -1,4 +1,4 @@
-	  MMGEN-TXSEND:  Send a Bitcoin transaction signed by mmgen-txsign
+	  MMGEN-TXSEND:  Send a cryptocoin transaction signed by mmgen-txsign
 	  USAGE:         mmgen-txsend [opts] <signed transaction file>
 	  OPTIONS:
 	  -h, --help      Print this help message
@@ -8,4 +8,4 @@
 	  -s, --status    Get status of a sent transaction
 	  -y, --yes       Answer 'yes' to prompts, suppress non-essential output
 
-	  MMGEN v0.9.4                   October 2017                  MMGEN-TXSEND(1)
+	  MMGEN v0.9.5                   November 2017                 MMGEN-TXSEND(1)

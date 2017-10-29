@@ -1,4 +1,4 @@
-	  MMGEN-TOOL:  Perform various MMGen- and Bitcoin-related operations
+	  MMGEN-TOOL:  Perform various MMGen- and cryptocoin-related operations
 	  USAGE:       mmgen-tool [opts] <command> <command args>
 	  OPTIONS:
 	  -d, --outdir        d Specify an alternate directory 'd' for output
@@ -12,23 +12,23 @@
 
 	                                 COMMANDS
 
-	  Bitcoin address/key operations (compressed public keys supported):
-	    addr2hexaddr   - convert Bitcoin address from base58 to hex format
+	  Cryptocoin address/key operations (compressed public keys supported):
+	    addr2hexaddr   - convert coin address from base58 to hex format
 	    hex2wif        - convert a private key from hex to WIF format
-	    hexaddr2addr   - convert Bitcoin address from hex to base58 format
-	    privhex2addr   - generate Bitcoin address from private key in hex format
+	    hexaddr2addr   - convert coin address from hex to base58 format
+	    privhex2addr   - generate coin address from private key in hex format
 	    privhex2pubhex - generate a hex public key from a hex private key
 	    pubhex2addr    - convert a hex pubkey to an address
 	    pubhex2redeem_script - convert a hex pubkey to a witness redeem script
 	    wif2redeem_script - convert a WIF private key to a witness redeem script
 	    wif2segwit_pair - generate both a Segwit redeem script and address from WIF
-	    pubkey2addr    - convert Bitcoin public key to address
+	    pubkey2addr    - convert coin public key to address
 	    randpair       - generate a random private key/address pair
 	    randwif        - generate a random private key in WIF format
-	    wif2addr       - generate a Bitcoin address from a key in WIF format
+	    wif2addr       - generate a coin address from a key in WIF format
 	    wif2hex        - convert a private key from WIF to hex format
 
-	  Wallet/TX operations (bitcoind must be running):
+	  Wallet/TX operations (coin daemon must be running):
 	    getbalance    - like 'bitcoin-cli getbalance' but shows confirmed/unconfirmed,
 	                    spendable/unspendable balances for individual MMGen wallets
 	    listaddress   - list the specified MMGen address and its balance
@@ -91,4 +91,4 @@
 
 	  Type 'mmgen-tool help <command> for help on a particular command
 
-	  MMGEN v0.9.4                   October 2017                    MMGEN-TOOL(1)
+	  MMGEN v0.9.5                   November 2017                   MMGEN-TOOL(1)

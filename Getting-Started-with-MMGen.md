@@ -27,8 +27,7 @@
 	* <a href='#a_rbf_onl'>With an online (hot) wallet</a>
 	* <a href='#a_rbf_onf'>With an offline (cold storage) wallet</a>
 
-#### <a href='#a_ac'>Altcoin support</a>
-* <a href='#a_bch'>Bitcoin Cash (BCH)</a>
+#### <a href='#a_alt'>Forkcoin and Altcoin support (BCH,LTC)</a>
 
 ### <a name='a_i'>Preliminaries</a>
 
@@ -849,16 +848,17 @@ them in turn until you get a confirmation:
 		$ mmgen-txsend 124FFF[0.1,150].sigtx  # ...if this doesn't confirm, then
 		$ mmgen-txsend 73DABB[0.1,200].sigtx
 
-### <a name='a_ac'>Altcoin support</a>
+### <a name='a_alt'>Forkcoin and Altcoin support (BCH,LTC)</a>
 
-#### <a name='a_bch'>Bitcoin Cash (BCH)</a>
+To use MMGen with Bitcoin Cash (BCH) or Litecoin (LTC), first make sure the
+Bitcoin ABC or Litecoin daemon is properly installed
+([source][si])([binaries][bi]) and [running][p8].
 
-To use MMGen with Bitcoin Cash (BCH), first make sure the Bitcoin ABC
-daemon is properly installed ([source][si])([binaries][bi]), running and
-listening for RPC connections on [port 8442][p8].
+MMGen requires that the bitcoin-abc daemon be listening on non-standard
+[port 8442][p8].
 
-Then just add the `--coin=bch` option to all your MMGen commands.  It's that
-simple!
+Then just add the `--coin=bch` or `--coin=ltc` option to all your MMGen
+commands.  It's that simple!
 
 [01]: https://github.com/mmgen/mmgen/wiki/Tracking-and-spending-ordinary-Bitcoin-addresses
 [02]: https://tpfaucet.appspot.com

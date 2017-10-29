@@ -1,4 +1,4 @@
-	  MMGEN-TXCREATE:  Create a transaction with outputs to specified Bitcoin or MMGen addresses
+	  MMGEN-TXCREATE:  Create a transaction with outputs to specified coin or MMGen addresses
 	  USAGE:           mmgen-txcreate [opts]  <addr,amt> ... [change addr] [addr file] ...
 	  OPTIONS:
 	  -h, --help           Print this help message
@@ -44,4 +44,4 @@
 	  a plain decimal number, or as satoshis per byte, using an integer followed by
 	  the letter 's'.
 
-	  MMGEN v0.9.4                   October 2017                MMGEN-TXCREATE(1)
+	  MMGEN v0.9.5                   November 2017               MMGEN-TXCREATE(1)
