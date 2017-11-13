@@ -91,4 +91,4 @@
 
 	  Type 'mmgen-tool help <command> for help on a particular command
 
-	  MMGEN v0.9.5                   November 2017                   MMGEN-TOOL(1)
+	  MMGEN v0.9.6                   November 2017                   MMGEN-TOOL(1)

@@ -12,6 +12,7 @@
 	                       per byte (an integer followed by 's').  If omitted, fee
 	                       will be calculated using bitcoind's 'estimatefee' call
 	  -i, --info           Display unspent outputs and exit
+	  -L, --locktime     t Lock time (block height or unix seconds) (default: 0)
 	  -m, --minconf      n Minimum number of confirmations required to spend
 	                       outputs (default: 1)
 	  -q, --quiet          Suppress warnings; overwrite files without prompting
@@ -44,4 +45,4 @@
 	  a plain decimal number, or as satoshis per byte, using an integer followed by
 	  the letter 's'.
 
-	  MMGEN v0.9.5                   November 2017               MMGEN-TXCREATE(1)
+	  MMGEN v0.9.6                   November 2017               MMGEN-TXCREATE(1)

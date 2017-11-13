@@ -5,6 +5,7 @@
 * [mmgen-passchg](man-passchg)
 * [mmgen-passgen](man-passgen)
 * [mmgen-regtest](man-regtest)
+* [mmgen-split](man-split)
 * [mmgen-tool](man-tool)
 * [mmgen-txbump](man-txbump)
 * [mmgen-txcreate](man-txcreate)

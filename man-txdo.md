@@ -25,6 +25,7 @@
 	  -K, --key-generator  m Use method 'm' for public key generation
 	                         Options: 1:python-ecdsa 2:secp256k1
 	                         (default: 2)
+	  -L, --locktime       t Lock time (block height or unix seconds) (default: 0)
 	  -m, --minconf n        Minimum number of confirmations required to spend
 	                         outputs (default: 1)
 	  -M, --mmgen-keys-from-file f Provide keys for MMGen addresses in a key-
@@ -101,4 +102,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.5                   November 2017                   MMGEN-TXDO(1)
+	  MMGEN v0.9.6                   November 2017                   MMGEN-TXDO(1)
