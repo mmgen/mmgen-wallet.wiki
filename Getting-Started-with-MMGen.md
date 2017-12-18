@@ -27,7 +27,7 @@
 	* <a href='#a_rbf_onl'>With an online (hot) wallet</a>
 	* <a href='#a_rbf_onf'>With an offline (cold storage) wallet</a>
 
-#### <a href='#a_alt'>Forkcoin and Altcoin support (BCH,LTC)</a>
+#### <a href='#a_alt'>Forkcoin and Altcoin support (BCH,LTC,ETH,ETC,DASH,ZEC)</a>
 
 ### <a name='a_i'>Preliminaries</a>
 
@@ -848,7 +848,7 @@ them in turn until you get a confirmation:
 		$ mmgen-txsend 124FFF[0.1,150].sigtx  # ...if this doesn't confirm, then
 		$ mmgen-txsend 73DABB[0.1,200].sigtx
 
-### <a name='a_alt'>Forkcoin and Altcoin support (BCH,LTC)</a>
+### <a name='a_alt'>Forkcoin and Altcoin support (BCH,LTC,ETH,ETC,DASH,ZEC)</a>
 
 To use MMGen with Bitcoin Cash (BCH) or Litecoin (LTC), first make sure the
 Bitcoin ABC or Litecoin daemon is properly installed
@@ -859,6 +859,19 @@ MMGen requires that the bitcoin-abc daemon be listening on non-standard
 
 Then just add the `--coin=bch` or `--coin=ltc` option to all your MMGen
 commands.  It's that simple!
+
+Key and address generation is supported for ETH, ETC, DASH and ZEC.  The
+following examples show how to generate ten key/address pairs for each
+supported altcoin using your default wallet:
+
+		$ mmgen-keygen --coin=eth 1-10                # Ethereum
+		$ mmgen-keygen --coin=etc 1-10                # Ethereum Classic
+		$ mmgen-keygen --coin=dash 1-10               # DASH
+		$ mmgen-keygen --coin=zec 1-10                # Zcash t-address
+		$ mmgen-keygen --coin=zec --type=zcash_z 1-10 # Zcash z-address
+
+Encrypted key-address files can be decrypted using the command `mmgen-tool
+decrypt`.
 
 [01]: https://github.com/mmgen/mmgen/wiki/Tracking-and-spending-ordinary-Bitcoin-addresses
 [02]: https://tpfaucet.appspot.com

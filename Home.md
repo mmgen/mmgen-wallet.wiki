@@ -15,4 +15,4 @@
 
 > #### [Recovering your keys without the MMGen software](Recovering-Your-Keys-Without-the-MMGen-Software)
 
-> #### [Forkcoin and Altcoin support (BCH,LTC)](Getting-Started-with-MMGen#a_alt)
+> #### [Forkcoin and Altcoin support (BCH,LTC,ETH,ETC,DASH,ZEC)](Getting-Started-with-MMGen#a_alt)

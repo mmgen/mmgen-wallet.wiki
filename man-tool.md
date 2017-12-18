@@ -8,14 +8,15 @@
 	  -q, --quiet           Produce quieter output
 	  -r, --usr-randchars n Get 'n' characters of additional randomness from
 	                        user (min=10, max=80)
+	  -t, --type t          Specify address type (valid options: 'compressed','segwit','zcash_z')
 	  -v, --verbose         Produce more verbose output
 
 	                                 COMMANDS
 
 	  Cryptocoin address/key operations (compressed public keys supported):
 	    addr2hexaddr   - convert coin address from base58 to hex format
-	    hex2wif        - convert a private key from hex to WIF format
-	    hexaddr2addr   - convert coin address from hex to base58 format
+	    hex2wif        - convert a private key from hex to WIF format (use 'pubkey_type=zcash_z' for zcash-z key)
+	    pubhash2addr   - convert public key hash to address
 	    privhex2addr   - generate coin address from private key in hex format
 	    privhex2pubhex - generate a hex public key from a hex private key
 	    pubhex2addr    - convert a hex pubkey to an address
@@ -91,4 +92,4 @@
 
 	  Type 'mmgen-tool help <command> for help on a particular command
 
-	  MMGEN v0.9.5                   November 2017                   MMGEN-TOOL(1)
+	  MMGEN v0.9.599                 December 2017                   MMGEN-TOOL(1)

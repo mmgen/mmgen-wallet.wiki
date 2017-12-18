@@ -44,4 +44,4 @@
 	  behind the timelock, protection is contingent on getting the non-timelocked
 	  transaction reconfirmed before the timelock expires. Use at your own risk.
 
-	  MMGEN v0.9.5                   November 2017                  MMGEN-SPLIT(1)
+	  MMGEN v0.9.599                 December 2017                  MMGEN-SPLIT(1)

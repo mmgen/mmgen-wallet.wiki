@@ -37,8 +37,10 @@
 	  If available, the secp256k1 library will be used for address generation.
 
 	  ADDRESS TYPES:
-	    'C','compressed'  - Compressed P2PKH address
 	    'S','segwit'      - Segwit P2SH-P2WPKH address
+	    'C','compressed'  - Compressed P2PKH address
+	    'Z','zcash_z'     - Zcash z-address
+	    'E','ethereum'    - Ethereum address
 	    'L','legacy'      - Legacy uncompressed address
 
 
@@ -66,4 +68,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.5                   November 2017                MMGEN-ADDRGEN(1)
+	  MMGEN v0.9.599                 December 2017                MMGEN-ADDRGEN(1)

@@ -2,11 +2,7 @@
 
 > Install required Debian/Ubuntu packages:
 
-		$ sudo apt-get install python-pip python-dev python-pexpect python-ecdsa python-scrypt libssl-dev git autoconf libtool wipe python-setuptools libgmp-dev python-pysha3
-
-> Install the Python Cryptography Toolkit:
-
-		$ sudo -H pip install pycrypto
+		$ sudo apt-get install python-dev python-pexpect python-ecdsa python-scrypt libssl-dev git autoconf libtool wipe python-setuptools libgmp-dev python-crypto python-nacl python-pysha3
 
 > Install the secp256k1 library:
 
