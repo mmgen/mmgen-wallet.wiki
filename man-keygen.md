@@ -41,11 +41,12 @@
 	  If available, the secp256k1 library will be used for address generation.
 
 	  ADDRESS TYPES:
-	    'S','segwit'      - Segwit P2SH-P2WPKH address
 	    'C','compressed'  - Compressed P2PKH address
-	    'Z','zcash_z'     - Zcash z-address
 	    'E','ethereum'    - Ethereum address
+	    'M','monero'      - Monero address
 	    'L','legacy'      - Legacy uncompressed address
+	    'S','segwit'      - Segwit P2SH-P2WPKH address
+	    'Z','zcash_z'     - Zcash z-address
 
 
 	                        NOTES FOR ALL GENERATOR COMMANDS

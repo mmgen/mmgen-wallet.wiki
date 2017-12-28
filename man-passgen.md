@@ -5,6 +5,7 @@
 	  -h, --help            Print this help message
 	      --longhelp        Print help message for long options (common options)
 	  -b, --base32          Generate passwords in Base32 format instead of Base58
+	  -x, --hex             Generate passwords in raw hex format instead of Base58
 	  -d, --outdir       d  Output files to directory 'd' instead of working dir
 	  -e, --echo-passphrase Echo passphrase or mnemonic to screen upon entry
 	  -i, --in-fmt       f  Input is from wallet format 'f' (see FMT CODES below)
@@ -12,9 +13,9 @@
 	                        'f' at offset 'o' (comma-separated)
 	  -O, --old-incog-fmt   Specify old-format incognito input
 	  -L, --passwd-len   l  Specify length of generated passwords
-	                        (default: 20 chars [base58], 24 chars [base32]).
-	                        An argument of 'h' will generate passwords of half
-	                        the default length.
+	                        (default: 20 chars [base58], 24 chars [base32],
+	                        64 chars [hex]).  An argument of 'h' will generate
+	                        passwords of half the default length.
 	  -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
 	                        is required only for brainwallet and incognito inputs
 	                        with non-standard (< 256-bit) seed lengths
