@@ -22,22 +22,22 @@ Unpack the basic-bsdtar archive (in the MinGW archives) and copy the executable
 From the DOS prompt (i.e. “Command Line”), create the two base directories and
 move to the first of them:
 
-		> mkdir C:\mingw
-		> mkdir C:\msys
-		> cd C:\mingw
+	> mkdir C:\mingw
+	> mkdir C:\msys
+	> cd C:\mingw
 
 Unpack all the MinGW archives (except basic-bsdtar) by executing the following
 command for each archive:
 
-		> basic-bsdtar.exe -xf <path to MinGW archives>/<archive name>
+	> basic-bsdtar.exe -xf <path to MinGW archives>/<archive name>
 
 Now move the MSYS base directory:
 
-		> cd C:\msys
+	> cd C:\msys
 
 and unpack each MSYS archive in the same way:
 
-		> basic-bsdtar.exe -xf <path to MSYS archives>/<archive name>
+	> basic-bsdtar.exe -xf <path to MSYS archives>/<archive name>
 
 Add `C:\mingw\bin` to your user path.  Consult [this page][05] for instructions
 on how to do that.

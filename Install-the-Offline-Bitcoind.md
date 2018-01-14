@@ -6,7 +6,7 @@ binaries can be obtained [here][00].
 After installation, locate the bitcoind executable, place it on your execution
 path and start it with the command:
 
-		$ bitcoind -daemon -maxconnections=0
+	$ bitcoind -daemon -maxconnections=0
 
 Note that in the absence of a blockchain the daemon starts very quickly and
 uses practically no CPU once running.  Thus a low-powered computer such as a

@@ -19,12 +19,12 @@ separated by `/`, not `\`.  The root of the filesystem is `/`.  Drive letter
 Environmental variables may be viewed with the `env` command.  Individual
 variables may be viewed like this:
 
-		$ echo $PATH
+	$ echo $PATH
 
 and set like this:
 
-		$ PATH=$PATH:/home/<username>/bin
+	$ PATH=$PATH:/home/<username>/bin
 
 Sometimes variables must be exported to be visible to called programs:
 
-		$ export PATH
+	$ export PATH

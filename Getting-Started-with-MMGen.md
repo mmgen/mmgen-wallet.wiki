@@ -149,7 +149,9 @@ printed out on paper.
 Another highly recommended way to back up your wallet is to generate a mnemonic
 or seed file <a href='#a_ms'>as described below </a> and memorize it.  If you
 have an average or better memory, you'll find memorizing your mnemonic to be
-surprisingly easy.
+surprisingly easy. And the peace of mind that comes with knowing that your coins
+are recoverable **even if you lose all your physical backups** can't be
+overestimated.
 
 #### <a name='a_ga'>Generate addresses (offline computer)</a>
 
@@ -862,14 +864,16 @@ and Litecoin daemons are properly installed ([source][si])([binaries][bi]),
 [running][p8] and synced.
 
 MMGen requires that the bitcoin-abc daemon be listening on non-standard
-[RPC port 8442][p8].
+[RPC port 8442][p8].  If your daemon version is >= 0.16.2, you must use the
+`--usecashaddr=0` option.
 
 Then just add the `--coin=bch` or `--coin=ltc` option to all your MMGen
 commands.  It's that simple!
 
 #### <a name='a_es'>Enhanced key/address generation support for Zcash (ZEC) and Monero (XMR)</a>
 
-MMGen has complete key/address generation support for Zcash and Monero.
+MMGen's enhanced key/address generation support for Zcash and Monero includes
+**Zcash z-addresses** and automated Monero wallet creation.
 
 Generate ten Zcash z-address key/address pairs from your default wallet:
 
@@ -900,7 +904,7 @@ each address by running the following command
 and pasting in the key and password data when prompted.  Monerod must be
 running and `monero-wallet-cli` be located in your executable path.
 
-This process can be completely automated with the `mmgen-tool` utility:
+This process is completely automated by the `mmgen-tool` utility:
 
 	$ mmgen-tool keyaddrlist2monerowallet *XMR*.akeys.mmenc
 

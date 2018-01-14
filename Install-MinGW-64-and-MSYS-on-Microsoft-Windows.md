@@ -25,14 +25,14 @@ doing, then proceed onward.  Otherwise, you should install an easier-to use
 
 Execute the command
 
-		mkdir -p /c/mingw620/x86_64-620-posix-seh-rt_v5-rev1/mingw64
+	mkdir -p /c/mingw620/x86_64-620-posix-seh-rt_v5-rev1/mingw64
 
 Using your text editor within MSYS, create the file `/etc/fstab.conf` with the
 following two lines:
 
-		c:/mingw64 /mingw
-		c:/mingw64 /c/mingw620/x86_64-620-posix-seh-rt_v5-rev1/mingw64
-		
+	c:/mingw64 /mingw
+	c:/mingw64 /c/mingw620/x86_64-620-posix-seh-rt_v5-rev1/mingw64
+	
 Execute the command `mount /mingw`
 
 MSYS is a Unix-like environment.  If you're new to Unix, you're advised to learn
