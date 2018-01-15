@@ -6,7 +6,7 @@
 
 > Install fast ed25519 Python package (optional, but recommended for Monero addresses):
 
-	$ sudo pip install ed25519ll
+	$ sudo -H pip install ed25519ll
 
 > Install the secp256k1 library:
 
