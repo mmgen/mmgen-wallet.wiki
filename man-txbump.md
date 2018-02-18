@@ -77,4 +77,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.6                   January 2018                  MMGEN-TXBUMP(1)
+	  MMGEN v0.9.7                   February 2018                 MMGEN-TXBUMP(1)

@@ -37,6 +37,9 @@
 	    txview        - show raw/signed MMGen transaction in human-readable form
 	    twview        - view tracking wallet
 
+	    keyaddrlist2monerowallets - create Monero wallets from key-address list
+	    syncmonerowallets         - sync Monero wallets from key-address list
+
 	  General utilities:
 	    hexdump      - encode data into formatted hexadecimal form (file or stdin)
 	    unhexdump    - decode formatted hexadecimal data (file or stdin)
@@ -92,4 +95,4 @@
 
 	  Type 'mmgen-tool help <command> for help on a particular command
 
-	  MMGEN v0.9.6                   January 2018                    MMGEN-TOOL(1)
+	  MMGEN v0.9.7                   February 2018                   MMGEN-TOOL(1)
