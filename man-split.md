@@ -18,6 +18,7 @@
 	  -L, --locktime     t Lock time (block height or unix seconds)
 	                       (default: current block height)
 
+
 	  This command creates two transactions: one (with the timelock) to be broadcast
 	  on the long chain and one on the short chain after a replayable chain fork.
 	  Only MMGen addresses may be spent to.
@@ -44,4 +45,4 @@
 	  behind the timelock, protection is contingent on getting the non-timelocked
 	  transaction reconfirmed before the timelock expires. Use at your own risk.
 
-	  MMGEN v0.9.7                   February 2018                  MMGEN-SPLIT(1)
+	  MMGEN v0.9.8                   May 2018                       MMGEN-SPLIT(1)

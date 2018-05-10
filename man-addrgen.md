@@ -7,6 +7,8 @@
 	  -c, --print-checksum  Print address list checksum and exit
 	  -d, --outdir       d  Output files to directory 'd' instead of working dir
 	  -e, --echo-passphrase Echo passphrase or mnemonic to screen upon entry
+	  -E, --use-internal-ed25519-mod  Use (slow) internal ed25519 module for Monero
+	                        address generation, even if ed25519ll is installed
 	  -i, --in-fmt       f  Input is from wallet format 'f' (see FMT CODES below)
 	  -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
 	                        'f' at offset 'o' (comma-separated)
@@ -38,6 +40,7 @@
 
 	  ADDRESS TYPES:
 	    'C','compressed'  - Compressed P2PKH address
+	    'B','bech32'      - Native Segwit (Bech32) address
 	    'E','ethereum'    - Ethereum address
 	    'M','monero'      - Monero address
 	    'L','legacy'      - Legacy uncompressed address
@@ -69,4 +72,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.7                   February 2018                MMGEN-ADDRGEN(1)
+	  MMGEN v0.9.8                   May 2018                     MMGEN-ADDRGEN(1)

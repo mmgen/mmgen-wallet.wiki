@@ -12,9 +12,10 @@
 	  -r, --rescan       Rescan the blockchain.  Required if address to import is
 	                     on the blockchain and has a balance.  Rescanning is slow.
 
+
 	  This command can also be used to update the comment fields of addresses already
 	  in the tracking wallet.
 
 	  The --batch and --rescan options cannot be used together.
 
-	  MMGEN v0.9.7                   February 2018             MMGEN-ADDRIMPORT(1)
+	  MMGEN v0.9.8                   May 2018                  MMGEN-ADDRIMPORT(1)

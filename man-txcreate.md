@@ -18,7 +18,9 @@
 	  -q, --quiet          Suppress warnings; overwrite files without prompting
 	  -r, --rbf            Make transaction BIP 125 replaceable (replace-by-fee)
 	  -v, --verbose        Produce more verbose output
+	  -V, --vsize-adj    f Adjust transaction's estimated vsize by factor 'f'
 	  -y, --yes            Answer 'yes' to prompts, suppress non-essential output
+
 
 	  The transaction's outputs are specified on the command line, while its inputs
 	  are chosen from a list of the user's unpent outputs via an interactive menu.
@@ -45,4 +47,4 @@
 	  a plain decimal number, or as satoshis per byte, using an integer followed by
 	  the letter 's'.
 
-	  MMGEN v0.9.7                   February 2018               MMGEN-TXCREATE(1)
+	  MMGEN v0.9.8                   May 2018                    MMGEN-TXCREATE(1)

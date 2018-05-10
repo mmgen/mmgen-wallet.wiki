@@ -40,8 +40,10 @@
 	  -r, --rbf              Make transaction BIP 125 (replace-by-fee) replaceable
 	  -q, --quiet            Suppress warnings; overwrite files without prompting
 	  -v, --verbose          Produce more verbose output
+	  -V, --vsize-adj      f Adjust transaction's estimated vsize by factor 'f'
 	  -y, --yes             Answer 'yes' to prompts, suppress non-essential output
 	  -z, --show-hash-presets Show information on available hash presets
+
 
 	  The transaction's outputs are specified on the command line, while its inputs
 	  are chosen from a list of the user's unpent outputs via an interactive menu.
@@ -102,4 +104,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.7                   February 2018                   MMGEN-TXDO(1)
+	  MMGEN v0.9.8                   May 2018                        MMGEN-TXDO(1)

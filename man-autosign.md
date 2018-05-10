@@ -61,4 +61,4 @@
 
 	  This command is currently available only on Linux-based platforms.
 
-	  MMGEN v0.9.7                   February 2018               MMGEN-AUTOSIGN(1)
+	  MMGEN v0.9.8                   May 2018                    MMGEN-AUTOSIGN(1)

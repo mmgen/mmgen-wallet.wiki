@@ -38,6 +38,7 @@
 	  -y, --yes             Answer 'yes' to prompts, suppress non-essential output
 	  -z, --show-hash-presets Show information on available hash presets
 
+
 	  FEE SPECIFICATION: Transaction fees, both on the command line and at the
 	  interactive prompt, may be specified as either absolute BTC amounts, using
 	  a plain decimal number, or as satoshis per byte, using an integer followed by
@@ -77,4 +78,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.7                   February 2018                 MMGEN-TXBUMP(1)
+	  MMGEN v0.9.8                   May 2018                      MMGEN-TXBUMP(1)

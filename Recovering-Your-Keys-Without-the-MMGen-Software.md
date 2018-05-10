@@ -107,6 +107,7 @@ Linux or other Unix-like system.
 > | LTC legacy                               | `ltc:legacy`             |
 > | LTC compressed                           | `ltc:compressed`         |
 > | LTC Segwit                               | `ltc:segwit`             |
+> | LTC Bech32                               | `ltc:bech32`             |
 > | DASH legacy                              | `dash:legacy`            |
 > | DASH compressed                          | `dash:compressed`        |
 > | ETH                                      | `eth`                    |
