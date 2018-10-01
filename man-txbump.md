@@ -8,8 +8,9 @@
 	  -c, --comment-file   f Source the transaction's comment from file 'f'
 	  -d, --outdir         d Specify an alternate directory 'd' for output
 	  -e, --echo-passphrase  Print passphrase to screen when typing it
-	  -f, --tx-fee         f Transaction fee, as a decimal BTC amount or in
-	                         satoshis per byte (an integer followed by 's')
+	  -f, --tx-fee         f Transaction fee, as a decimal BTC amount or as
+	                         satoshis per byte (an integer followed by s).
+	                         See FEE SPECIFICATION below.
 	  -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
 	                        'f' at offset 'o' (comma-separated)
 	  -i, --in-fmt         f Input is from wallet format 'f' (see FMT CODES below)
@@ -42,7 +43,7 @@
 	  FEE SPECIFICATION: Transaction fees, both on the command line and at the
 	  interactive prompt, may be specified as either absolute BTC amounts, using
 	  a plain decimal number, or as satoshis per byte, using an integer followed by
-	  the letter 's'.
+	  's', for satoshi.
 
 	  Transactions may contain both MMGen or non-MMGen input addresses.
 

@@ -11,10 +11,10 @@
 	  -C, --tx-confs       c Desired number of confirmations (default: 3)
 	  -d, --outdir         d Specify an alternate directory 'd' for output
 	  -e, --echo-passphrase  Print passphrase to screen when typing it
-	  -f, --tx-fee         f Transaction fee, as a decimal BTC amount or in
-	                         satoshis per byte (an integer followed by 's').
-	                         If omitted, bitcoind's 'estimatefee' will be used
-	                         to calculate the fee.
+	  -f, --tx-fee         f Transaction fee, as a decimal BTC amount or as
+	                         satoshis per byte (an integer followed by s).
+	                         See FEE SPECIFICATION below.  If omitted, fee will be
+	                         calculated using network fee estimation.
 	  -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
 	                        'f' at offset 'o' (comma-separated)
 	  -i, --in-fmt         f Input is from wallet format 'f' (see FMT CODES below)
@@ -41,7 +41,7 @@
 	  -q, --quiet            Suppress warnings; overwrite files without prompting
 	  -v, --verbose          Produce more verbose output
 	  -V, --vsize-adj      f Adjust transaction's estimated vsize by factor 'f'
-	  -y, --yes             Answer 'yes' to prompts, suppress non-essential output
+	  -y, --yes              Answer 'yes' to prompts, suppress non-essential output
 	  -z, --show-hash-presets Show information on available hash presets
 
 
@@ -49,11 +49,11 @@
 	  are chosen from a list of the user's unpent outputs via an interactive menu.
 
 	  If the transaction fee is not specified on the command line (see FEE
-	  SPECIFICATION below), it will be calculated dynamically using bitcoind's
-	  "estimatefee" function for the default (or user-specified) number of
-	  confirmations.  If "estimatefee" fails, the user will be prompted for a fee.
+	  SPECIFICATION below), it will be calculated dynamically using network fee
+	  estimation for the default (or user-specified) number of confirmations.
+	  If network fee estimation fails, the user will be prompted for a fee.
 
-	  Dynamic ("estimatefee") fees will be multiplied by the value of '--tx-fee-adj',
+	  Network-estimated fees will be multiplied by the value of '--tx-fee-adj',
 	  if specified.
 
 	  Ages of transactions are approximate based on an average block discovery
@@ -68,7 +68,7 @@
 	  FEE SPECIFICATION: Transaction fees, both on the command line and at the
 	  interactive prompt, may be specified as either absolute BTC amounts, using
 	  a plain decimal number, or as satoshis per byte, using an integer followed by
-	  the letter 's'.
+	  's', for satoshi.
 
 	  Transactions may contain both MMGen or non-MMGen input addresses.
 

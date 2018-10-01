@@ -8,9 +8,10 @@
 	  -c, --comment-file f Source the transaction's comment from file 'f'
 	  -C, --tx-confs     c Desired number of confirmations (default: 3)
 	  -d, --outdir       d Specify an alternate directory 'd' for output
-	  -f, --tx-fee       f Transaction fee, as a decimal BTC amount or in satoshis
-	                       per byte (an integer followed by 's').  If omitted, fee
-	                       will be calculated using bitcoind's 'estimatefee' call
+	  -f, --tx-fee       f Transaction fee, as a decimal BTC amount or as
+	                       satoshis per byte (an integer followed by s).
+	                       See FEE SPECIFICATION below.  If omitted, fee will be
+	                       calculated using network fee estimation.
 	  -i, --info           Display unspent outputs and exit
 	  -L, --locktime     t Lock time (block height or unix seconds) (default: 0)
 	  -m, --minconf      n Minimum number of confirmations required to spend
@@ -26,11 +27,11 @@
 	  are chosen from a list of the user's unpent outputs via an interactive menu.
 
 	  If the transaction fee is not specified on the command line (see FEE
-	  SPECIFICATION below), it will be calculated dynamically using bitcoind's
-	  "estimatefee" function for the default (or user-specified) number of
-	  confirmations.  If "estimatefee" fails, the user will be prompted for a fee.
+	  SPECIFICATION below), it will be calculated dynamically using network fee
+	  estimation for the default (or user-specified) number of confirmations.
+	  If network fee estimation fails, the user will be prompted for a fee.
 
-	  Dynamic ("estimatefee") fees will be multiplied by the value of '--tx-fee-adj',
+	  Network-estimated fees will be multiplied by the value of '--tx-fee-adj',
 	  if specified.
 
 	  Ages of transactions are approximate based on an average block discovery
@@ -45,6 +46,6 @@
 	  FEE SPECIFICATION: Transaction fees, both on the command line and at the
 	  interactive prompt, may be specified as either absolute BTC amounts, using
 	  a plain decimal number, or as satoshis per byte, using an integer followed by
-	  the letter 's'.
+	  's', for satoshi.
 
 	  MMGEN v0.9.8                   May 2018                    MMGEN-TXCREATE(1)

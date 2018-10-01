@@ -201,6 +201,9 @@ one:
 
 And so on and so forth, until we've generated all the keys we need: three, in our case.
 
+If we're generating keys for Ethereum and Monero, our work is done: the raw
+hexadecimal keys are all we need.  Otherwise, read on.
+
 #### <a name='a_hpw'>Converting the hex value to a password (password example)</a>
 
 If it's passwords we're generating, we must now convert our hex key to the
