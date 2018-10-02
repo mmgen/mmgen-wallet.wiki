@@ -15,4 +15,4 @@
 
 > #### [Recovering your keys without the MMGen software](Recovering-Your-Keys-Without-the-MMGen-Software)
 
-> #### [Forkcoin and Altcoin support (BCH,LTC,ETH,ETC,ZEC,XMR and 144 Bitcoin-derived alts)](Getting-Started-with-MMGen#a_alt)
+> #### [Altcoin and Forkcoin support (ETH,ETC,XMR,ZEC,LTC,BCH and 144 Bitcoin-derived alts)](Altcoin-and-Forkcoin-Support)
