@@ -1,31 +1,31 @@
 ## Table of Contents
 
-#### <a href='#a_i'>Preliminaries</a>
-* <a href='#a_bb'>Before you begin</a>
-* <a href='#a_iv'>Invocation</a>
-* <a href='#a_cf'>Configuration file</a>
-* <a href='#a_ts'>Bob and Alice regtest mode</a>
+#### [Preliminaries](#a_i)
+* [Before you begin](#a_bb)
+* [Invocation](#a_iv)
+* [Configuration file](#a_cf)
+* [Bob and Alice regtest mode](#a_ts)
 
-#### <a href='#a_bo'>Basic Operations</a>
-* <a href='#a_gw'>Generate an MMGen wallet</a>
-* <a href='#a_ga'>Generate addresses</a>
-* <a href='#a_ia'>Import addresses</a>
-* <a href='#a_ct'>Create a transaction</a>
-* <a href='#a_sg'>Sign a transaction</a>
-* <a href='#a_st'>Send a transaction</a>
+#### [Basic Operations](#a_bo)
+* [Generate an MMGen wallet](#a_gw)
+* [Generate addresses](#a_ga)
+* [Import addresses](#a_ia)
+* [Create a transaction](#a_ct)
+* [Sign a transaction](#a_sg)
+* [Send a transaction](#a_st)
 
-#### <a href='#a_af'>Additional Features</a>
-* <a href='#a_ms'>Using the mnemonic, seed and hexseed formats</a>
-* <a href='#a_ai'>Mnemonics, seeds and hexseeds: additional information</a>
-* <a href='#a_ic'>Incognito wallets</a>
-	* <a href='#a_hi'>Hidden incognito wallets</a>
+#### [Additional Features](#a_af)
+* [Using the mnemonic, seed and hexseed formats](#a_ms)
+* [Mnemonics, seeds and hexseeds: additional information](#a_ai)
+* [Incognito wallets](#a_ic)
+	* [Hidden incognito wallets](#a_hi)
 
-#### <a href='#a_at'>Advanced Topics</a>
-* <a href='#a_hw'>Hot wallets and key-address files</a>
-* <a href='#a_fee'>Transaction Fees</a>
-* <a href='#a_rbf'>BIP 125 replace-by-fee (RBF) transactions</a>
-	* <a href='#a_rbf_onl'>With an online (hot) wallet</a>
-	* <a href='#a_rbf_onf'>With an offline (cold storage) wallet</a>
+#### [Advanced Topics](#a_at)
+* [Hot wallets and key-address files](#a_hw)
+* [Transaction Fees](#a_fee)
+* [BIP 125 replace-by-fee (RBF) transactions](#a_rbf)
+	* [With an online (hot) wallet](#a_rbf_onl)
+	* [With an offline (cold storage) wallet](#a_rbf_onf)
 
 ### <a name='a_i'>Preliminaries</a>
 
@@ -142,8 +142,8 @@ Since the wallet is a small, humanly readable ASCII file, it can easily be
 printed out on paper.
 
 Another highly recommended way to back up your wallet is to generate a mnemonic
-or seed file <a href='#a_ms'>as described below </a> and memorize it.  If you
-have an average or better memory, you'll find memorizing your mnemonic to be
+or seed file [as described below](#a_ms) and memorize it.  If you have an
+average or better memory, you'll find memorizing your mnemonic to be
 surprisingly easy. And the peace of mind that comes with knowing that your coins
 are recoverable **even if you lose all your physical backups** can't be
 overestimated.

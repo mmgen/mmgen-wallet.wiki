@@ -1,24 +1,24 @@
 ## Table of Contents
 
-#### <a href='#a_eth'>Full support for Ethereum (ETH), Ethereum Classic (ETC) and ERC20 Tokens</a>
-* <a href='#a_par'>Install and run Parity Ethereum</a>
-* <a href='#a_pe'>Install the Pyethereum library</a>
-* <a href='#a_tx'>Transacting and other basic operations</a>
-* <a href='#a_dt'>Creating and deploying ERC20 tokens</a>
+#### [Full support for Ethereum (ETH), Ethereum Classic (ETC) and ERC20 Tokens](#a_eth)
+* [Install and run Parity Ethereum](#a_par)
+* [Install the Pyethereum library](#a_pe)
+* [Transacting and other basic operations](#a_tx)
+* [Creating and deploying ERC20 tokens](#a_dt)
 
-#### <a href='#a_bch'>Full support for Bcash (BCH) and Litecoin</a>
+#### [Full support for Bcash (BCH) and Litecoin](#a_bch)
 
-#### <a href='#a_es'>Enhanced key/address generation support for Monero (XMR) and Zcash (ZEC)</a>
+#### [Enhanced key/address generation support for Monero (XMR) and Zcash (ZEC)](#a_es)
 
-#### <a href='#a_kg'>Key/address generation support for 144 Bitcoin-derived altcoins</a>
+#### [Key/address generation support for 144 Bitcoin-derived altcoins](#a_kg)
 
-#### <a name='a_eth'>Full support for Ethereum (ETH), Ethereum Classic (ETC) and ERC20 Tokens</a>
+### <a name='a_eth'>Full support for Ethereum (ETH), Ethereum Classic (ETC) and ERC20 Tokens</a>
 
 Ethereum, Ethereum Classic and ERC20 tokens are fully supported by MMGen, on the
 same level as Bitcoin.  In addition, ERC20 token creation and deployment are
 supported via the `create-token.py` script.
 
-##### <a name='a_par'>Install and run Parity Ethereum</a>
+#### <a name='a_par'>Install and run Parity Ethereum</a>
 
 MMGen uses Parity to communicate with the Ethereum blockchain.  For information
 on installing Parity on your system, visit the Parity Ethereum [homepage][h] or
@@ -39,7 +39,7 @@ To run the daemon offline, use `--mode=offline`, otherwise `--mode=active`.
 You may require other options as well.  Consult `parity --help` for the full
 list.
 
-##### <a name='a_pe'>Install the Pyethereum library</a>
+#### <a name='a_pe'>Install the Pyethereum library</a>
 
 Signing of ETH and ETC transactions is handled by the [pyethereum][y] library.
 Unfortunately, Python 2 is not reliably supported by recent versions of
@@ -92,7 +92,7 @@ Basic operations with ETH, ETC and ERC20 tokens work as described in the
 * Fees are expressed in Gas price, e.g. `12G` for 12 Gwei or `1000M` for 1000
   Mwei.  This works both at the command line and interactive prompt.
 
-**Transacting example:**
+##### Transacting example:
 
 *Note: All addresses and filenames in the examples to follow are bogus.  You
 must replace them with real ones.*
@@ -140,7 +140,7 @@ Install the Solidity compiler (`solc`) on your system:
 
 	$ sudo apt-get install solc
 
-**Token creation/deployment example:**
+##### Token creation/deployment example:
 
 *Note: All addresses and filenames in the examples to follow are bogus.  You
 must replace them with real ones.*
@@ -173,7 +173,7 @@ View your MFT tracking wallet:
 Other token parameters can also be customized.  Type `scripts/create-token.py --help`
 for details.
 
-#### <a name='a_bch'>Full support for Bcash (BCH) and Litecoin</a>
+### <a name='a_bch'>Full support for Bcash (BCH) and Litecoin</a>
 
 Bcash and Litecoin are fully supported by MMGen, on the same level as Bitcoin.
 
@@ -188,7 +188,7 @@ MMGen requires that the bitcoin-abc daemon be listening on non-standard
 Then just add the `--coin=bch` or `--coin=ltc` option to all your MMGen
 commands.  It's that simple!
 
-#### <a name='a_es'>Enhanced key/address generation support for Monero (XMR) and Zcash (ZEC)</a>
+### <a name='a_es'>Enhanced key/address generation support for Monero (XMR) and Zcash (ZEC)</a>
 
 MMGen's enhanced key/address generation support for Zcash and Monero includes
 **Zcash z-addresses** and automated Monero wallet creation.
@@ -242,7 +242,7 @@ includes another utility:
 This command also requires no user interaction, a very handy feature when you
 have a large batch of wallets requiring long sync times.
 
-#### <a name='a_kg'>Key/address generation support for 144 Bitcoin-derived altcoins</a>
+### <a name='a_kg'>Key/address generation support for 144 Bitcoin-derived altcoins</a>
 
 To generate key/address pairs for these coins, just specify the coin's symbol
 with the `--coin` argument:
