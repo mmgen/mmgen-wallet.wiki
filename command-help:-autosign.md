@@ -1,0 +1,64 @@
+	  MMGEN-AUTOSIGN:  Auto-sign MMGen transactions
+	  USAGE:           mmgen-autosign [opts] [command]
+	  OPTIONS:
+	  -h, --help          Print this help message
+	      --longhelp      Print help message for long options (common options)
+	  -c, --coins c       Coins to sign for (comma-separated list)
+	  -l, --led           Use status LED to signal standby, busy and error
+	  -m, --mountpoint m  Specify an alternate mountpoint (default: '/mnt/tx')
+	  -s, --stealth-led   Stealth LED mode - signal busy and error only, and only
+	                      after successful authorization.
+	  -q, --quiet         Produce quieter output
+	  -v, --verbose       Produce more verbose output
+
+
+	                                COMMANDS
+
+	  gen_key - generate the wallet encryption key and copy it to '/mnt/tx/tx'
+	  setup   - generate the wallet encryption key and wallet
+	  wait    - start in loop mode: wait-mount-sign-unmount-wait
+
+
+	                               USAGE NOTES
+
+	  If invoked with no command, the program mounts a removable device containing
+	  MMGen transactions, signs any unsigned transactions, unmounts the removable
+	  device and exits.
+
+	  If invoked with 'wait', the program waits in a loop, mounting, signing and
+	  unmounting every time the removable device is inserted.
+
+	  On supported platforms (currently Orange Pi and Raspberry Pi boards), the
+	  status LED indicates whether the program is busy or in standby mode, i.e.
+	  ready for device insertion or removal.
+
+	  The removable device must have a partition labeled MMGEN_TX and a user-
+	  writable directory '/tx', where unsigned MMGen transactions are placed.
+
+	  On the signing machine the mount point '/mnt/tx' must exist and /etc/fstab
+	  must contain the following entry:
+
+	      LABEL='MMGEN_TX' /mnt/tx auto noauto,user 0 0
+
+	  Transactions are signed with a wallet on the signing machine (in the directory
+	  '/dev/shm/autosign') encrypted with a 64-character hexadecimal password on the
+	  removable device.
+
+	  The password and wallet can be created in one operation by invoking the
+	  command with 'setup' with the removable device inserted.  The user will be
+	  prompted for a seed mnemonic.
+
+	  Alternatively, the password and wallet can be created separately by first
+	  invoking the command with 'gen_key' and then creating and encrypting the
+	  wallet using the -P (--passwd-file) option:
+
+	      $ mmgen-walletconv -r0 -q -iwords -d/dev/shm/autosign -p1 -P/mnt/tx/tx/autosign.key -Llabel
+
+	  Note that the hash preset must be '1'.  Multiple wallets are permissible.
+
+	  For good security, it's advisable to re-generate a new wallet and key for
+	  each signing session.
+
+	  This command is currently available only on Linux-based platforms.
+
+	  MMGEN v0.9.8                   May 2018                    MMGEN-AUTOSIGN(1)

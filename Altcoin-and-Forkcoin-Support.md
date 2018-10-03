@@ -10,7 +10,7 @@
 
 #### <a href='#a_es'>Enhanced key/address generation support for Monero (XMR) and Zcash (ZEC)</a>
 
-#### <a href='#a_kg'>Key/address generation support for ETH, ETC and 144 Bitcoin-derived altcoins</a>
+#### <a href='#a_kg'>Key/address generation support for 144 Bitcoin-derived altcoins</a>
 
 #### <a name='a_eth'>Full support for Ethereum (ETH), Ethereum Classic (ETC) and ERC20 Tokens</a>
 
@@ -49,10 +49,7 @@ This can be done easily with the [pip][P] Python package installer.
 First install the following dependencies:
 
 	$ pip install rlp==0.6.0 # the version is important here!
-	$ pip install pysha3
-	$ pip install future
-	$ pip install PyYAML
-	$ pip install py_ecc
+	$ pip install future pysha3 PyYAML py_ecc
 
 Now install the library itself.  You could try doing this the usual way:
 
@@ -97,8 +94,8 @@ Basic operations with ETH, ETC and ERC20 tokens work as described in the
 
 **Transacting example:**
 
-*Note: All addresses in the examples to follow are bogus.  You must replace them
-with real ones.*
+*Note: All addresses and filenames in the examples to follow are bogus.  You
+must replace them with real ones.*
 
 Generate some ETH addresses with your default wallet:
 
@@ -144,6 +141,9 @@ Install the Solidity compiler (`solc`) on your system:
 	$ sudo apt-get install solc
 
 **Token creation/deployment example:**
+
+*Note: All addresses and filenames in the examples to follow are bogus.  You
+must replace them with real ones.*
 
 Create a token 'MFT' with default parameters, owned by `ddeeff...` (`ABCDABCD:E:1`):
 
@@ -242,7 +242,7 @@ includes another utility:
 This command also requires no user interaction, a very handy feature when you
 have a large batch of wallets requiring long sync times.
 
-#### <a name='a_kg'>Key/address generation support for ETH, ETC and 144 Bitcoin-derived altcoins</a>
+#### <a name='a_kg'>Key/address generation support for 144 Bitcoin-derived altcoins</a>
 
 To generate key/address pairs for these coins, just specify the coin's symbol
 with the `--coin` argument:
@@ -287,3 +287,6 @@ Project.
 [bo]: https://github.com/mmgen/mmgen/wiki/Getting-Started-with-MMGen#a_bo
 [U]: https://github.com/mmgen/MMGenLive/blob/master/home.mmgen/bin/mmlive-daemon-upgrade
 [X]: https://github.com/mmgen/mmgen/wiki/man-autosign
+[si]: Install-Bitcoind-from-Source-on-Debian-or-Ubuntu-Linux
+[bi]: Install-Bitcoind#a_d
+[p8]: Install-Bitcoind#a_r
