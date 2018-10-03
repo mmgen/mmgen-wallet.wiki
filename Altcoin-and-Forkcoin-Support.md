@@ -284,9 +284,9 @@ Project.
 [l]: https://github.com/mmgen/MMGenLive
 [y]: https://github.com/ethereum/pyethereum
 [P]: https://pypi.org/project/pip
-[bo]: https://github.com/mmgen/mmgen/wiki/Getting-Started-with-MMGen#a_bo
 [U]: https://github.com/mmgen/MMGenLive/blob/master/home.mmgen/bin/mmlive-daemon-upgrade
-[X]: https://github.com/mmgen/mmgen/wiki/autosign-[MMGen-command-help]
+[X]: autosign-[MMGen-command-help]
+[bo]: Getting-Started-with-MMGen#a_bo
 [si]: Install-Bitcoind-from-Source-on-Debian-or-Ubuntu-Linux
 [bi]: Install-Bitcoind#a_d
 [p8]: Install-Bitcoind#a_r
