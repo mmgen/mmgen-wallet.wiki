@@ -246,8 +246,9 @@ key in the key/address file by running the following command:
 
 	$ monero-wallet-cli --generate-from-spend-key MyMoneroWallet
 
-and pasting in the key and password data when prompted.  Monerod must be
-running and `monero-wallet-cli` be located in your executable path.
+and pasting in the key and password data when prompted.  [Monerod][M] must be
+installed and running and `monero-wallet-cli` be located in your executable
+path.
 
 To save your time and labor, the `mmgen-tool` utility includes a command that
 completely automates this process:
@@ -311,6 +312,7 @@ Project.
 [l]: https://github.com/mmgen/MMGenLive
 [y]: https://github.com/ethereum/pyethereum
 [P]: https://pypi.org/project/pip
+[M]: https://getmonero.org/downloads/#linux
 [U]: https://github.com/mmgen/MMGenLive/blob/master/home.mmgen/bin/mmlive-daemon-upgrade
 [X]: autosign-[MMGen-command-help]
 [bo]: Getting-Started-with-MMGen#a_bo
