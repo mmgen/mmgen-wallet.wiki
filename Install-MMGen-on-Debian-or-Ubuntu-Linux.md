@@ -3,11 +3,11 @@
 > Install required Debian/Ubuntu packages:
 
 	$ sudo apt-get install autoconf git libgmp-dev libssl-dev libtool wipe
-	$ sudo apt-get install python3-dev python3-ecdsa python3-pexpect python3-scrypt python3-setuptools python3-crypto python3-nacl python3-pip
+	$ sudo apt-get install python3-dev python3-ecdsa python3-pexpect python3-setuptools python3-crypto python3-nacl python3-pip
 
-> Install fast ed25519 Python package (optional, but recommended for Monero addresses):
+> Install the scrypt library:
 
-	$ sudo -H pip3 install ed25519ll
+	$ sudo -H pip3 install scrypt
 
 > Install the secp256k1 library:
 
@@ -27,13 +27,23 @@
 	$ git checkout stable_linux
 	$ sudo ./setup.py install
 	$ cd ..
+	$ sudo chmod o+rx /usr/local/share/mmgen # this may be required for Armbian systems
 
 > Install the bitcoind daemon(s):
 
 > To install prebuilt binaries, go [here][01].  To install from source, go
 > [here][02].
 
-#### Note for offline machines:
+#### <a name='a_a'>*Note for Armbian systems:*</a>
+
+> Due to a bug in the Python 3.5 implementation used in current Armbian
+> distributions, the following commands may be required after installing Python
+> packages from source or via pip:
+
+	$ sudo find  /usr/local/lib/python3.5 -exec chmod o+r {} \;
+	$ sudo find  /usr/local/lib/python3.5 -type d -exec chmod o+x {} \;
+
+#### *Note for offline machines:*
 
 > Naturally, your offline machine must be connected to the Internet to retrieve
 > and install the above packages as described above.  This is normally not a

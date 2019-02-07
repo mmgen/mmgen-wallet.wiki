@@ -1,3 +1,5 @@
+#### [*Note for Armbian systems*](Install-MMGen-on-Debian-or-Ubuntu-Linux#a_a)
+
 ## Table of Contents
 
 #### [Full support for Ethereum (ETH), Ethereum Classic (ETC) and ERC20 Tokens](#a_eth)
@@ -8,7 +10,9 @@
 
 #### [Full support for Bcash (BCH) and Litecoin](#a_bch)
 
-#### [Enhanced key/address generation support for Monero (XMR) and Zcash (ZEC)](#a_es)
+#### [Key/address generation for Zcash (ZEC)](#a_zec)
+
+#### [Key/address generation and wallet creation/syncing for Monero (XMR)](#a_xmr)
 
 #### [Key/address generation support for 144 Bitcoin-derived altcoins](#a_kg)
 
@@ -215,7 +219,7 @@ MMGen requires that the bitcoin-abc daemon be listening on non-standard
 Then just add the `--coin=bch` or `--coin=ltc` option to all your MMGen
 commands.  It's that simple!
 
-### <a name='a_es'>Enhanced key/address generation support for Monero (XMR) and Zcash (ZEC)</a>
+### <a name='a_zec'>Key/address generation for Zcash (ZEC)</a>
 
 MMGen's enhanced key/address generation support for Zcash and Monero includes
 **Zcash z-addresses** and automated Monero wallet creation.
@@ -234,6 +238,13 @@ non-standard Scrypt hash preset, take care to remember it.
 To generate Zcash t-addresses, just omit the `--type` argument:
 
 	$ mmgen-keygen --coin=zec 1-10
+
+### <a name='a_xmr'>Key/address generation and wallet creation/syncing for Monero (XMR)</a>
+
+Install the following dependencies:
+
+	$ sudo -H pip3 install pysha3
+	$ sudo -H pip3 install ed25519ll # optional, but greatly speeds up address generation
 
 Generate ten Monero address pairs from your default wallet:
 
