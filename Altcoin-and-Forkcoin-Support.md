@@ -146,7 +146,7 @@ Clone the repository and build:
 	$ git clone --recursive https://github.com/ethereum/solidity.git
 	$ cd solidity
 	$ git checkout v0.5.3
-	$ ./scripts/install_deps.sh
+	$ ./scripts/install_deps.sh # RPi users: Edit this script, adding DISTRO='Debian' after line 55
 	$ mkdir build
 	$ cd build
 	$ cmake ..
