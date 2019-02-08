@@ -61,8 +61,8 @@ broken, so we must get a more recent version from Github:
 
 To prevent the library from auto-installing a lot of unneeded dependencies
 (Pycryptodome in particular, which would stomp on our existing Pycrypto
-installation) we need to edit the file 'requirements.txt', **removing**
-the lines with the following unneeded packages:
+installation) we need to edit the file 'requirements.txt' and remove the
+following unneeded packages:
 
 	coincurve
 	pbkdf2
@@ -149,7 +149,8 @@ Clone the repository and build:
 	$ ./scripts/install_deps.sh
 	$ mkdir build
 	$ cd build
-	$ cmake .. && make
+	$ cmake ..
+	$ make
 	$ sudo make install
 
 ##### *Install solc from binary distribution (Ubuntu 18.04):*
@@ -168,7 +169,7 @@ Now you can proceed with the install:
 
 	$ sudo apt-get update
 	$ sudo apt-get install solc
-	$ solc --version # check that the version is correct!
+	$ solc --version # make sure the version is correct!
 
 ##### Create and deploy a token
 
