@@ -24,26 +24,10 @@
 	$ sudo ./setup.py install
 	$ cd ..
 
-> The following permission fixes may be required for Armbian systems:
-
-	$ sudo chmod o+rx /usr/local/share/mmgen
-	$ sudo find /usr/local/lib/python3.6/dist-packages/mmgen -exec chmod o+r {} \;
-	$ sudo find /usr/local/lib/python3.6/dist-packages/mmgen -type d -exec chmod o+x {} \;
-
 > Install the bitcoind daemon(s):
 
 > To install prebuilt binaries, go [here][01].  To install from source, go
 > [here][02].
-
-#### <a name='a_a'>*Note for Armbian systems:*</a>
-
-> Due to a bug in the Python setup implementation in current Armbian
-> distributions, the following permission fixes may be required after installing
-> Python packages from source or via pip.  For versions of Python other than
-> 3.6, fix the paths to suit:
-
-	$ sudo find /usr/local/lib/python3.6/dist-packages -exec chmod o+r {} \;
-	$ sudo find /usr/local/lib/python3.6/dist-packages -type d -exec chmod o+x {} \;
 
 #### *Note for offline machines:*
 
