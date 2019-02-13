@@ -10,14 +10,19 @@
 	  -c, --comment-file   f Source the transaction's comment from file 'f'
 	  -C, --tx-confs       c Desired number of confirmations (default: 3)
 	  -d, --outdir         d Specify an alternate directory 'd' for output
+	  -D, --contract-data  D Path to hex-encoded contract data (ETH only)
 	  -e, --echo-passphrase  Print passphrase to screen when typing it
 	  -f, --tx-fee         f Transaction fee, as a decimal BTC amount or as
 	                         satoshis per byte (an integer followed by s).
 	                         See FEE SPECIFICATION below.  If omitted, fee will be
 	                         calculated using network fee estimation.
+	  -g, --tx-gas         g Specify start gas amount in Wei (ETH only)
 	  -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
 	                        'f' at offset 'o' (comma-separated)
 	  -i, --in-fmt         f Input is from wallet format 'f' (see FMT CODES below)
+	  -I, --inputs         i Specify transaction inputs (comma-separated list of
+	                         MMGen IDs or coin addresses).  Note that ALL unspent
+	                         outputs associated with each address will be included.
 	  -l, --seed-len       l Specify wallet seed length of 'l' bits. This option
 	                         is required only for brainwallet and incognito inputs
 	                         with non-standard (< 256-bit) seed lengths.
@@ -104,4 +109,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.8                   May 2018                        MMGEN-TXDO(1)
+	  MMGEN v0.10.0                  February 2019                   MMGEN-TXDO(1)

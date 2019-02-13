@@ -1,21 +1,20 @@
-	  MMGEN-ADDRIMPORT:  Import addresses (both MMGen and non-MMGen) into an MMGen
-	                     tracking wallet
+	  MMGEN-ADDRIMPORT:  Import addresses into an MMGen tracking wallet
 	  USAGE:             mmgen-addrimport [opts] [mmgen address file]
 	  OPTIONS:
 	  -h, --help         Print this help message
 	      --longhelp     Print help message for long options (common options)
 	  -a, --address a    Import the single coin address 'a'
-	  -b, --batch        Import all addresses in one RPC call.
+	  -b, --batch        Import all addresses in one RPC call
 	  -l, --addrlist     Address source is a flat list of non-MMGen coin addresses
 	  -k, --keyaddr-file Address source is a key-address file
 	  -q, --quiet        Suppress warnings
 	  -r, --rescan       Rescan the blockchain.  Required if address to import is
-	                     on the blockchain and has a balance.  Rescanning is slow.
+	                     in the blockchain and has a balance.  Rescanning is slow.
 
 
-	  This command can also be used to update the comment fields of addresses already
-	  in the tracking wallet.
+	  This command can also be used to update the comment fields of addresses
+	  already in the tracking wallet.
 
 	  The --batch and --rescan options cannot be used together.
 
-	  MMGEN v0.9.8                   May 2018                  MMGEN-ADDRIMPORT(1)
+	  MMGEN v0.10.0                  February 2019             MMGEN-ADDRIMPORT(1)

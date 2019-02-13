@@ -4,6 +4,7 @@
 	  -h, --help          Print this help message
 	      --longhelp      Print help message for long options (common options)
 	  -c, --coins c       Coins to sign for (comma-separated list)
+	  -I, --no-insert-check Don't check for device insertion
 	  -l, --led           Use status LED to signal standby, busy and error
 	  -m, --mountpoint m  Specify an alternate mountpoint (default: '/mnt/tx')
 	  -s, --stealth-led   Stealth LED mode - signal busy and error only, and only
@@ -61,4 +62,4 @@
 
 	  This command is currently available only on Linux-based platforms.
 
-	  MMGEN v0.9.8                   May 2018                    MMGEN-AUTOSIGN(1)
+	  MMGEN v0.10.0                  February 2019               MMGEN-AUTOSIGN(1)

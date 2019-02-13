@@ -24,8 +24,8 @@
 	  -v, --verbose         Produce more verbose output
 
 
-	  For passphrases all combinations of whitespace are equal and leading and
-	  trailing space is ignored.  This permits reading passphrase or brainwallet
+	  For passphrases all combinations of whitespace are equal, and leading and
+	  trailing space are ignored.  This permits reading passphrase or brainwallet
 	  data from a multi-line file with free spacing and indentation.
 
 	  BRAINWALLET NOTE:
@@ -46,4 +46,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.8                   May 2018                   MMGEN-WALLETGEN(1)
+	  MMGEN v0.10.0                  February 2019              MMGEN-WALLETGEN(1)

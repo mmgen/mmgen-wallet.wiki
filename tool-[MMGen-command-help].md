@@ -31,6 +31,8 @@
 	    wif2hex        - convert a private key from WIF to hex format
 
 	  Wallet/TX operations (coin daemon must be running):
+	    gen_addr      - generate a single MMGen address from default or specified wallet
+	    gen_key       - generate a single MMGen WIF key from default or specified wallet
 	    getbalance    - like 'bitcoin-cli getbalance' but shows confirmed/unconfirmed,
 	                    spendable/unspendable balances for individual MMGen wallets
 	    listaddress   - list the specified MMGen address and its balance
@@ -55,7 +57,9 @@
 	    b58tostr     - convert a base 58 number to a string
 	    strtob58     - convert a string to base 58
 	    b58tohex     - convert a base 58 number to hexadecimal
+	    b58chktohex  - convert a base58-check encoded number to hexadecimal
 	    hextob58     - convert a hexadecimal number to base 58
+	    hextob58chk  - convert a hexadecimal number to base58-check encoding
 	    b32tohex     - convert a base 32 number to hexadecimal
 	    hextob32     - convert a hexadecimal number to base 32
 
@@ -68,8 +72,9 @@
 	        * The encrypted file is indistinguishable from random data
 
 	  MMGen-specific operations:
-	    add_label    - add descriptive label for MMGen address in tracking wallet
-	    remove_label - remove descriptive label for MMGen address in tracking wallet
+	    remove_address - remove an address from tracking wallet
+	    add_label      - add descriptive label for MMGen address in tracking wallet
+	    remove_label   - remove descriptive label for MMGen address in tracking wallet
 	    addrfile_chksum    - compute checksum for MMGen address file
 	    keyaddrfile_chksum - compute checksum for MMGen key-address file
 	    passwdfile_chksum  - compute checksum for MMGen password file
@@ -96,4 +101,4 @@
 
 	  Type 'mmgen-tool help <command> for help on a particular command
 
-	  MMGEN v0.9.8                   May 2018                        MMGEN-TOOL(1)
+	  MMGEN v0.10.0                  February 2019                   MMGEN-TOOL(1)

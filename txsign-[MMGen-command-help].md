@@ -69,4 +69,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.9.8                   May 2018                      MMGEN-TXSIGN(1)
+	  MMGEN v0.10.0                  February 2019                 MMGEN-TXSIGN(1)
