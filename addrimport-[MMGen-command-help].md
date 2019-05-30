@@ -1,5 +1,5 @@
-	  MMGEN-ADDRIMPORT:  Import addresses into an MMGen tracking wallet
-	  USAGE:             mmgen-addrimport [opts] [mmgen address file]
+	  MMGEN-ADDRIMPORT: Import addresses into an MMGen tracking wallet
+	  USAGE:            mmgen-addrimport [opts] [mmgen address file]
 	  OPTIONS:
 	  -h, --help         Print this help message
 	      --longhelp     Print help message for long options (common options)
@@ -17,4 +17,4 @@
 
 	  The --batch and --rescan options cannot be used together.
 
-	  MMGEN v0.10.0                  February 2019             MMGEN-ADDRIMPORT(1)
+	  MMGEN v0.11.0                  May 2019                  MMGEN-ADDRIMPORT(1)

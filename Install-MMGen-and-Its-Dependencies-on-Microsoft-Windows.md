@@ -189,8 +189,8 @@ install:
 Get the [zip archive][10] of the latest stable version from GitHub, unpack and install:
 
 	$ cd /build
-	$ unzip.exe <path to mmgen archive>/stable_mswin.zip
-	$ cd mmgen-stable_mswin
+	$ unzip.exe <path to mmgen archive>/stable_mingw.zip
+	$ cd mmgen-stable_mingw
 	$ python setup.py build --compiler=mingw32
 	$ sudo ./setup.py install
 
@@ -204,7 +204,7 @@ the MMGen test suite to make sure your installation's working:
 [06]: https://www.openssl.org/source/openssl-1.0.2j.tar.gz
 [07]: https://pypi.python.org/pypi/scrypt/
 [07z]: https://bitbucket.org/mhallin/py-scrypt/get/91d194b6a6bd.zip
-[10]: https://github.com/mmgen/mmgen/archive/stable_mswin.zip
+[10]: https://github.com/mmgen/mmgen/archive/stable_mingw.zip
 [14]: https://pypi.python.org/packages/f0/d0/21c6449df0ca9da74859edc40208b3a57df9aca7323118c913e58d442030/colorama-0.3.7.tar.gz#md5=349d2b02618d3d39e5c6aede36fe3c1a
 [15]: https://pypi.python.org/packages/e8/13/d0b0599099d6cd23663043a2a0bb7c61e58c6ba359b2656e6fb000ef5b98/pexpect-4.2.1.tar.gz#md5=3694410001a99dff83f0b500a1ca1c95
 [16]: https://download.sysinternals.com/files/SDelete.zip

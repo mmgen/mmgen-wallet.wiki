@@ -1,6 +1,6 @@
-	  MMGEN-PASSGEN:  Generate a range or list of passwords from an MMGen wallet,
-	                  mnemonic, seed or brainwallet for the given ID string
-	  USAGE:          mmgen-passgen [opts] [seed source] <ID string> <index list or range(s)>
+	  MMGEN-PASSGEN: Generate a range or list of passwords from an MMGen wallet,
+	                 mnemonic, seed or brainwallet for the given ID string
+	  USAGE:         mmgen-passgen [opts] [seed source] <ID string> <index list or range(s)>
 	  OPTIONS:
 	  -h, --help            Print this help message
 	      --longhelp        Print help message for long options (common options)
@@ -42,6 +42,7 @@
 	  and thus generates a completely new set of passwords.
 
 	  EXAMPLE:
+
 	    Generate ten base58 passwords of length 20 for Alice's email account:
 	    mmgen-passgen alice@nowhere.com 1-10
 
@@ -57,6 +58,8 @@
 
 	                        NOTES FOR ALL GENERATOR COMMANDS
 
+	  PASSPHRASE NOTE:
+
 	  For passphrases all combinations of whitespace are equal, and leading and
 	  trailing space are ignored.  This permits reading passphrase or brainwallet
 	  data from a multi-line file with free spacing and indentation.
@@ -68,6 +71,7 @@
 	  seed, the same seed length and hash preset parameters must always be used.
 
 	  FMT CODES:
+
 	    Format             FileExt   Valid codes
 	    ------             -------   -----------
 	    Brainwallet        .mmbrain  mmbrain,brainwallet,brain,bw,b
@@ -79,4 +83,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.10.0                  February 2019                MMGEN-PASSGEN(1)
+	  MMGEN v0.11.0                  May 2019                     MMGEN-PASSGEN(1)

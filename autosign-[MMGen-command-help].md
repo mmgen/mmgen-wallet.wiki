@@ -1,5 +1,5 @@
-	  MMGEN-AUTOSIGN:  Auto-sign MMGen transactions
-	  USAGE:           mmgen-autosign [opts] [command]
+	  MMGEN-AUTOSIGN: Auto-sign MMGen transactions
+	  USAGE:          mmgen-autosign [opts] [command]
 	  OPTIONS:
 	  -h, --help          Print this help message
 	      --longhelp      Print help message for long options (common options)
@@ -9,6 +9,9 @@
 	  -m, --mountpoint m  Specify an alternate mountpoint (default: '/mnt/tx')
 	  -s, --stealth-led   Stealth LED mode - signal busy and error only, and only
 	                      after successful authorization.
+	  -S, --full-summary  Print a full summary of each signed transaction after
+	                      each autosign run. The default list of non-MMGen outputs
+	                      will not be printed.
 	  -q, --quiet         Produce quieter output
 	  -v, --verbose       Produce more verbose output
 
@@ -62,4 +65,4 @@
 
 	  This command is currently available only on Linux-based platforms.
 
-	  MMGEN v0.10.0                  February 2019               MMGEN-AUTOSIGN(1)
+	  MMGEN v0.11.0                  May 2019                    MMGEN-AUTOSIGN(1)

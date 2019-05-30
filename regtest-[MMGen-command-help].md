@@ -1,5 +1,5 @@
-	  MMGEN-REGTEST:  Coin daemon regression test mode setup and operations for the MMGen suite
-	  USAGE:          mmgen-regtest [opts] <command>
+	  MMGEN-REGTEST: Coin daemon regression test mode setup and operations for the MMGen suite
+	  USAGE:         mmgen-regtest [opts] <command>
 	  OPTIONS:
 	  -h, --help          Print this help message
 	      --longhelp      Print help message for long options (common options)
@@ -24,4 +24,4 @@
 	    show_mempool    - show transaction IDs in mempool
 	    cli [arguments] - execute an RPC call with arguments
 
-	  MMGEN v0.10.0                  February 2019                MMGEN-REGTEST(1)
+	  MMGEN v0.11.0                  May 2019                     MMGEN-REGTEST(1)

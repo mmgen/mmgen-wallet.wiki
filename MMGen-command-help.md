@@ -6,7 +6,9 @@
 * [mmgen-passgen](passgen-[MMGen-command-help])
 * [mmgen-regtest](regtest-[MMGen-command-help])
 * [mmgen-split](split-[MMGen-command-help])
+* [mmgen-subwalletgen](subwalletgen-[MMGen-command-help])
 * [mmgen-tool](tool-[MMGen-command-help])
+* [mmgen-tool (usage)][u]
 * [mmgen-txbump](txbump-[MMGen-command-help])
 * [mmgen-txcreate](txcreate-[MMGen-command-help])
 * [mmgen-txdo](txdo-[MMGen-command-help])
@@ -15,3 +17,5 @@
 * [mmgen-walletchk](walletchk-[MMGen-command-help])
 * [mmgen-walletconv](walletconv-[MMGen-command-help])
 * [mmgen-walletgen](walletgen-[MMGen-command-help])
+
+[u]: tool(usage)-[MMGen-command-help]

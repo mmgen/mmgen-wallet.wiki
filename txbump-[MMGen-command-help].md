@@ -1,5 +1,7 @@
-	  MMGEN-TXBUMP:  Increase the fee on a replaceable (RBF) MMGen transaction, creating a new transaction, and optionally sign and send the new transaction
-	  USAGE:         mmgen-txbump [opts] <MMGen TX file> [seed source] ...
+	  MMGEN-TXBUMP: Increase the fee on a replaceable (RBF) MMGen transaction,
+	                creating a new transaction, and optionally sign and send the
+	                new transaction
+	  USAGE:        mmgen-txbump [opts] <MMGen TX file> [seed source] ...
 	  OPTIONS:
 	  -h, --help             Print this help message
 	      --longhelp         Print help message for long options (common options)
@@ -79,4 +81,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.10.0                  February 2019                 MMGEN-TXBUMP(1)
+	  MMGEN v0.11.0                  May 2019                      MMGEN-TXBUMP(1)

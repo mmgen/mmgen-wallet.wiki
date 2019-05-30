@@ -1,5 +1,5 @@
-	  MMGEN-WALLETCHK:  Check validity of an MMGen wallet
-	  USAGE:            mmgen-walletchk [opts] [infile]
+	  MMGEN-WALLETCHK: Check validity of an MMGen wallet
+	  USAGE:           mmgen-walletchk [opts] [infile]
 	  OPTIONS:
 	  -h, --help            Print this help message
 	      --longhelp        Print help message for long options (common options)
@@ -21,6 +21,8 @@
 	  -v, --verbose         Produce more verbose output
 
 
+	  PASSPHRASE NOTE:
+
 	  For passphrases all combinations of whitespace are equal, and leading and
 	  trailing space are ignored.  This permits reading passphrase or brainwallet
 	  data from a multi-line file with free spacing and indentation.
@@ -32,6 +34,7 @@
 	  seed, the same seed length and hash preset parameters must always be used.
 
 	  FMT CODES:
+
 	    Format             FileExt   Valid codes
 	    ------             -------   -----------
 	    Brainwallet        .mmbrain  mmbrain,brainwallet,brain,bw,b
@@ -43,4 +46,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.10.0                  February 2019              MMGEN-WALLETCHK(1)
+	  MMGEN v0.11.0                  May 2019                   MMGEN-WALLETCHK(1)

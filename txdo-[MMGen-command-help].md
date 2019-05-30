@@ -1,5 +1,5 @@
-	  MMGEN-TXDO:  Create, sign and send an MMGen transaction
-	  USAGE:       mmgen-txdo [opts]  <addr,amt> ... [change addr] [addr file] ... [seed source] ...
+	  MMGEN-TXDO: Create, sign and send an MMGen transaction
+	  USAGE:      mmgen-txdo [opts]  <addr,amt> ... [change addr] [addr file] ... [seed source] ...
 	  OPTIONS:
 	  -h, --help             Print this help message
 	      --longhelp         Print help message for long options (common options)
@@ -44,6 +44,9 @@
 	  -P, --passwd-file    f Get MMGen wallet passphrase from file 'f'
 	  -r, --rbf              Make transaction BIP 125 (replace-by-fee) replaceable
 	  -q, --quiet            Suppress warnings; overwrite files without prompting
+	  -u, --subseeds       n The number of subseed pairs to scan for (default: 100,
+	                         maximum: 1000000). Only the default or first supplied
+	                         wallet is scanned for subseeds.
 	  -v, --verbose          Produce more verbose output
 	  -V, --vsize-adj      f Adjust transaction's estimated vsize by factor 'f'
 	  -y, --yes              Answer 'yes' to prompts, suppress non-essential output
@@ -109,4 +112,4 @@
 	    SeedFile           .mmseed   mmseed,seed,s
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.10.0                  February 2019                   MMGEN-TXDO(1)
+	  MMGEN v0.11.0                  May 2019                        MMGEN-TXDO(1)

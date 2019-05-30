@@ -127,8 +127,8 @@ install:
 Get the [zip archive][10] from GitHub, unpack and install:
 
 	$ cd /build
-	$ unzip.exe <path to mmgen archive>/stable_mswin.zip
-	$ cd mmgen-stable_mswin
+	$ unzip.exe <path to mmgen archive>/stable_mingw.zip
+	$ cd mmgen-stable_mingw
 	$ python setup.py build --compiler=mingw32
 	$ python setup.py install
 
@@ -144,7 +144,7 @@ the MMGen test suite to make sure your installation's working:
 [07z]: https://bitbucket.org/mhallin/py-scrypt/get/91d194b6a6bd.zip
 [08]: Editing-the-user-path-in-Windows
 [09]: https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi
-[10]: https://github.com/mmgen/mmgen/archive/stable_mswin.zip
+[10]: https://github.com/mmgen/mmgen/archive/stable_mingw.zip
 [13]: Getting-Started-with-MMGen
 [14]: https://pypi.python.org/packages/f0/d0/21c6449df0ca9da74859edc40208b3a57df9aca7323118c913e58d442030/colorama-0.3.7.tar.gz#md5=349d2b02618d3d39e5c6aede36fe3c1a
 [20]: https://github.com/mmgen/MMGenLive
