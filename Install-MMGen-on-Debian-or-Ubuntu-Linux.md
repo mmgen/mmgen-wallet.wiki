@@ -1,15 +1,15 @@
 #### Perform the following steps on both your online and offline computers:
 
-> Install required Debian/Ubuntu packages:
+Install required Debian/Ubuntu packages:
 
 	$ sudo apt-get install autoconf git libgmp-dev libssl-dev libtool wipe
 	$ sudo apt-get install python3-dev python3-ecdsa python3-pexpect python3-setuptools python3-cryptography python3-nacl python3-pip python3-gmpy2
 
-> Using the [pip3][P] installer, install the Python scrypt library (optional for Python >= v3.6):
+Using the [pip3][P] installer, install the Python scrypt library (optional for Python >= v3.6):
 
 	$ sudo -H pip3 install scrypt
 
-> Install the secp256k1 library:
+Install the secp256k1 library:
 
 	$ git clone https://github.com/bitcoin-core/secp256k1.git
 	$ cd secp256k1
@@ -20,7 +20,7 @@
 	$ sudo ldconfig
 	$ cd ..
 
-> Install MMGen:
+Install MMGen:
 
 	$ git clone https://github.com/mmgen/mmgen.git
 	$ cd mmgen
@@ -28,10 +28,10 @@
 	$ sudo ./setup.py install
 	$ cd ..
 
-> Install the bitcoind daemon(s):
+Install the bitcoind daemon(s):
 
-> To install prebuilt binaries, go [here][01].  To install from source, go
-> [here][02].
+To install prebuilt binaries, go [here][01].  To install from source, go
+[here][02].
 
 #### *Note for offline machines:*
 
