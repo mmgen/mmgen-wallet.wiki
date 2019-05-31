@@ -12,6 +12,7 @@
 * [MMGen command help][5]
 * [Recovering your keys without the MMGen software][6]
 * [Altcoin and Forkcoin support (ETH, ETC, XMR, ZEC, LTC, BCH and 144 Bitcoin-derived alts)][7]
+* [Subwallets][8]
 
 [1]: Install-MMGen-on-Microsoft-Windows
 [2]: Install-MMGen-on-Debian-or-Ubuntu-Linux
@@ -20,3 +21,4 @@
 [5]: MMGen-command-help
 [6]: Recovering-Your-Keys-Without-the-MMGen-Software
 [7]: Altcoin-and-Forkcoin-Support
+[8]: Subwallets
