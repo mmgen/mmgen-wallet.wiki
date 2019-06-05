@@ -54,7 +54,7 @@ just imported:
 
 		$ mmgen-regtest send mw42oJ94yRA6ZUNSzmMpjZDR74JNyvqzzZ 500
 
-	Don’t forget to substitute your C:1 address for the one above!
+	Don’t forget to substitute your `C:1` address for the one above!
 
 7. Make sure the funds reached their destination:
 
@@ -91,8 +91,8 @@ step 7 will look something like this:
 		9304C211:S:3   2NF4y3y4CEjQCcssjX2BDLHT88XHn8z53JS    -      0
 		TOTAL: 500 BTC
 
-12. Split Alice’s funds, sending 200 BTC to address S:2 and the change to S:3.
-Specify a fee of 20 satoshis/byte and make output quieter:
+12. Split Alice’s funds, sending 200 BTC to address `S:2` and the change to
+`S:3`.  Specify a fee of 20 satoshis/byte and make the output quieter:
 
 		$ mmgen-txdo --alice --tx-fee=20s --quiet 9304C211:S:2,300 9304C211:S:3
 		...
@@ -103,9 +103,9 @@ Specify a fee of 20 satoshis/byte and make output quieter:
 
 	Note that for simplicity’s sake this tutorial uses the `mmgen-txdo` command
 	to create, sign and send transactions in one operation.  In normal, cold
-	wallet mode, your seed will be held on a separate offline computer which
-	you’ll use to sign transactions using the `mmgen-txsign` command.  This is
-	explained in detail in the Getting Started guide.
+	wallet mode, you’d create the transaction with `mmgen-txcreate`, sign it
+	offline with `mmgen-txsign` and send it with `mmgen-txsend`.  Use of these
+	commands is explained in detail in the [**Getting Started**][G] guide.
 
 13. View the transaction in the mempool:
 
@@ -175,4 +175,4 @@ Specify a fee of 20 satoshis/byte and make output quieter:
 		1163DDF1:C:2   n1oszhfAyRrHi7qJupyzaWXTcpMQGsGJEf  From Alice  10
 		TOTAL: 510 BTC
 
-[q]: MMGen-Quick-Start-with-Regtest-Mode
+[G]: Getting-Started-with-MMGen#a_ct

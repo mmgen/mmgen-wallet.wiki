@@ -163,7 +163,8 @@ Install the packages and their dependencies:
 		mingw64/mingw-w64-x86_64-python3-gmpy2 \
 		mingw64/mingw-w64-x86_64-libsodium \
 		mingw64/mingw-w64-x86_64-python3-pynacl \
-		mingw64/mingw-w64-x86_64-python3-pip
+		mingw64/mingw-w64-x86_64-python3-pip \
+		mingw64/mingw-w64-x86_64-gcc
 
 ### 5. Set your PATH environmental variable
 
@@ -177,7 +178,7 @@ Add the following line to the end of the file, save and exit:
 
 Close and reopen the terminal window to update your working environment.
 
-### 6. Install the remaining MMGen dependencies
+### 6. Install MMGen dependencies not provided by MSYS2
 
 Three of MMGen’s Python dependencies, `ecdsa`, `py_ecc` and `mypy_extensions`,
 are not provided by MSYS2.  If you’re online, you can install them using the pip
@@ -195,7 +196,45 @@ containing the files and install them as follows:
 
 	$ pip3 install --no-deps *.whl
 
-### 7. Install MMGen
+### 7. Install the standalone scrypt package (required for strong password hashing)
+
+Thanks to a faulty implementation of the `scrypt` function included in Python’s
+`hashlib`, the standalone `scrypt` module is required for stronger-than-default
+password hashing, i.e. hash presets greater than `3`.  Installing the package is
+therefore highly recommended.
+
+On your online machine, download the tar archive:
+
+	$ pip3 download --no-deps scrypt==0.8.13
+
+On your offline machine, unpack and enter the archive:
+
+	$ tar fax scrypt-0.8.13.tar.gz
+	$ cd scrypt-0.8.13
+
+Open the file `setup.py` in your text editor.  Right before the line beginning
+with:
+
+	scrypt_module = Extension(
+
+add the following line (with no indentation):
+
+	includes = ['/mingw64/include']
+
+Also change the line:
+
+	libraries = ['libcrypto_static']
+
+to read:
+
+	libraries = ['libcrypto']
+
+Save the file and exit the editor.  Now build and install:
+
+	$ python3 setup.py build --compiler=mingw32
+	$ python3 setup.py install
+
+### 8. Install MMGen
 
 Now you’re ready to install MMGen itself.  On your online machine, clone the
 repository:
@@ -212,7 +251,7 @@ Enter the directory and install:
 	$ git checkout stable_msys2
 	$ ./setup.py install
 
-### 8. Install and launch your coin daemons
+### 9. Install and launch your coin daemons
 
 At this point your MMGen installation will be able to generate wallets, along
 with keys and addresses for all supported coins.  However, if you intend to do
@@ -240,7 +279,7 @@ Typically you’ll wish to launch Parity as follows:
 
 More information on Parity’s command-line options can be found [here][pl].
 
-### 9. You’re done!
+### 10. You’re done!
 
 Congratulations, your installation is now complete, and you can proceed to
 [**Getting Started with MMGen**][gs]. Before doing so, however, you might want
