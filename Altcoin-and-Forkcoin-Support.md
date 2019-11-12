@@ -244,7 +244,7 @@ key in the key/address file by running the following command:
 
 and pasting in the key and password data when prompted.  [Monerod][M] must be
 installed and running and `monero-wallet-cli` be located in your executable
-path.
+path.  Launch monerod with the `--bg-mining-enable` switch.
 
 To save your time and labor, the `mmgen-tool` utility includes a command that
 completely automates this process:

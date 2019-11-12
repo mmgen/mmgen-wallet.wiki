@@ -8,7 +8,7 @@ machine.
 The bitcoin daemon on the **online computer** requires a complete and
 up-to-date blockchain for tracking addresses.  Since its work is more CPU and
 disk intensive, a more powerful computer is required here.  You'll also need
-plenty of free disk space for the growing blockchain (~220GB at the time of
+plenty of free disk space for the growing blockchain (~265GB at the time of
 writing).
 
 Two blockchain operations are especially resource-intensive: **synchronizing
