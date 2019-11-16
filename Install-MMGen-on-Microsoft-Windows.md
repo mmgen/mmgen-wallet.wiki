@@ -13,10 +13,10 @@ its use is deprecated.  Installation instructions for MMGen under MinGW-64 and
 MSYS are archived [here][di] for historical interest only.*
 
 Before you get started, just a reminder that MMGen must be installed on two
-computers, one online and one offline, to be used securely.  All operations
-involving private data—wallet generation, address generation and transaction
-signing—are handled offline, while the online installation takes care of
-tracking balances and creating and sending transactions.
+computers, one online and one offline, if you want to use it securely.  All
+operations involving private data—wallet generation, address generation and
+transaction signing—are handled offline, while the online installation takes
+care of tracking balances and creating and sending transactions.
 
 This means that once you’ve finished the install process, the computer you’ve
 designated for offline use must be taken offline **permanently.** Furthermore,
@@ -131,8 +131,9 @@ PowerShell.  From now on, all your work will be done in this terminal.
 		$ pacman -Su
 
 > When the process is finished, close your terminal window as requested and
-> reopen another one.  Your mirror lists were overwritten by the upgrade
-> operation, so you must restore them from your modified versions.
+> reopen another one.  Your mirror lists may have been overwritten by the
+> upgrade operation, in which case you should restore them from your modified
+> versions.
 
 > Now reissue the `pacman -Sup` command, which will generate a much longer list
 > of URLs this time.  Download and copy the listed files to the package cache

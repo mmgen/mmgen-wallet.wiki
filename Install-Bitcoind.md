@@ -137,4 +137,4 @@ more low-powered computer as your online machine.
 [bd]: https://bitcoin.org/bin/blockchain/
 [05]: Editing-the-user-path-in-Windows
 [abc]: https://download.bitcoinabc.org/
-[lc]: https://download.litecoin.org/litecoin-0.15.0.1rc1/
+[lc]: https://download.litecoin.org/litecoin-0.17.1/
