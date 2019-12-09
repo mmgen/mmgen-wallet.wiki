@@ -81,8 +81,8 @@ is commutative, the order in which we combine them isn’t important:
 ![]["share2 ⊕ share1 = seed"]
 
 Thanks to XOR’s associativity, splits of any arbitrary length *n* can be created
-by using *n*-1 random shares, with the *n*-th share being the result of the XOR
-operation:
+by using *n*-1 random shares, with the *n*-th share being the result of the
+chained XOR operations:
 
 Perform an *n*-way split:
 
@@ -140,7 +140,7 @@ shares has been nullified.
 
 ***Important disclaimer:*** *there are other reasons, beyond the scope of this
 discussion, why using a bare hash of the seed as our random number source might
-not be a good idea.  Bear in mind that this is a simplified, **theoretical,**
+not be a good idea.  Bear in mind that this is a simplified **theoretical**
 introduction, and the examples presented herein are not suitable for
 implementation in real production code.*
 
@@ -226,10 +226,10 @@ And rejoining the seed looks like this:
 
 ![]["seed = HMAC(master1,'friends:share1:of4') ⊕ share_bob ⊕ share_alice ⊕ share_carol"]
 
-The rejoining process now involves more than a simple XOR’ing of shares: the
+The rejoining process now involves more than a simple XOR’ing of shares: The
 name of the split must be input to the join function, so it should something
-that’s easy to memorize.  If you *really* don’t trust your memory, you could
-write it down somewhere.
+that’s easy to memorize.  If you *really* don’t trust yourself to remember
+the word “friends”, you could write it down somewhere.
 
 Also note that an additional field, `master<n>`, has been appended to the share
 identifiers.  This is to ensure that the shares of each master share split are
@@ -237,10 +237,10 @@ unique, and differ from their non-master-share counterparts.
 
 ### <a name="a_ss">Seed Splitting with MMGen</a>
 
-The MMGen wallet implements seed-splitting functionality via the commands
-`mmgen-seedsplit` and `mmgen-seedjoin`.
+The MMGen wallet implements seed splitting and joining functionality via the
+commands [`mmgen-seedsplit`][mms] and [`mmgen-seedjoin`][mmj].
 
-TBD
+For usage information, follow the above links.
 
 [⊕]: https://mmgen.github.io/images/ss/o_xor.svg "⊕"
 ["a: 1 0 0 1 0 1 0 0"]: https://mmgen.github.io/images/ss/byte_a.svg "a: 1 0 0 1 0 1 0 0"
@@ -274,3 +274,5 @@ TBD
 [wm]: https://en.wikipedia.org/wiki/Modular_arithmetic
 [otp]: https://en.wikipedia.org/wiki/One-time_pad
 [sc]: https://en.wikipedia.org/wiki/Stream_cipher
+[mms]: seedsplit-[MMGen-command-help]
+[mmj]: seedjoin-[MMGen-command-help]
