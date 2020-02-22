@@ -550,9 +550,9 @@ actually displayed.  MMGen never prints decrypted private data to screen unless
 you ask it to.
 
 The output of any MMGen command may be written to a directory of your choice
-using the `-d` option.  For example, on a Linux system you can use
-`-d /dev/shm` to write keys and seeds to volatile memory instead of disk,
-ensuring that no trace of secret data remains once your computer’s been
+using the `--outdir` or `-d` option.  For example, on a Linux system you can use
+`--outdir=/dev/shm` to write keys and seeds to volatile memory instead of disk,
+ensuring that no traces of your secret data are left once your computer’s been
 powered down.
 
 #### <a name='a_ic'>Incognito wallets</a>

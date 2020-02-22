@@ -2,10 +2,10 @@
 
 Install required Debian/Ubuntu packages:
 
-	$ sudo apt-get install autoconf git libgmp-dev libssl-dev libtool wipe
+	$ sudo apt-get install autoconf git libgmp-dev libssl-dev libpcre3-dev libtool wipe
 	$ sudo apt-get install python3-dev python3-ecdsa python3-pexpect python3-setuptools python3-cryptography python3-nacl python3-pip python3-gmpy2 python3-sha3
 
-Using the [pip3][P] installer, install the Python scrypt library
+Using the [pip3][P] installer, install the Python scrypt library:
 
 	$ sudo -H pip3 install scrypt
 
@@ -28,10 +28,8 @@ Install MMGen:
 	$ sudo ./setup.py install
 	$ cd ..
 
-Install the bitcoind daemon(s):
-
-To install prebuilt binaries, go [here][01].  To install from source, go
-[here][02].
+Install your coin daemon(s).  To install prebuilt binaries, go [here][01].  To
+install from source, go [here][02].
 
 #### *Note for offline machines:*
 
@@ -41,17 +39,21 @@ To install prebuilt binaries, go [here][01].  To install from source, go
 > install is done, preferably removing or disabling its network interfaces.
 
 > However, if your machine is already offline and you wish to leave it that way,
-> or if it lacks a network interface entirely, then you'll need to take roughly
+> or if it lacks a network interface entirely, then you’ll need to take roughly
 > the following steps:
 
->> From your online machine, download the Debian/Ubuntu packages and their
->> dependencies manually from packages.debian.org or packages.ubuntu.com, and
->> the Python packages from pypi.python.org/pypi/&lt;packagename&gt;.  Transfer
->> these files and the cloned Git repositories to your offline computer using a
->> USB stick or other storage medium.  Install the Debian/Ubuntu packages with
->> 'sudo dpkg -i', unpack each Python module and install it using 'sudo
->> ./setup.py install', and install MMGen and the secp256k1 library from the
->> copied Git repositories as described above.
+>> If your offline and offline machines have the same architecture, then just
+>> download the Debian/Ubuntu packages and their dependencies on your online
+>> machine using `apt-get download`.  Otherwise, you must download the packages
+>> manually from `packages.debian.org` or `packages.ubuntu.com`.
+>>
+>> Download the Python packages using `pip3 download`.
+>>
+>> Transfer the downloaded files and cloned Git repositories to your offline
+>> computer using a USB stick or other removable medium.  Install the
+>> Debian/Ubuntu packages with `sudo dpkg -i` and the Python packages with `pip3
+>> install`.  Install MMGen and the secp256k1 library from the copied Git
+>> repositories as described above.
 
 Congratulations, your installation is now complete!  Now proceed to [**Getting
 Started with MMGen**][gs].

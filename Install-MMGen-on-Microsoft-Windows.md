@@ -49,6 +49,14 @@ text window, append a space followed by the text `C:\\msys64\usr\bin\bash.exe
 Save your changes and double click the icon to launch your MSYS2-enabled
 PowerShell.  From now on, all your work will be done in this terminal.
 
+Note that the root of your MSYS2 installation is located in `C:\\msys64`, so the
+following commands, for example:
+
+		$ ls /etc              # the path as seen within MSYS2
+		$ ls 'C:\\msys64\etc'  # the path as seen by Windows
+
+will produce a listing of the same directory.
+
 ### 3. Upgrade MSYS2
 
 #### Online users:
@@ -167,7 +175,12 @@ Install the packages and their dependencies:
 		mingw64/mingw-w64-x86_64-python3-pip \
 		mingw64/mingw-w64-x86_64-gcc
 
-### 5. Set your PATH environmental variable
+### 5. Set up your environment
+
+Create the `/usr/local/bin` directory.  This is where you’ll place various
+binaries required by MMGen:
+
+	$ mkdir -p /usr/local/bin  # seen by Windows as C:\\msys64\usr\local\bin
 
 Open your shell’s runtime configuration file in a text editor:
 
@@ -185,12 +198,12 @@ Three of MMGen’s Python dependencies, `ecdsa`, `py_ecc` and `mypy_extensions`,
 are not provided by MSYS2.  If you’re online, you can install them using the pip
 package installer as follows:
 
-	$ pip3 install --no-deps ecdsa==0.13 py_ecc==1.6.0 mypy_extensions==0.4.1
+	$ pip3 install --no-deps ecdsa==0.13 py_ecc==1.6.0 mypy_extensions==0.4.1 scrypt==0.8.13
 
 For an offline install, first download the packages on your online machine like
 this:
 
-	$ pip3 download --no-deps ecdsa==0.13 py_ecc==1.6.0 mypy_extensions==0.4.1
+	$ pip3 download --no-deps ecdsa==0.13 py_ecc==1.6.0 mypy_extensions==0.4.1 scrypt==0.8.13
 
 Then transfer the `*.whl` files to your offline machine, `cd` to the directory
 containing the files and install them as follows:

@@ -1,13 +1,13 @@
 ## Introduction
 
 In addition to low-level subsystems, the suite tests the overall operation of
-MMGen's commands by running them interactively as a user would.  Thus the test
+MMGen’s commands by running them interactively as a user would.  Thus the test
 suite is useful not only for ensuring the MMGen system is correctly installed
 and working on your platform but also for observing how it works.
 
 For BTC-only testing, only Bitcoin Core need be installed.  For altcoin testing,
-requirements are listed below.  Non-standard RPC ports and data directories are
-always used, so there’s no need to stop your running node or nodes.
+requirements are discussed below.  Non-standard RPC ports and data directories
+are always used, so there’s no need to stop your running node or nodes.
 
 On Linux/x86\_64 with a reasonably fast processor, the full suite should run in
 under 15 minutes when invoked with the `-F` option.  On other platforms,
@@ -75,11 +75,13 @@ users can omit MoneroPy, Zcash-Mini and Ethkey):
 
 #### Ethkey
 
-Download a [binary][pb] for your architecture, or install from source:
+Download a [binary][pb] for your architecture and copy it to `/usr/local/bin`,
+or install from source:
 
 	$ sudo apt-get install rustc  # skip this if Rust is already installed
 	$ git clone https://github.com/paritytech/parity-ethereum
 	$ cd parity-ethereum
+	$ git checkout v2.6.6 # this version builds on ARM boards - your mileage may vary
 	$ cargo build -p ethkey-cli --release
 	$ sudo install --strip ./target/release/ethkey /usr/local/bin
 	$ cd ..
@@ -104,7 +106,7 @@ to simulate interactive operation of MMGen commands.  Running `test/test.py`
 with the `-e` switch will produce the same output as if the commands had been
 run by a user.
 
-| Test                  | What is tested                                       |
+| Test                  | What it tests                                        |
 |:----------------------|:-----------------------------------------------------|
 | `test/colortest.py`   | terminfo parsing; terminal colors                    |
 | `test/gentest.py`     | key/address generation - profiling and data validity |

@@ -173,7 +173,7 @@ deterministic method outlined above, we can only generate the same set of
 pseudorandom shares over and over again.  The obvious solution here is to give
 each split a name: for our split with Bob, we’ll add “bob” to the share
 identifier, for our split with Alice, we’ll add “alice”, and so forth.  Using
-this approach, we can create an arbitrary number of uniquely named splits. 
+this approach, we can create an arbitrary number of uniquely named splits.
 
 Create a 2-way split with Bob:
 

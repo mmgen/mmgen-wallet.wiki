@@ -1,9 +1,9 @@
 The text file editors that come with Windows, “edit” and “notepad”, are
 unsuitable for editing files in an MSYS environment for many reasons, but above
-all because they can't handle Unix line endings.  So it's imperative you install
+all because they can’t handle Unix line endings.  So it’s imperative you install
 a Unix-capable text editor such as Nano or Vim.
 
-[Nano][00] is an easy-to-use editor designed for less experienced users.  It's
+[Nano][00] is an easy-to-use editor designed for less experienced users.  It’s
 available [here][04] as a precompiled Windows binary.  Just extract `nano.exe`
 and `cygwin1.dll` from the archive and copy them to `C:\windows` or some other
 location on your execution path.
