@@ -68,7 +68,7 @@ Basic operations with ETH, ETC and ERC20 tokens work as described in the
   argument.  After this, the token symbol, e.g. `--token=eos`, is sufficient.
 * Addresses and other hexadecimal values are given without the leading `0x`.
 * Fees are expressed in Gas price, e.g. `12G` for 12 Gwei or `1000M` for 1000
-  Mwei.  This works both at the command line and interactive prompt.
+  Mwei.  This works at both the command line and interactive prompt.
 
 ##### Transacting example:
 

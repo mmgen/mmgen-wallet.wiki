@@ -526,8 +526,10 @@ tutorial][03].
 #### <a name='a_ai'>Mnemonics, seeds and hexseeds: additional information</a>
 
 All MMGen commands that take mnemonic, seed or hexseed data may receive the data
-from a prompt instead of a file.  Just omit the file name and specify the input
-format:
+interactively from the user instead of from a file.  This feature allows you to
+store your seed entirely in your head if you wish and never record it on a
+physical medium.  To input your seed data at the prompt, just specify an input
+format instead of a file name:
 
 	$ mmgen-addrgen -i words 1-10
 	...
@@ -536,23 +538,21 @@ format:
 	Enter your 12-word mnemonic, hitting RETURN or SPACE after each word:
 	Enter word #1:
 
-MMGen prompts you for each of the mnemonic’s words individually, checking it for
-validity and reprompting if necessary.  What you type is not displayed on the
-screen of course, being secret data.
+Here MMGen prompts you interactively for each word of the seed phrase, checking
+it for validity and reprompting if necessary.  The words are not displayed on
+the screen.
 
-The mnemonic prompt feature allows you to store and use your seed entirely in
-your head if you wish, never recording it on a persistent physical medium.
-
-With the `-S` option, MMGen commands may be requested to print wallet data to
-screen instead of a file.  To safeguard against over-the-shoulder, Tempest and
-other side-channel attacks, you’ll be prompted before this sensitive data is
-actually displayed.  MMGen never prints decrypted private data to screen unless
-you ask it to.
+As a safeguard against over-the-shoulder, Tempest and other side-channel
+attacks, MMGen never outputs secret data to the screen, unless you ask it to
+with the `--stdout` or `-S` option.  When using this option, you’ll still be
+prompted before the secret data is actually displayed.  This safety prompt is
+overridden by the `--quiet` option, however, so you must always think twice
+before using `--stdout`.
 
 The output of any MMGen command may be written to a directory of your choice
 using the `--outdir` or `-d` option.  For example, on a Linux system you can use
 `--outdir=/dev/shm` to write keys and seeds to volatile memory instead of disk,
-ensuring that no traces of your secret data are left once your computer’s been
+ensuring that no trace of your secret data remains once your computer’s been
 powered down.
 
 #### <a name='a_ic'>Incognito wallets</a>

@@ -121,5 +121,13 @@ wallet’s search like this:
 	$ mmgen-txsign --subseeds=144 *.rawtx
 
 This is basically all you need to know about subwallets.  For live versions of
-the above examples that can be run as-is, see commits 7538a94, d1b8aef and
-82086c9.
+the above examples that can be run as-is, see commits [`7538a94`][c1],
+[`d1b8aef`][c2 ]and [`82086c9`][c3].
+
+For more detailed usage information, see the [`mmgen-subwalletgen` help
+screen][sh].
+
+[c1]: https://github.com/mmgen/mmgen/commit/7538a9460e897b9b23d8ac58853c33713334043f
+[c2]: https://github.com/mmgen/mmgen/commit/d1b8aefde6d3a13337cbe3147d9913eb09b6765b
+[c3]: https://github.com/mmgen/mmgen/commit/82086c9936843dc43c1892b672cdf1680763ee84
+[sh]: https://github.com/mmgen/mmgen/wiki/subwalletgen-[MMGen-command-help].md

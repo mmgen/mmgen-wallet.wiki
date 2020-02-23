@@ -1,3 +1,11 @@
+#### This is the main documentation page for the MMGen wallet system.
+
+For newly-added features that aren’t yet documented here, check the [commit
+log][cn], which always documents important new features, usually with helpful
+examples.  To search the commit log locally, `cd` to the root of your cloned
+MMGen repository, ensure that it’s up-to-date by doing a `git checkout master &&
+git pull`, type `git log` and perform a search using the `/` key. 
+
 ### Download/Install
 
 > #### [Install on Microsoft Windows](Install-MMGen-on-Microsoft-Windows)
@@ -18,3 +26,5 @@
 > #### [Altcoin and Forkcoin support (ETH,ETC,XMR,ZEC,LTC,BCH and 144 Bitcoin-derived alts)](Altcoin-and-Forkcoin-Support)
 
 > #### [Subwallets](Subwallets)
+
+[cn]: https://github.com/mmgen/mmgen/commits/master

@@ -186,9 +186,10 @@ Open your shell’s runtime configuration file in a text editor:
 
 	$ nano ~/.bashrc
 
-Add the following line to the end of the file, save and exit:
+Add the following two lines to the end of the file, save and exit:
 
 	export PATH="/mingw64/bin:$PATH:/c/Program Files/Bitcoin/daemon:/c/Program Files/Litecoin/daemon:/c/Program Files/Bitcoin-abc/daemon"
+	export PYTHONUTF8=1
 
 Close and reopen the terminal window to update your working environment.
 
@@ -198,12 +199,12 @@ Three of MMGen’s Python dependencies, `ecdsa`, `py_ecc` and `mypy_extensions`,
 are not provided by MSYS2.  If you’re online, you can install them using the pip
 package installer as follows:
 
-	$ pip3 install --no-deps ecdsa==0.13 py_ecc==1.6.0 mypy_extensions==0.4.1 scrypt==0.8.13
+	$ pip3 install --no-deps ecdsa==0.13 py_ecc==1.6.0 mypy_extensions==0.4.1
 
 For an offline install, first download the packages on your online machine like
 this:
 
-	$ pip3 download --no-deps ecdsa==0.13 py_ecc==1.6.0 mypy_extensions==0.4.1 scrypt==0.8.13
+	$ pip3 download --no-deps ecdsa==0.13 py_ecc==1.6.0 mypy_extensions==0.4.1
 
 Then transfer the `*.whl` files to your offline machine, `cd` to the directory
 containing the files and install them as follows:
@@ -282,10 +283,7 @@ offline machines.
 To transact ETH, ETC or ERC20 tokens you’ll need the latest Windows `parity.exe`
 binary from the [Parity Github repository][pg].  Parity, unlike the other coin
 daemons, needs to be installed on the online machine only.  Copy the binary to
-your executable path, preferably `C:\\msys64\usr\local\bin`.  If the target
-directory doesn’t exist yet, create it in your terminal like this:
-
-	$ mkdir -p /usr/local/bin
+your executable path, preferably `/usr/local/bin`.
 
 Typically you’ll wish to launch Parity as follows:
 
