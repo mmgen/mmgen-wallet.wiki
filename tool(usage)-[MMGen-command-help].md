@@ -15,19 +15,21 @@
 	    b58chktohex b58chk_num [str or STDIN]
 	    b58tobytes  b58num [str or STDIN] "pad" [int=0]
 	    b58tohex    b58num [str or STDIN] "pad" [int=0]
+	    b6dtohex    b6d_num [str or STDIN] "pad" [int=0]
 	    bytespec    dd_style_byte_specifier [str]
 	    bytestob58  infile [str] "pad" [int=0]
 	    hash160     hexstr [str or STDIN]
 	    hash256     string_or_bytes [str] "file_input" [bool=False] "hex_input" [bool=False]
-	    hexdump     infile [str] "cols" [int=8] "line_nums" [bool=True]
+	    hexdump     infile [str] "cols" [int=8] "line_nums" [str='hex']
 	    hexlify     infile [str]
 	    hexreverse  hexstr [str or STDIN]
 	    hextob32    hexstr [str or STDIN] "pad" [int=0]
 	    hextob58    hexstr [str or STDIN] "pad" [int=0]
 	    hextob58chk hexstr [str or STDIN]
+	    hextob6d    hexstr [str or STDIN] "pad" [int=0] "add_spaces" [bool=True]
 	    id6         infile [str]
 	    id8         infile [str]
-	    randb58     "nbytes" [int=32] "pad" [bool=True]
+	    randb58     "nbytes" [int=32] "pad" [int=0]
 	    randhex     "nbytes" [str='32']
 	    str2id6     string [str or STDIN]
 	    unhexdump   infile [str]
@@ -52,15 +54,15 @@
 	    wif2redeem_script    wifkey [str or STDIN]
 	    wif2segwit_pair      wifkey [str or STDIN]
 
-	  Seed mnemonic utilities (wordlist: choose 'electrum' (default) or 'tirosh')
+	  Seed phrase utilities (valid formats: 'mmgen' (default), 'bip39', 'xmrseed')
 
-	    hex2mn       hexstr [str or STDIN] "wordlist_id" [str='electrum']
-	    mn2hex       seed_mnemonic [str or STDIN] "wordlist" [str='electrum']
-	    mn_printlist "wordlist" [str='electrum']
-	    mn_rand128   "wordlist" [str='electrum']
-	    mn_rand192   "wordlist" [str='electrum']
-	    mn_rand256   "wordlist" [str='electrum']
-	    mn_stats     "wordlist" [str='electrum']
+	    hex2mn       hexstr [str or STDIN] "fmt" [str='mmgen' (valid options: 'mmgen', 'bip39', 'xmrseed')]
+	    mn2hex       seed_mnemonic [str or STDIN] "fmt" [str='mmgen' (valid options: 'mmgen', 'bip39', 'xmrseed')]
+	    mn_printlist "fmt" [str='mmgen' (valid options: 'mmgen', 'bip39', 'xmrseed')] "enum" [bool=False] "pager" [bool=False]
+	    mn_rand128   "fmt" [str='mmgen' (valid options: 'mmgen', 'bip39', 'xmrseed')]
+	    mn_rand192   "fmt" [str='mmgen' (valid options: 'mmgen', 'bip39', 'xmrseed')]
+	    mn_rand256   "fmt" [str='mmgen' (valid options: 'mmgen', 'bip39', 'xmrseed')]
+	    mn_stats     "fmt" [str='mmgen' (valid options: 'mmgen', 'bip39', 'xmrseed')]
 
 	  Utilities for viewing/checking MMGen address and transaction files
 
@@ -85,6 +87,7 @@
 	    gen_key                mmgen_addr [str] "wallet" [str='']
 	    get_subseed            subseed_idx [str] "wallet" [str='']
 	    get_subseed_by_seed_id seed_id [str] "wallet" [str=''] "last_idx" [int=100]
+	    list_shares            share_count [int] "id_str" [str='default'] "master_share" [int=0 (min:1, max:1024, 0=no master share)] "wallet" [str='']
 	    list_subseeds          subseed_idx_range [str] "wallet" [str='']
 
 	  Tracking wallet commands using the JSON-RPC interface
@@ -110,6 +113,9 @@
 	  Generate a random Bech32 public/private keypair for LTC:
 	  $ mmgen-tool -r0 --coin=ltc --type=bech32 randpair
 
+	  Generate a DASH compressed public key address from the supplied WIF key:
+	  $ mmgen-tool --coin=dash --type=compressed wif2addr XJkVRC3eGKurc9Uzx1wfQoio3yqkmaXVqLMTa6y7s3M3jTBnmxfw
+
 	  Generate a well-known burn address:
 	  $ mmgen-tool hextob58chk 000000000000000000000000000000000000000000
 
@@ -119,7 +125,7 @@
 	  Same as above, but get additional entropy from user:
 	  $ mmgen-tool mn_rand128
 
-	  Convert a string to base 58:
+	  Encode bytes from a file to base 58:
 	  $ mmgen-tool bytestob58 /etc/timezone pad=20
 
 	  Reverse a hex string:
@@ -128,4 +134,4 @@
 	  Same as above, but use a pipe:
 	  $ echo "deadbeefcafe" | mmgen-tool hexreverse -
 
-	  MMGEN v0.11.0                  May 2019                 MMGEN-TOOL(USAGE)(1)
+	  MMGEN v0.12.0                  February 2020            MMGEN-TOOL(USAGE)(1)

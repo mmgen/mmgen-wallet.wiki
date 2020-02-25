@@ -17,4 +17,4 @@
 
 	  The --batch and --rescan options cannot be used together.
 
-	  MMGEN v0.11.0                  May 2019                  MMGEN-ADDRIMPORT(1)
+	  MMGEN v0.12.0                  February 2020             MMGEN-ADDRIMPORT(1)

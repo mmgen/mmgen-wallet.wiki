@@ -13,6 +13,9 @@
 * [Recovering your keys without the MMGen software][6]
 * [Altcoin and Forkcoin support (ETH, ETC, XMR, ZEC, LTC, BCH and 144 Bitcoin-derived alts)][7]
 * [Subwallets][8]
+* [XOR Seed Splitting][9]
+* [Test Suite][10]
+* [Tool API][11]
 
 [1]: Install-MMGen-on-Microsoft-Windows
 [2]: Install-MMGen-on-Debian-or-Ubuntu-Linux
@@ -22,3 +25,6 @@
 [6]: Recovering-Your-Keys-Without-the-MMGen-Software
 [7]: Altcoin-and-Forkcoin-Support
 [8]: Subwallets
+[9]: https://github.com/mmgen/mmgen/wiki/XOR-Seed-Splitting:-Theory-and-Practice
+[10]: Test-Suite
+[11]: Tool-API

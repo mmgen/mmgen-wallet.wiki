@@ -65,4 +65,4 @@
 
 	  This command is currently available only on Linux-based platforms.
 
-	  MMGEN v0.11.0                  May 2019                    MMGEN-AUTOSIGN(1)
+	  MMGEN v0.12.0                  February 2020               MMGEN-AUTOSIGN(1)

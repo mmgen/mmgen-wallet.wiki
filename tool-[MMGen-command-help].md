@@ -14,6 +14,7 @@
 	  -t, --type t          Specify address type (valid options: 'legacy',
 	                        'compressed', 'segwit', 'bech32', 'zcash_z')
 	  -v, --verbose         Produce more verbose output
+	  -X, --cached-balances Use cached balances (Ethereum only)
 
 
 	                                 COMMANDS
@@ -30,6 +31,7 @@
 	    b58tobytes  - convert a base 58 number to bytes (warning: outputs binary
 	                  data)
 	    b58tohex    - convert a base 58 number to hexadecimal
+	    b6dtohex    - convert a die roll base6 (base6d) number to hexadecimal
 	    bytespec    - convert a byte specifier such as '1GB' into an integer
 	    bytestob58  - convert bytes to base 58 (supply data via STDIN)
 	    hash160     - compute ripemd160(sha256(data)) (convert hex pubkey to hex
@@ -41,6 +43,7 @@
 	    hextob32    - convert a hexadecimal number to MMGen's flavor of base 32
 	    hextob58    - convert a hexadecimal number to base 58
 	    hextob58chk - convert a hexadecimal number to base58-check encoding
+	    hextob6d    - convert a hexadecimal number to die roll base6 (base6d)
 	    id6         - generate 6-character MMGen ID for a file (use '-' for stdin)
 	    id8         - generate 8-character MMGen ID for a file (use '-' for stdin)
 	    randb58     - generate random data (default: 32 bytes) and convert it to
@@ -63,7 +66,8 @@
 	    addr2pubhash         - convert coin address to public key hash
 	    addr2scriptpubkey    - convert coin address to scriptPubKey
 	    hex2wif              - convert a private key from hex to WIF format
-	    privhex2addr         - generate coin address from private key in hex format
+	    privhex2addr         - generate coin address from raw private key data in
+	                           hexadecimal format
 	    privhex2pubhex       - generate a hex public key from a hex private key
 	    pubhash2addr         - convert public key hash to address
 	    pubhex2addr          - convert a hex pubkey to an address
@@ -81,17 +85,32 @@
 	    wif2segwit_pair      - generate both a Segwit P2SH-P2WPKH redeem script
 	                           and address from WIF
 
-	  Seed mnemonic utilities (wordlist: choose 'electrum' (default) or 'tirosh'):
+	  Seed phrase utilities (valid formats: 'mmgen' (default), 'bip39', 'xmrseed'):
 
-	    IMPORTANT NOTE: Though MMGen mnemonics use the Electrum wordlist, they're
-	    computed using a different algorithm and are NOT Electrum-compatible!
+	    IMPORTANT NOTE: MMGen's default seed phrase format uses the Electrum
+	    wordlist, however seed phrases are computed using a different algorithm
+	    and are NOT Electrum-compatible!
 
-	    hex2mn       - convert a 16, 24 or 32-byte hexadecimal number to a mnemonic
-	    mn2hex       - convert a 12, 18 or 24-word mnemonic to a hexadecimal number
+	    BIP39 support is fully compatible with the standard, allowing users to
+	    import and export seed entropy from BIP39-compatible wallets.  However,
+	    users should be aware that BIP39 support does not imply BIP32 support!
+	    MMGen uses its own key derivation scheme differing from the one described
+	    by the BIP32 protocol.
+
+	    For Monero ('xmrseed') seed phrases, input data is reduced to a spendkey
+	    before conversion so that a canonical seed phrase is produced.  This is
+	    required because Monero seeds, unlike ordinary wallet seeds, are tied
+	    to a concrete key/address pair.  To manually generate a Monero spendkey,
+	    use the 'hex2wif' command.
+
+	    hex2mn       - convert a 16, 24 or 32-byte hexadecimal number to a
+	                   mnemonic seed phrase
+	    mn2hex       - convert a 12, 18 or 24-word mnemonic seed phrase to a
+	                   hexadecimal number
 	    mn_printlist - print mnemonic wordlist
-	    mn_rand128   - generate random 128-bit mnemonic
-	    mn_rand192   - generate random 192-bit mnemonic
-	    mn_rand256   - generate random 256-bit mnemonic
+	    mn_rand128   - generate random 128-bit mnemonic seed phrase
+	    mn_rand192   - generate random 192-bit mnemonic seed phrase
+	    mn_rand256   - generate random 256-bit mnemonic seed phrase
 	    mn_stats     - show stats for mnemonic wordlist
 
 	  Utilities for viewing/checking MMGen address and transaction files:
@@ -127,6 +146,8 @@
 	                             Index for default or specified wallet
 	    get_subseed_by_seed_id - get the Subseed Index of a single subseed by Seed
 	                             ID for default or specified wallet
+	    list_shares            - list the Seed IDs of the shares resulting from a
+	                             split of default or specified wallet
 	    list_subseeds          - list a range of subseed Seed IDs for default or
 	                             specified wallet
 
@@ -143,9 +164,13 @@
 
 	  Monero wallet utilities:
 
-	    keyaddrlist2monerowallets - create Monero wallets from key-address list
-	    syncmonerowallets         - sync Monero wallets from key-address list
+	  Note that the use of these commands requires private data to be exposed on
+	  A network-connected machine in order to unlock the Monero wallets.  This is
+	  A violation of MMGen's security policy.
+
+	    keyaddrlist2monerowallets - create Monero wallets from a key-address list
+	    syncmonerowallets         - sync Monero wallets from a key-address list
 
 	  Type 'mmgen-tool help <command>' for help on a particular command
 
-	  MMGEN v0.11.0                  May 2019                        MMGEN-TOOL(1)
+	  MMGEN v0.12.0                  February 2020                   MMGEN-TOOL(1)

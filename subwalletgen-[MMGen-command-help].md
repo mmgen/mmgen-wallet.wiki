@@ -1,12 +1,12 @@
-	  MMGEN-SUBWALLETGEN: Generate a subwallet from an MMGen wallet
+	  MMGEN-SUBWALLETGEN: Generate a subwallet from the default or specified MMGen wallet
 	  USAGE:              mmgen-subwalletgen [opts] [infile] <Subseed Index>
 	  OPTIONS:
 	  -h, --help            Print this help message
 	      --longhelp        Print help message for long options (common options)
 	  -d, --outdir       d  Output files to directory 'd' instead of working dir
 	  -e, --echo-passphrase Echo passphrases and other user input to screen
-	  -i, --in-fmt       f  Convert from wallet format 'f' (see FMT CODES below)
-	  -o, --out-fmt      f  Convert to wallet format 'f' (see FMT CODES below)
+	  -i, --in-fmt       f  Input from wallet format 'f' (see FMT CODES below)
+	  -o, --out-fmt      f  Output to wallet format 'f' (see FMT CODES below)
 	  -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
 	                        'f' at offset 'o' (comma-separated)
 	  -J, --hidden-incog-output-params f,o  Write hidden incognito data to file
@@ -82,13 +82,16 @@
 
 	    Format             FileExt   Valid codes
 	    ------             -------   -----------
+	    BIP39Mnemonic      .bip39    bip39
 	    Brainwallet        .mmbrain  mmbrain,brainwallet,brain,bw,b
-	    HexSeedFile        .mmhex    seedhex,hexseed,hex,mmhex
+	    DieRollSeedFile    .b6d      b6d,die,dieroll
 	    IncogWallet        .mmincog  mmincog,incog,icg,i
 	    IncogWalletHex     .mmincox  mmincox,incox,incog_hex,xincog,ix,xi
 	    IncogWalletHidden  None      incog_hidden,hincog,ih,hi
-	    Mnemonic           .mmwords  mmwords,words,mnemonic,mnem,mn,m
-	    SeedFile           .mmseed   mmseed,seed,s
+	    MMGenHexSeedFile   .mmhex    seedhex,hexseed,mmhex
+	    MMGenMnemonic      .mmwords  mmwords,words,mnemonic,mnem,mn,m
+	    MMGenSeedFile      .mmseed   mmseed,seed,s
+	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.11.0                  May 2019                 MMGEN-SUBWALLETGEN(1)
+	  MMGEN v0.12.0                  February 2020            MMGEN-SUBWALLETGEN(1)

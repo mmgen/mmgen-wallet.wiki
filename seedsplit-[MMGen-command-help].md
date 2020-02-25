@@ -141,4 +141,4 @@
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.11.099                February 2020              MMGEN-SEEDSPLIT(1)
+	  MMGEN v0.12.0                  February 2020              MMGEN-SEEDSPLIT(1)

@@ -24,9 +24,17 @@ Install MMGen:
 
 	$ git clone https://github.com/mmgen/mmgen.git
 	$ cd mmgen
-	$ git checkout stable_linux
+	$ git checkout stable_linux # see 'Note' below
 	$ sudo ./setup.py install
 	$ cd ..
+
+**Note:** if you want to use features that have appeared since the latest
+`stable_linux` release, then you can omit the `git checkout` step and remain on
+the `master` branch.  But though the tip of `master` is always tested on Linux
+before being pushed to the public repository, please be aware that security
+vulnerabilities are more likely to be present in new code than in a stable
+release.  In addition, new code may require dependencies or installation steps
+not yet covered in the documentation.
 
 Install your coin daemon(s).  To install prebuilt binaries, go [here][01].  To
 install from source, go [here][02].

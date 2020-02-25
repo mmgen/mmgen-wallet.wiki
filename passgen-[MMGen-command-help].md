@@ -4,18 +4,17 @@
 	  OPTIONS:
 	  -h, --help            Print this help message
 	      --longhelp        Print help message for long options (common options)
-	  -b, --base32          Generate passwords in Base32 format instead of Base58
-	  -x, --hex             Generate passwords in raw hex format instead of Base58
 	  -d, --outdir       d  Output files to directory 'd' instead of working dir
 	  -e, --echo-passphrase Echo passphrase or mnemonic to screen upon entry
+	  -f, --passwd-fmt   f  Generate passwords of format 'f'.  Default: b58.
+	                        See PASSWORD FORMATS below
 	  -i, --in-fmt       f  Input is from wallet format 'f' (see FMT CODES below)
 	  -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
 	                        'f' at offset 'o' (comma-separated)
 	  -O, --old-incog-fmt   Specify old-format incognito input
-	  -L, --passwd-len   l  Specify length of generated passwords
-	                        (default: 20 chars [base58], 24 chars [base32],
-	                        64 chars [hex]).  An argument of 'h' will generate
-	                        passwords of half the default length.
+	  -L, --passwd-len   l  Specify length of generated passwords.  For defaults,
+	                        see PASSWORD FORMATS below.  An argument of 'h' will
+	                        generate passwords of half the default length.
 	  -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
 	                        is required only for brainwallet and incognito inputs
 	                        with non-standard (< 256-bit) seed lengths
@@ -41,19 +40,33 @@
 	  Changing either the password format (base32,base58) or length alters the seed
 	  and thus generates a completely new set of passwords.
 
-	  EXAMPLE:
+	  PASSWORD FORMATS:
+
+	    Code       Description                Min Len  Max Len  Default Len
+	    b32      - base32 password            10       42       24
+	    b58      - base58 password            8        36       20
+	    bip39    - BIP39 mnemonic             12       24       24
+	    xmrseed  - Monero new-style mnemonic  25       25       25
+	    hex      - hexadecimal password       32       64       64
+
+	  EXAMPLES:
 
 	    Generate ten base58 passwords of length 20 for Alice's email account:
 	    mmgen-passgen alice@nowhere.com 1-10
 
 	    Generate ten base58 passwords of length 16 for Alice's email account:
-	    mmgen-passgen -L16 alice@nowhere.com 1-10
+	    mmgen-passgen --passwd-len=16 alice@nowhere.com 1-10
 
 	    Generate ten base32 passwords of length 24 for Alice's email account:
-	    mmgen-passgen -b alice@nowhere.com 1-10
+	    mmgen-passgen --passwd-fmt=b32 alice@nowhere.com 1-10
 
-	    The three sets of passwords are completely unrelated to each other, so
-	    Alice doesn't need to worry about password reuse.
+	    Generate three BIP39 mnemonic seed phrases of length 24 for Alice's
+	    Trezor device:
+	    mmgen-passgen --passwd-fmt=bip39 mytrezor 1-3
+
+	    All passwords are cryptographically unlinkable with each other, including
+	    passwords with the same format but different length, so Alice needn't worry
+	    about inadvertent reuse of private data.
 
 
 	                        NOTES FOR ALL GENERATOR COMMANDS
@@ -74,13 +87,16 @@
 
 	    Format             FileExt   Valid codes
 	    ------             -------   -----------
+	    BIP39Mnemonic      .bip39    bip39
 	    Brainwallet        .mmbrain  mmbrain,brainwallet,brain,bw,b
-	    HexSeedFile        .mmhex    seedhex,hexseed,hex,mmhex
+	    DieRollSeedFile    .b6d      b6d,die,dieroll
 	    IncogWallet        .mmincog  mmincog,incog,icg,i
 	    IncogWalletHex     .mmincox  mmincox,incox,incog_hex,xincog,ix,xi
 	    IncogWalletHidden  None      incog_hidden,hincog,ih,hi
-	    Mnemonic           .mmwords  mmwords,words,mnemonic,mnem,mn,m
-	    SeedFile           .mmseed   mmseed,seed,s
+	    MMGenHexSeedFile   .mmhex    seedhex,hexseed,mmhex
+	    MMGenMnemonic      .mmwords  mmwords,words,mnemonic,mnem,mn,m
+	    MMGenSeedFile      .mmseed   mmseed,seed,s
+	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.11.0                  May 2019                     MMGEN-PASSGEN(1)
+	  MMGEN v0.12.0                  February 2020                MMGEN-PASSGEN(1)

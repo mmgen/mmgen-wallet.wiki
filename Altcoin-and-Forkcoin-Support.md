@@ -38,6 +38,11 @@ To transact Ethereum Classic, use `--chain=classic --jsonrpc-port=8555`
 
 To run the daemon offline, use `--mode=offline`, otherwise `--mode=active`.
 
+MMGen can also be used with Parity’s light client mode, which queries other
+nodes on the Ethereum network for blockchain data.  Add the `--light` option to
+the Parity command line and read the applicable note in the [Transacting](#a_tx)
+section below.
+
 You may require other options as well.  Consult `parity --help` for the full
 list.
 
@@ -69,6 +74,12 @@ Basic operations with ETH, ETC and ERC20 tokens work as described in the
 * Addresses and other hexadecimal values are given without the leading `0x`.
 * Fees are expressed in Gas price, e.g. `12G` for 12 Gwei or `1000M` for 1000
   Mwei.  This works at both the command line and interactive prompt.
+* When using Parity in light client mode, the `--cached-balances` option
+  will greatly speed up operations of the `mmgen-txcreate`, `mmgen-txdo` and
+  `mmgen-tool twview` commands by reducing network queries to a minimum.  If
+  your account balances have changed, they may be refreshed interactively within
+  the TRACKED ACCOUNTS menu.  Cached balances are stored persistently in your
+  tracking wallet.
 
 ##### Transacting example:
 
@@ -223,7 +234,7 @@ To generate Zcash t-addresses, just omit the `--type` argument:
 
 ### <a name='a_xmr'>Key/address generation and wallet creation/syncing for Monero (XMR)</a>
 
-Generate ten Monero address pairs from your default wallet:
+Generate ten Monero key/address pairs from your default wallet:
 
 	$ mmgen-keygen --coin=xmr 1-10
 

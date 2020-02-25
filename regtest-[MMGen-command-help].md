@@ -11,17 +11,17 @@
 
 	                           AVAILABLE COMMANDS
 
-	    setup           - set up system for regtest operation with MMGen
-	    fork COIN       - create a fork of coin COIN
+	    setup           - set up Bob and Alice regtest mode
 	    stop            - stop the regtest coin daemon
 	    bob             - switch to Bob's wallet, starting daemon if necessary
 	    alice           - switch to Alice's wallet, starting daemon if necessary
+	    miner           - switch to Miner's wallet, starting daemon if necessary
 	    user            - show current user
-	    generate N      - mine n blocks (defaults to 1)
+	    generate N      - mine N blocks (defaults to 1)
 	    send ADDR AMT   - send amount AMT of miner funds to address ADDR
-	    test_daemon     - test whether daemon is running
-	    get_balances    - get balances of Bob and Alice
-	    show_mempool    - show transaction IDs in mempool
-	    cli [arguments] - execute an RPC call with arguments
+	    state           - show current state of daemon (ready, busy, or stopped)
+	    balances        - get Bob and Alice's balances
+	    mempool         - show transaction IDs in mempool
+	    cli             - execute an RPC call with supplied arguments
 
-	  MMGEN v0.11.0                  May 2019                     MMGEN-REGTEST(1)
+	  MMGEN v0.12.0                  February 2020                MMGEN-REGTEST(1)

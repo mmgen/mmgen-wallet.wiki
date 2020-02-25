@@ -28,4 +28,10 @@ are performed via the `/` key.
 
 > #### [Subwallets](Subwallets)
 
+> #### [XOR Seed Splitting](https://github.com/mmgen/mmgen/wiki/XOR-Seed-Splitting:-Theory-and-Practice)
+
+> #### [Test Suite](Test-Suite)
+
+> #### [Tool API](Tool-API)
+
 [cn]: https://github.com/mmgen/mmgen/commits/master

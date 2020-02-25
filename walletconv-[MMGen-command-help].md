@@ -1,4 +1,4 @@
-	  MMGEN-WALLETCONV: Convert an MMGen wallet from one format to another
+	  MMGEN-WALLETCONV: Convert the default or specified MMGen wallet from one format to another
 	  USAGE:            mmgen-walletconv [opts] [infile]
 	  OPTIONS:
 	  -h, --help            Print this help message
@@ -47,13 +47,16 @@
 
 	    Format             FileExt   Valid codes
 	    ------             -------   -----------
+	    BIP39Mnemonic      .bip39    bip39
 	    Brainwallet        .mmbrain  mmbrain,brainwallet,brain,bw,b
-	    HexSeedFile        .mmhex    seedhex,hexseed,hex,mmhex
+	    DieRollSeedFile    .b6d      b6d,die,dieroll
 	    IncogWallet        .mmincog  mmincog,incog,icg,i
 	    IncogWalletHex     .mmincox  mmincox,incox,incog_hex,xincog,ix,xi
 	    IncogWalletHidden  None      incog_hidden,hincog,ih,hi
-	    Mnemonic           .mmwords  mmwords,words,mnemonic,mnem,mn,m
-	    SeedFile           .mmseed   mmseed,seed,s
+	    MMGenHexSeedFile   .mmhex    seedhex,hexseed,mmhex
+	    MMGenMnemonic      .mmwords  mmwords,words,mnemonic,mnem,mn,m
+	    MMGenSeedFile      .mmseed   mmseed,seed,s
+	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.11.0                  May 2019                  MMGEN-WALLETCONV(1)
+	  MMGEN v0.12.0                  February 2020             MMGEN-WALLETCONV(1)

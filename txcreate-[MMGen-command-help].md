@@ -9,6 +9,8 @@
 	  -C, --tx-confs     c  Desired number of confirmations (default: 3)
 	  -d, --outdir       d  Specify an alternate directory 'd' for output
 	  -D, --contract-data D Path to hex-encoded contract data (ETH only)
+	  -E, --fee-estimate-mode M Specify the network fee estimate mode.  Choices:
+	                        'conservative','economical'.  Default: 'conservative'
 	  -f, --tx-fee       f  Transaction fee, as a decimal BTC amount or as
 	                        satoshis per byte (an integer followed by s).
 	                        See FEE SPECIFICATION below.  If omitted, fee will be
@@ -26,10 +28,11 @@
 	  -v, --verbose         Produce more verbose output
 	  -V, --vsize-adj    f  Adjust transaction's estimated vsize by factor 'f'
 	  -y, --yes             Answer 'yes' to prompts, suppress non-essential output
+	  -X, --cached-balances Use cached balances (Ethereum only)
 
 
 	  The transaction's outputs are specified on the command line, while its inputs
-	  are chosen from a list of the user's unpent outputs via an interactive menu.
+	  are chosen from a list of the user's unspent outputs via an interactive menu.
 
 	  If the transaction fee is not specified on the command line (see FEE
 	  SPECIFICATION below), it will be calculated dynamically using network fee
@@ -53,4 +56,4 @@
 	  a plain decimal number, or as satoshis per byte, using an integer followed by
 	  's', for satoshi.
 
-	  MMGEN v0.11.0                  May 2019                    MMGEN-TXCREATE(1)
+	  MMGEN v0.12.0                  February 2020               MMGEN-TXCREATE(1)

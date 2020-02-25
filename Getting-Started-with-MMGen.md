@@ -17,6 +17,9 @@
 #### [Additional Features](#a_af)
 * [Using the mnemonic, seed and hexseed formats](#a_ms)
 * [Mnemonics, seeds and hexseeds: additional information](#a_ai)
+* [Die roll wallet generation](#a_dr)
+* [BIP39 mnemonic support](#a_39)
+* [Monero mnemonic support](#a_mm)
 * [Incognito wallets](#a_ic)
 	* [Hidden incognito wallets](#a_hi)
 
@@ -554,6 +557,54 @@ using the `--outdir` or `-d` option.  For example, on a Linux system you can use
 `--outdir=/dev/shm` to write keys and seeds to volatile memory instead of disk,
 ensuring that no trace of your secret data remains once your computer’s been
 powered down.
+
+#### <a name='a_dr'>Die roll wallet generation</a>
+
+Interactive dieroll wallet generation works just like the interactive mnemonic
+input described in the preceding section.  To generate a new dieroll wallet,
+type:
+
+	$ mmgen-walletconv -i dieroll
+
+To save the wallet in a format of your choice, use the `-o` option:
+
+	$ mmgen-walletconv -i dieroll -o bip39
+
+50, 75 and 100 rolls of the die are required to create 128, 192 and 256-bit
+seeds, respectively.
+
+#### <a name='a_39'>BIP39 support</a>
+
+BIP39 mnemonic support and usage is identical to that for native MMGen mnemonics
+described above.  Just use the `bip39` format specifier and extension instead of
+`words`.
+
+Convert an MMGen native mnemonic wallet to BIP39:
+
+	$ mmgen-walletconv -o bip39 mywallet.words
+
+Restore an MMGen wallet from a BIP39 seed phrase in a file:
+
+	$ mmgen-walletconv seed.bip39
+
+#### <a name='a_mm'>Monero mnemonic support</a>
+
+MMGen has limited support for Monero new-style mnemonics.  While they can’t be
+used as wallets, they’re supported as a password format by the `mmgen-passgen`
+command and can be converted to and from hex data by the `mmgen-tool` mnemonic
+commands.  The format specifier and extension is `xmrseed`.  Only 25-word
+mnemonics (256-bit keys) are supported.  Key data is reduced in accordance with
+the Monero protocol before conversion, so the resulting mnemonics are guaranteed
+to be canonical.
+
+Generate a random Monero seed phrase:
+
+	$ mmgen-tool mn_rand256 fmt=xmrseed
+
+Generate a list of passwords in Monero mnemonic format with ID 'foo' from your
+default wallet:
+
+	$ mmgen-passgen -f xmrseed 'foo' 1-10
 
 #### <a name='a_ic'>Incognito wallets</a>
 

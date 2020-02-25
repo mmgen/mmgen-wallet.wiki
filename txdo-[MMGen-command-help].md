@@ -12,6 +12,8 @@
 	  -d, --outdir         d Specify an alternate directory 'd' for output
 	  -D, --contract-data  D Path to hex-encoded contract data (ETH only)
 	  -e, --echo-passphrase  Print passphrase to screen when typing it
+	  -E, --fee-estimate-mode M Specify the network fee estimate mode.  Choices:
+	                        'conservative','economical'.  Default: 'conservative'
 	  -f, --tx-fee         f Transaction fee, as a decimal BTC amount or as
 	                         satoshis per byte (an integer followed by s).
 	                         See FEE SPECIFICATION below.  If omitted, fee will be
@@ -28,7 +30,7 @@
 	                         with non-standard (< 256-bit) seed lengths.
 	  -k, --keys-from-file f Provide additional keys for non-MMGen addresses
 	  -K, --key-generator  m Use method 'm' for public key generation
-	                         Options: 1:python-ecdsa 2:secp256k1
+	                         Options: 1:python-ecdsa 2:libsecp256k1
 	                         (default: 2)
 	  -L, --locktime       t Lock time (block height or unix seconds) (default: 0)
 	  -m, --minconf n        Minimum number of confirmations required to spend
@@ -49,12 +51,13 @@
 	                         wallet is scanned for subseeds.
 	  -v, --verbose          Produce more verbose output
 	  -V, --vsize-adj      f Adjust transaction's estimated vsize by factor 'f'
+	  -X, --cached-balances  Use cached balances (Ethereum only)
 	  -y, --yes              Answer 'yes' to prompts, suppress non-essential output
 	  -z, --show-hash-presets Show information on available hash presets
 
 
 	  The transaction's outputs are specified on the command line, while its inputs
-	  are chosen from a list of the user's unpent outputs via an interactive menu.
+	  are chosen from a list of the user's unspent outputs via an interactive menu.
 
 	  If the transaction fee is not specified on the command line (see FEE
 	  SPECIFICATION below), it will be calculated dynamically using network fee
@@ -103,13 +106,16 @@
 
 	    Format             FileExt   Valid codes
 	    ------             -------   -----------
+	    BIP39Mnemonic      .bip39    bip39
 	    Brainwallet        .mmbrain  mmbrain,brainwallet,brain,bw,b
-	    HexSeedFile        .mmhex    seedhex,hexseed,hex,mmhex
+	    DieRollSeedFile    .b6d      b6d,die,dieroll
 	    IncogWallet        .mmincog  mmincog,incog,icg,i
 	    IncogWalletHex     .mmincox  mmincox,incox,incog_hex,xincog,ix,xi
 	    IncogWalletHidden  None      incog_hidden,hincog,ih,hi
-	    Mnemonic           .mmwords  mmwords,words,mnemonic,mnem,mn,m
-	    SeedFile           .mmseed   mmseed,seed,s
+	    MMGenHexSeedFile   .mmhex    seedhex,hexseed,mmhex
+	    MMGenMnemonic      .mmwords  mmwords,words,mnemonic,mnem,mn,m
+	    MMGenSeedFile      .mmseed   mmseed,seed,s
+	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.11.0                  May 2019                        MMGEN-TXDO(1)
+	  MMGEN v0.12.0                  February 2020                   MMGEN-TXDO(1)

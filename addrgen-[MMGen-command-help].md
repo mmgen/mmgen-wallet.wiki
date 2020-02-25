@@ -15,7 +15,7 @@
 	  -O, --old-incog-fmt   Specify old-format incognito input
 	  -k, --use-internal-keccak-module Force use of the internal keccak module
 	  -K, --key-generator m Use method 'm' for public key generation
-	                        Options: 1:python-ecdsa 2:secp256k1 (default: 2)
+	                        Options: 1:python-ecdsa 2:libsecp256k1 (default: 2)
 	  -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
 	                        is required only for brainwallet and incognito inputs
 	                        with non-standard (< 256-bit) seed lengths
@@ -39,7 +39,7 @@
 	  Address indexes are given as a comma-separated list and/or hyphen-separated
 	  range(s).
 
-	  If available, the secp256k1 library will be used for address generation.
+	  If available, the libsecp256k1 library will be used for address generation.
 
 	  ADDRESS TYPES:
 	    'L','legacy'      - Legacy uncompressed address
@@ -104,13 +104,16 @@
 
 	    Format             FileExt   Valid codes
 	    ------             -------   -----------
+	    BIP39Mnemonic      .bip39    bip39
 	    Brainwallet        .mmbrain  mmbrain,brainwallet,brain,bw,b
-	    HexSeedFile        .mmhex    seedhex,hexseed,hex,mmhex
+	    DieRollSeedFile    .b6d      b6d,die,dieroll
 	    IncogWallet        .mmincog  mmincog,incog,icg,i
 	    IncogWalletHex     .mmincox  mmincox,incox,incog_hex,xincog,ix,xi
 	    IncogWalletHidden  None      incog_hidden,hincog,ih,hi
-	    Mnemonic           .mmwords  mmwords,words,mnemonic,mnem,mn,m
-	    SeedFile           .mmseed   mmseed,seed,s
+	    MMGenHexSeedFile   .mmhex    seedhex,hexseed,mmhex
+	    MMGenMnemonic      .mmwords  mmwords,words,mnemonic,mnem,mn,m
+	    MMGenSeedFile      .mmseed   mmseed,seed,s
+	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.11.0                  May 2019                     MMGEN-ADDRGEN(1)
+	  MMGEN v0.12.0                  February 2020                MMGEN-ADDRGEN(1)

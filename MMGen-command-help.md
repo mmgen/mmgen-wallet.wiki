@@ -5,6 +5,8 @@
 * [mmgen-passchg](passchg-[MMGen-command-help])
 * [mmgen-passgen](passgen-[MMGen-command-help])
 * [mmgen-regtest](regtest-[MMGen-command-help])
+* [mmgen-seedjoin](seedjoin-[MMGen-command-help])
+* [mmgen-seedsplit](seedsplit-[MMGen-command-help])
 * [mmgen-split](split-[MMGen-command-help])
 * [mmgen-subwalletgen](subwalletgen-[MMGen-command-help])
 * [mmgen-tool](tool-[MMGen-command-help])

@@ -60,4 +60,4 @@
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.11.099                December 2019               MMGEN-SEEDJOIN(1)
+	  MMGEN v0.12.0                  February 2020               MMGEN-SEEDJOIN(1)

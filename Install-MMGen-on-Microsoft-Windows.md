@@ -165,7 +165,10 @@ specifically required by MMGen.
 
 Install the packages and their dependencies:
 
-	$ pacman -S tar git nano vim \
+	$ pacman -S tar git nano vim autoconf automake-wrapper autogen \
+		mingw64/mingw-w64-x86_64-libtool \
+		mingw64/mingw-w64-x86_64-pcre \
+		mingw64/mingw-w64-x86_64-make \
 		mingw64/mingw-w64-x86_64-python3-cryptography \
 		mingw64/mingw-w64-x86_64-python3-six \
 		mingw64/mingw-w64-x86_64-python3-pexpect \
@@ -249,7 +252,31 @@ Save the file and exit the editor.  Now build and install:
 	$ python3 setup.py build --compiler=mingw32
 	$ python3 setup.py install
 
-### 8. Install MMGen
+### 8. Install the secp256k1 library
+
+On your online machine, clone the repository:
+
+	$ git clone https://github.com/bitcoin-core/secp256k1.git
+
+If you’re doing an offline install, copy the cloned secp256k1 directory
+to your offline machine.
+
+Enter the directory, configure, build and install:
+
+	$ cd secp256k1
+	$ libtoolize
+	$ ./autogen.sh
+	$ ./configure
+	$ mingw32-make.exe install MAKE=mingw32-make LIBTOOL=$(which libtool) 
+
+### 9. Install the sdelete utility (required for secure wallet deletion)
+
+Grab the latest SDelete [zip archive][sd], and unzip and copy `sdelete.exe` to
+`/usr/local/bin`.  You must run the program once manually to accept the license
+agreement.  Failing to do this will cause some scripts to hang, so you should do
+it now.
+
+### 10. Install MMGen
 
 Now you’re ready to install MMGen itself.  On your online machine, clone the
 repository:
@@ -263,10 +290,19 @@ to your offline machine.
 Enter the directory and install:
 
 	$ cd mmgen
-	$ git checkout stable_msys2
+	$ git checkout stable_msys2 # See 'Note' below
 	$ ./setup.py install
 
-### 9. Install and launch your coin daemons
+**Note:** if you want to use features that have appeared since the latest
+`stable_msys2` release, then you can omit the `git checkout` step and remain on
+the `master` branch.  But please be aware that security vulnerabilities are more
+likely to be present in new code than in a stable release.  In addition, while
+the tip of `master` is always tested on Linux before being pushed to the public
+repository, it’s not guaranteed to install or run on MSYS2.  Installation or
+runtime issues may also arise due to missing dependencies or installation steps
+not yet covered in the documentation.
+
+### 11. Install and launch your coin daemons
 
 At this point your MMGen installation will be able to generate wallets, along
 with keys and addresses for all supported coins.  However, if you intend to do
@@ -291,42 +327,25 @@ Typically you’ll wish to launch Parity as follows:
 
 More information on Parity’s command-line options can be found [here][pl].
 
-### 10. You’re done!
+### 12. You’re done!
 
 Congratulations, your installation is now complete, and you can proceed to
-[**Getting Started with MMGen**][gs]. Before doing so, however, you might want
-to acquaint yourself with some caveats regarding running MMGen on
-Microsoft Windows:
+[**Getting Started with MMGen**][gs].  Note that all features supported by
+MMGen on Linux, except for [autosigning][ax], are now supported on MSYS2 too.
+Please be aware of the following, however:
 
- + [Autosigning][X] is not supported on Windows and is not likely to be in the
-   future. 
- + [Monero wallet creation/syncing][M] support is also lacking due to password
-   file descriptor issues with `monero-wallet-cli`.
- + Due to unpredictable behavior of MSYS2's Python `getpass()` implementation,
-   passwords containing non-ASCII characters should be entered using the
-   `--echo-passphrase` option or via a password file.  Otherwise, these
-   symbols might end up being silently ignored.  
-   If you have an all-ASCII wallet password and wish to silence the annoying
-   warning you’re getting before every password prompt, set `mswin_pw_warning`
-   to `false` in `mmgen.cfg`.  
-   If you *really* don't want to have your passwords echoed, you may test whether
-   `getpass()` is reading your non-ASCII input correctly by running the script
-   `test/misc/password_entry.py`.  If the script reads back the characters
-   exactly as you entered them, then you’re probably safe and can go ahead and
-   disable the warning.
- + Though MSYS2 support is well tested and considered stable, it’s a new feature
-   and other glitches might remain.  If you think you've found a bug, don't
-   hesistate to file an issue at <https://github.com/mmgen/mmgen/issues>.
-
++ Non-ASCII filenames cannot be used with the Monero wallet syncing tool.  This
+  appears to be an issue with the Monero wallet RPC daemon rather than MMGen.
 
 [mh]: https://www.msys2.org
 [mp]: https://sourceforge.net/projects/msys2
 [mw]: https://github.com/msys2/msys2/wiki
 [ov]: https://github.com/mmgen/mmgen/releases/tag/v0.9.8
+[sd]: https://download.sysinternals.com/files/SDelete.zip
+[pg]: https://github.com/paritytech/parity-ethereum/releases
 [di]: Deprecated-MSWin-Installation
 [ib]: Install-Bitcoind
 [gs]: Getting-Started-with-MMGen
-[pg]: https://github.com/paritytech/parity-ethereum/releases
 [pl]: Altcoin-and-Forkcoin-Support#a_par
-[X]:  autosign-[MMGen-command-help]
-[M]:  Altcoin-and-Forkcoin-Support#a_xmr
+[ax]: autosign-[MMGen-command-help]
+[mc]: Altcoin-and-Forkcoin-Support#a_xmr
