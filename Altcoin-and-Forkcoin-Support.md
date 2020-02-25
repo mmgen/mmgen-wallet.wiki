@@ -228,9 +228,9 @@ Generate ten Monero address pairs from your default wallet:
 	$ mmgen-keygen --coin=xmr 1-10
 
 MMGen’s enhanced support for Monero includes automated Monero wallet creation
-and syncing.
+and syncing tools.
 
-*Note that the use of these commands requires private data to be exposed on a
+*Note that the use of these tools requires private data to be exposed on a
 network-connected machine in order to unlock the Monero wallets, which is a
 violation of MMGen’s security policy.*
 

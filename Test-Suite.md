@@ -3,15 +3,16 @@
 In addition to low-level subsystems, the suite tests the overall operation of
 MMGen’s commands by running them interactively as a user would.  Thus the test
 suite is useful not only for ensuring the MMGen system is correctly installed
-and working on your platform but also for observing how it works.
+and working on your platform but also for learning how it works.
 
-For BTC-only testing, only Bitcoin Core need be installed.  For altcoin testing,
-requirements are discussed below.  Non-standard RPC ports and data directories
-are always used, so there’s no need to stop your running node or nodes.
+BTC-only testing requires only Bitcoin Core to be installed.  Altcoin testing
+requires various helper programs and libraries.  Installation instructions for
+these are provided below.  Non-standard RPC ports and data directories are
+always used, so there’s no need to stop your running node or nodes.
 
 On Linux/x86\_64 with a reasonably fast processor, the full suite should run in
-under 15 minutes when invoked with the `-F` option.  On other platforms,
-performance may be much slower.
+under 15 minutes when invoked with the `-F` option.  Execution times on other
+platforms may be much slower.
 
 ## Quick start
 
@@ -98,13 +99,13 @@ MMGen’s functionality.  Launch the script with the `-t` option to view the
 invocations without running them.
 
 The test scripts themselves are all located in the `test/` directory and bear
-the `.py` extension.  They may be run individually if desired.  Each test has an
-informative help screen available via the `--help` option.
+the `.py` extension.  They may be run individually if desired.  Options and
+arguments required by the tests are described in detail on their help screens.
 
-The most important test in the suite, `test/test.py`, uses the `pexpect` library
-to simulate interactive operation of MMGen commands.  Running `test/test.py`
-with the `-e` switch will produce the same output as if the commands had been
-run by a user.
+High-level testing of the MMGen system is performed by `test/test.py`, which
+uses the `pexpect` library to simulate interactive operation of MMGen user
+commands.  Launching `test/test.py` with the `-e` option will display the
+commands’ output on the screen as they’re being run.
 
 | Test                  | What it tests                                        |
 |:----------------------|:-----------------------------------------------------|

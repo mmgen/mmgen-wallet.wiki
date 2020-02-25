@@ -1,10 +1,11 @@
-#### This is the main documentation page for the MMGen wallet system.
+**This is the main documentation page for the MMGen wallet system.**
 
-For newly-added features that aren’t yet documented here, check the [commit
-log][cn], which always documents important new features, usually with helpful
-examples.  To search the commit log locally, `cd` to the root of your cloned
-MMGen repository, ensure that it’s up-to-date by doing a `git checkout master &&
-git pull`, type `git log` and perform a search using the `/` key. 
+Features added since the last release may not yet be documented here.  For
+these, check the [commit log][cn], which always documents new features, usually
+with helpful examples.  To search the commit log locally, `cd` to the root of
+your cloned MMGen repository, ensure that it’s up-to-date by doing a `git
+checkout master && git pull`, and invoke `git log`.  Searches within the pager
+are performed via the `/` key. 
 
 ### Download/Install
 

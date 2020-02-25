@@ -237,10 +237,73 @@ unique, and differ from their non-master-share counterparts.
 
 ### <a name="a_ss">Seed Splitting with MMGen</a>
 
-The MMGen wallet implements seed splitting and joining functionality via the
-commands [`mmgen-seedsplit`][mms] and [`mmgen-seedjoin`][mmj].
+The MMGen wallet implements the seed splitting and joining functionality
+described above via the commands [`mmgen-seedsplit`][SS] and
+[`mmgen-seedjoin`][SJ].  Many usage examples can be found on the
+`mmgen-seedsplit` help screen.
 
-For usage information, follow the above links.
+Shares can be made from and exported to all supported MMGen wallet formats.
+This means you can split a BIP39 seed phrase, for example, and export a share
+back to BIP39, all in one command:
+
+	# Create share 1 of a 2-way split of the provided BIP39 seed phrase:
+	$ mmgen-seedsplit -o bip39 sample.bip39 1:2
+
+Each share of a split has a unique share ID.  The share IDs are displayed by
+`mmgen-seedsplit` so that the user may record them for later reference.  They
+may also be viewed with the `mmgen-tool list_shares` command:
+
+	# List the share IDs of a 2-way named split 'alice' of your default wallet:
+	$ mmgen-tool list_shares 2 id_str=alice
+
+	Seed: 71CA5049 (256 bits)
+	Split Type: 2-of-2 (XOR)
+	ID String: alice
+
+	Shares
+	------
+	1: D0BBD210
+	2: 25F0BD65
+
+	# List the share IDs of a 3-way default split of provided BIP39 seed phrase:
+	$ mmgen-tool list_shares 3 wallet=sample.bip39
+
+	Seed: 03BAE887 (128 bits)
+	Split Type: 3-of-3 (XOR)
+	ID String: default
+
+	Shares
+	------
+	1: 83B9AF74
+	2: 109485F4
+	3: 424522DC
+
+Share IDs are handy for checking the correctness of shares when rejoining a
+split.  Let’s say you’ve decided to rejoin your 2-way split with Alice, whose
+share you exported to BIP39 format.  This can be done by contacting Alice by
+phone, for example, and having her read the mnemonic phrase to you.  If the ID
+of Alice’s share as displayed by `mmgen-seedjoin` matches the value you recorded
+when making the split, then you know Alice has given you the correct phrase.
+
+***Note:*** *when recovering shares over an insecure channel like the telephone,
+it’s advisable to destroy all copies of your share once you’ve rejoined the
+seed to safeguard against a possible eavesdropping attacker.*
+
+Ordinary named splits can easily be rejoined even without the MMGen software.
+First, each share must be converted to hexadecimal data.  If your shares are in
+BIP39 format, for example, there are command-line tools available to do this.
+Then a single line of Python code is all that’s required to finish the job:
+
+	$ python3
+	>>> seed_hex = hex(int(share1_hex,16) ^ int(share2_hex,16)) # 2-way split
+
+(Note that the XOR operator in Python is `^`.)
+
+Rejoining master-share splits on your own is far less trivial, unfortunately.
+This is because converting the master share into the temporary share used to
+make the split involves an additional step, as you’ll recall from the
+theoretical discussion above.  In addition, MMGen implements it somewhat
+differently than in the provided example.
 
 [⊕]: https://mmgen.github.io/images/ss/o_xor.svg "⊕"
 ["a: 1 0 0 1 0 1 0 0"]: https://mmgen.github.io/images/ss/byte_a.svg "a: 1 0 0 1 0 1 0 0"
@@ -274,5 +337,5 @@ For usage information, follow the above links.
 [wm]: https://en.wikipedia.org/wiki/Modular_arithmetic
 [otp]: https://en.wikipedia.org/wiki/One-time_pad
 [sc]: https://en.wikipedia.org/wiki/Stream_cipher
-[mms]: seedsplit-[MMGen-command-help]
-[mmj]: seedjoin-[MMGen-command-help]
+[SS]: seedsplit-[MMGen-command-help]
+[SJ]: seedjoin-[MMGen-command-help]
