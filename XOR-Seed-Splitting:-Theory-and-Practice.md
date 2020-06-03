@@ -146,8 +146,8 @@ implementation in real production code.*
 
 The above example illustrates what happens when we violate the golden rule of
 the wallet developer: *never derive a secret from another secret that someone
-besides the wallet owner could potentially gain access to.*  This goes for the
-private keys of the addresses in a wallet, which could be compromised in a
+besides the wallet’s owner could potentially gain access to.*  This goes for
+the private keys of the addresses in a wallet, which could be compromised in a
 security breach.  And it certainly goes for seed shares, which are intended for
 distribution to others from the outset.
 
@@ -239,12 +239,12 @@ unique, and differ from their non-master-share counterparts.
 
 The MMGen wallet implements the seed splitting and joining functionality
 described above via the commands [`mmgen-seedsplit`][SS] and
-[`mmgen-seedjoin`][SJ].  Many usage examples can be found on the
-`mmgen-seedsplit` help screen.
+[`mmgen-seedjoin`][SJ].  Usage examples can be found on the `mmgen-seedsplit`
+help screen.
 
 Shares can be made from and exported to all supported MMGen wallet formats.
-This means you can split a BIP39 seed phrase, for example, and export a share
-back to BIP39, all in one command:
+This means you can split a BIP39 seed phrase, for example, and output the share
+back to BIP39 in one easy command:
 
 	# Create share 1 of a 2-way split of the provided BIP39 seed phrase:
 	$ mmgen-seedsplit -o bip39 sample.bip39 1:2
@@ -295,15 +295,16 @@ BIP39 format, for example, there are command-line tools available to do this.
 Then a single line of Python code is all that’s required to finish the job:
 
 	$ python3
-	>>> seed_hex = hex(int(share1_hex,16) ^ int(share2_hex,16)) # 2-way split
+	>>> seed_hex = hex(int(share1_hex,16) ^ int(share2_hex,16)) # rejoin a 2-way split
 
 (Note that the XOR operator in Python is `^`.)
 
-Rejoining master-share splits on your own is far less trivial, unfortunately.
-This is because converting the master share into the temporary share used to
-make the split involves an additional step, as you’ll recall from the
-theoretical discussion above.  In addition, MMGen implements it somewhat
-differently than in the provided example.
+Unfortunately, rejoining master-share splits is considerably harder to do at
+the Python command prompt.  This is because converting the master share into the
+temporary share used to make the split involves an additional step, as you’ll
+recall from the above discussion.  In addition, this step is implemented by
+MMGen somewhat differently than as described above.  For advanced users, an
+example will be provided in a future version of this document.
 
 [⊕]: https://mmgen.github.io/images/ss/o_xor.svg "⊕"
 ["a: 1 0 0 1 0 1 0 0"]: https://mmgen.github.io/images/ss/byte_a.svg "a: 1 0 0 1 0 1 0 0"
