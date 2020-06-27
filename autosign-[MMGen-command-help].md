@@ -7,6 +7,7 @@
 	  -I, --no-insert-check Don't check for device insertion
 	  -l, --led           Use status LED to signal standby, busy and error
 	  -m, --mountpoint m  Specify an alternate mountpoint (default: '/mnt/tx')
+	  -n, --no-summary    Don't print a transaction summary
 	  -s, --stealth-led   Stealth LED mode - signal busy and error only, and only
 	                      after successful authorization.
 	  -S, --full-summary  Print a full summary of each signed transaction after
@@ -65,4 +66,4 @@
 
 	  This command is currently available only on Linux-based platforms.
 
-	  MMGEN v0.12.0                  February 2020               MMGEN-AUTOSIGN(1)
+	  MMGEN v0.12.1                  June 2020                   MMGEN-AUTOSIGN(1)

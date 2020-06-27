@@ -33,7 +33,7 @@
 	  -O, --old-incog-fmt    Specify old-format incognito input
 	  -p, --hash-preset    p Use the scrypt hash parameters defined by preset 'p'
 	                         for password hashing (default: '3')
-	  -P, --passwd-file    f Get MMGen wallet or bitcoind passphrase from file 'f'
+	  -P, --passwd-file    f Get MMGen wallet passphrase from file 'f'
 	  -q, --quiet            Suppress warnings; overwrite files without prompting
 	  -s, --send             Sign and send the transaction (the default if seed
 	                         data is provided)
@@ -81,7 +81,7 @@
 	    MMGenHexSeedFile   .mmhex    seedhex,hexseed,mmhex
 	    MMGenMnemonic      .mmwords  mmwords,words,mnemonic,mnem,mn,m
 	    MMGenSeedFile      .mmseed   mmseed,seed,s
+	    MMGenWallet        .mmdat    wallet,w
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
-	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.12.0                  February 2020                 MMGEN-TXBUMP(1)
+	  MMGEN v0.12.1                  June 2020                     MMGEN-TXBUMP(1)

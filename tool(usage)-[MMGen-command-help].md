@@ -56,20 +56,21 @@
 
 	  Seed phrase utilities (valid formats: 'mmgen' (default), 'bip39', 'xmrseed')
 
-	    hex2mn       hexstr [str or STDIN] "fmt" [str='mmgen' (valid options: 'mmgen', 'bip39', 'xmrseed')]
-	    mn2hex       seed_mnemonic [str or STDIN] "fmt" [str='mmgen' (valid options: 'mmgen', 'bip39', 'xmrseed')]
-	    mn_printlist "fmt" [str='mmgen' (valid options: 'mmgen', 'bip39', 'xmrseed')] "enum" [bool=False] "pager" [bool=False]
-	    mn_rand128   "fmt" [str='mmgen' (valid options: 'mmgen', 'bip39', 'xmrseed')]
-	    mn_rand192   "fmt" [str='mmgen' (valid options: 'mmgen', 'bip39', 'xmrseed')]
-	    mn_rand256   "fmt" [str='mmgen' (valid options: 'mmgen', 'bip39', 'xmrseed')]
-	    mn_stats     "fmt" [str='mmgen' (valid options: 'mmgen', 'bip39', 'xmrseed')]
+	    hex2mn             hexstr [str or STDIN] "fmt" [str='mmgen' (valid options: 'mmgen','bip39','xmrseed')]
+	    mn2hex             seed_mnemonic [str or STDIN] "fmt" [str='mmgen' (valid options: 'mmgen','bip39','xmrseed')]
+	    mn2hex_interactive "fmt" [str='mmgen' (valid options: 'mmgen','bip39','xmrseed')] "mn_len" [int=24] "print_mn" [bool=False]
+	    mn_printlist       "fmt" [str='mmgen' (valid options: 'mmgen','bip39','xmrseed')] "enum" [bool=False] "pager" [bool=False]
+	    mn_rand128         "fmt" [str='mmgen' (valid options: 'mmgen','bip39','xmrseed')]
+	    mn_rand192         "fmt" [str='mmgen' (valid options: 'mmgen','bip39','xmrseed')]
+	    mn_rand256         "fmt" [str='mmgen' (valid options: 'mmgen','bip39','xmrseed')]
+	    mn_stats           "fmt" [str='mmgen' (valid options: 'mmgen','bip39','xmrseed')]
 
 	  Utilities for viewing/checking MMGen address and transaction files
 
 	    addrfile_chksum    mmgen_addrfile [str]
 	    keyaddrfile_chksum mmgen_keyaddrfile [str]
 	    passwdfile_chksum  mmgen_passwdfile [str]
-	    txview             mmgen_tx_file(s) [str] "pager" [bool=False] "terse" [bool=False] "sort" [str='addr' (valid options: addr,raw)] "filesort" [str='mtime' (valid options: mtime,ctime,atime)]
+	    txview             mmgen_tx_file(s) [str] "pager" [bool=False] "terse" [bool=False] "sort" [str='addr' (valid options: 'addr','raw')] "filesort" [str='mtime' (valid options: 'mtime','ctime','atime')]
 
 	  File encryption and decryption
 
@@ -94,11 +95,11 @@
 
 	    add_label      mmgen_or_coin_addr [str] label [str]
 	    getbalance     "minconf" [int=1] "quiet" [bool=False] "pager" [bool=False]
-	    listaddress    mmgen_addr [str] "minconf" [int=1] "pager" [bool=False] "showempty" [bool=True] "showbtcaddr" [bool=True] "age_fmt" [str='' (valid options: days,confs)]
-	    listaddresses  "mmgen_addrs" [str='' (range or list)] "minconf" [int=1] "showempty" [bool=False] "pager" [bool=False] "showbtcaddrs" [bool=True] "all_labels" [bool=False] "sort" [str='' (valid options: reverse,age)] "age_fmt" [str='' (valid options: days,confs)]
+	    listaddress    mmgen_addr [str] "minconf" [int=1] "pager" [bool=False] "showempty" [bool=True] "showbtcaddr" [bool=True] "age_fmt" [str='confs' (valid options: 'confs','block','days','date','date_time')]
+	    listaddresses  "mmgen_addrs" [str='' (range or list)] "minconf" [int=1] "showempty" [bool=False] "pager" [bool=False] "showbtcaddrs" [bool=True] "all_labels" [bool=False] "sort" [str='' (valid options: 'reverse','age')] "age_fmt" [str='confs' (valid options: 'confs','block','days','date','date_time')]
 	    remove_address mmgen_or_coin_addr [str]
 	    remove_label   mmgen_or_coin_addr [str]
-	    twview         "pager" [bool=False] "reverse" [bool=False] "wide" [bool=False] "minconf" [int=1] "sort" [str='age'] "age_fmt" [str='days' (valid options: days,confs)] "show_mmid" [bool=True]
+	    twview         "pager" [bool=False] "reverse" [bool=False] "wide" [bool=False] "minconf" [int=1] "sort" [str='age'] "age_fmt" [str='confs' (valid options: 'confs','block','days','date','date_time')] "show_mmid" [bool=True] "wide_show_confs" [bool=True]
 
 	  Monero wallet utilities
 
@@ -134,4 +135,4 @@
 	  Same as above, but use a pipe:
 	  $ echo "deadbeefcafe" | mmgen-tool hexreverse -
 
-	  MMGEN v0.12.0                  February 2020            MMGEN-TOOL(USAGE)(1)
+	  MMGEN v0.12.1                  June 2020                MMGEN-TOOL(USAGE)(1)

@@ -24,4 +24,5 @@
 	    mempool         - show transaction IDs in mempool
 	    cli             - execute an RPC call with supplied arguments
 
-	  MMGEN v0.12.0                  February 2020                MMGEN-REGTEST(1)
+
+	  MMGEN v0.12.1                  June 2020                    MMGEN-REGTEST(1)

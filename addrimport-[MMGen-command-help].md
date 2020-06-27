@@ -10,6 +10,7 @@
 	  -q, --quiet        Suppress warnings
 	  -r, --rescan       Rescan the blockchain.  Required if address to import is
 	                     in the blockchain and has a balance.  Rescanning is slow.
+	  -t, --token-addr A Import addresses for ERC20 token with address 'A'
 
 
 	  This command can also be used to update the comment fields of addresses
@@ -17,4 +18,4 @@
 
 	  The --batch and --rescan options cannot be used together.
 
-	  MMGEN v0.12.0                  February 2020             MMGEN-ADDRIMPORT(1)
+	  MMGEN v0.12.1                  June 2020                 MMGEN-ADDRIMPORT(1)

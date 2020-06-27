@@ -113,7 +113,7 @@
 	    MMGenHexSeedFile   .mmhex    seedhex,hexseed,mmhex
 	    MMGenMnemonic      .mmwords  mmwords,words,mnemonic,mnem,mn,m
 	    MMGenSeedFile      .mmseed   mmseed,seed,s
+	    MMGenWallet        .mmdat    wallet,w
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
-	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.12.0                  February 2020                MMGEN-ADDRGEN(1)
+	  MMGEN v0.12.1                  June 2020                    MMGEN-ADDRGEN(1)

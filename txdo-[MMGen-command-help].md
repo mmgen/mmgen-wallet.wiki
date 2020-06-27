@@ -13,7 +13,7 @@
 	  -D, --contract-data  D Path to hex-encoded contract data (ETH only)
 	  -e, --echo-passphrase  Print passphrase to screen when typing it
 	  -E, --fee-estimate-mode M Specify the network fee estimate mode.  Choices:
-	                        'conservative','economical'.  Default: 'conservative'
+	                         'conservative','economical'.  Default: 'conservative'
 	  -f, --tx-fee         f Transaction fee, as a decimal BTC amount or as
 	                         satoshis per byte (an integer followed by s).
 	                         See FEE SPECIFICATION below.  If omitted, fee will be
@@ -68,7 +68,7 @@
 	  if specified.
 
 	  Ages of transactions are approximate based on an average block discovery
-	  interval of one per 600 seconds.
+	  interval of one per 582 seconds.
 
 	  All addresses on the command line can be either Bitcoin addresses or MMGen
 	  addresses of the form <seed ID>:<index>.
@@ -115,7 +115,7 @@
 	    MMGenHexSeedFile   .mmhex    seedhex,hexseed,mmhex
 	    MMGenMnemonic      .mmwords  mmwords,words,mnemonic,mnem,mn,m
 	    MMGenSeedFile      .mmseed   mmseed,seed,s
+	    MMGenWallet        .mmdat    wallet,w
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
-	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.12.0                  February 2020                   MMGEN-TXDO(1)
+	  MMGEN v0.12.1                  June 2020                       MMGEN-TXDO(1)

@@ -103,15 +103,16 @@
 	    to a concrete key/address pair.  To manually generate a Monero spendkey,
 	    use the 'hex2wif' command.
 
-	    hex2mn       - convert a 16, 24 or 32-byte hexadecimal number to a
-	                   mnemonic seed phrase
-	    mn2hex       - convert a 12, 18 or 24-word mnemonic seed phrase to a
-	                   hexadecimal number
-	    mn_printlist - print mnemonic wordlist
-	    mn_rand128   - generate random 128-bit mnemonic seed phrase
-	    mn_rand192   - generate random 192-bit mnemonic seed phrase
-	    mn_rand256   - generate random 256-bit mnemonic seed phrase
-	    mn_stats     - show stats for mnemonic wordlist
+	    hex2mn             - convert a 16, 24 or 32-byte hexadecimal number to a
+	                         mnemonic seed phrase
+	    mn2hex             - convert a mnemonic seed phrase to a hexadecimal number
+	    mn2hex_interactive - convert an interactively supplied mnemonic seed
+	                         phrase to a hexadecimal number
+	    mn_printlist       - print mnemonic wordlist
+	    mn_rand128         - generate random 128-bit mnemonic seed phrase
+	    mn_rand192         - generate random 192-bit mnemonic seed phrase
+	    mn_rand256         - generate random 256-bit mnemonic seed phrase
+	    mn_stats           - show stats for mnemonic wordlist
 
 	  Utilities for viewing/checking MMGen address and transaction files:
 
@@ -166,11 +167,11 @@
 
 	  Note that the use of these commands requires private data to be exposed on
 	  A network-connected machine in order to unlock the Monero wallets.  This is
-	  A violation of MMGen's security policy.
+	  A violation of good security practice.
 
 	    keyaddrlist2monerowallets - create Monero wallets from a key-address list
 	    syncmonerowallets         - sync Monero wallets from a key-address list
 
 	  Type 'mmgen-tool help <command>' for help on a particular command
 
-	  MMGEN v0.12.0                  February 2020                   MMGEN-TOOL(1)
+	  MMGEN v0.12.1                  June 2020                       MMGEN-TOOL(1)

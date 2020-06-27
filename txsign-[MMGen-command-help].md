@@ -27,7 +27,7 @@
 	                        online signing without an MMGen seed source. The
 	                        key-address file is also used to verify MMGen-to-BTC
 	                        mappings, so the user should record its checksum.
-	  -P, --passwd-file  f  Get MMGen wallet or bitcoind passphrase from file 'f'
+	  -P, --passwd-file  f  Get MMGen wallet passphrase from file 'f'
 	  -q, --quiet           Suppress warnings; overwrite files without prompting
 	  -I, --info            Display information about the transaction and exit
 	  -t, --terse-info      Like '--info', but produce more concise output
@@ -73,7 +73,7 @@
 	    MMGenHexSeedFile   .mmhex    seedhex,hexseed,mmhex
 	    MMGenMnemonic      .mmwords  mmwords,words,mnemonic,mnem,mn,m
 	    MMGenSeedFile      .mmseed   mmseed,seed,s
+	    MMGenWallet        .mmdat    wallet,w
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
-	    Wallet             .mmdat    wallet,w
 
-	  MMGEN v0.12.0                  February 2020                 MMGEN-TXSIGN(1)
+	  MMGEN v0.12.1                  June 2020                     MMGEN-TXSIGN(1)
