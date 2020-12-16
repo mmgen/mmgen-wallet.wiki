@@ -191,7 +191,7 @@ Open your shell’s runtime configuration file in a text editor:
 
 Add the following two lines to the end of the file, save and exit:
 
-	export PATH="/mingw64/bin:$PATH:/c/Program Files/Bitcoin/daemon:/c/Program Files/Litecoin/daemon:/c/Program Files/Bitcoin-abc/daemon"
+	export PATH="/mingw64/bin:$PATH:/c/Program Files/Bitcoin/daemon:/c/Program Files/Litecoin/daemon:/c/Program Files/Bitcoin-Cash-Node/daemon"
 	export PYTHONUTF8=1
 
 Close and reopen the terminal window to update your working environment.
@@ -337,8 +337,8 @@ Please be aware of the following, however:
 + Non-ASCII filenames cannot be used with the Monero wallet syncing tool.  This
   is an issue with the Monero wallet RPC daemon rather than MMGen.
 
-+ The Bitcoin-ABC daemon cannot handle non-ASCII pathnames.  This is an issue
-  with the Bitcoin-ABC implementation for Windows, not MMGen.
++ The Bitcoin Cash Node daemon cannot handle non-ASCII pathnames.  This is an
+  issue with the Bitcoin Cash Node implementation for Windows, not MMGen.
 
 [mh]: https://www.msys2.org
 [mp]: https://sourceforge.net/projects/msys2

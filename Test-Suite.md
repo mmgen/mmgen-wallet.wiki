@@ -34,7 +34,7 @@ Run the test suite, skipping altcoin tests:
 
 ### Complete testing (BTC plus all supported altcoins)
 
-Make sure the [Bitcoin-ABC][ad], [Litecoin][ld] and [Monero][md]
+Make sure the [Bitcoin Cash Node][cnd], [Litecoin][ld] and [Monero][md]
 daemons are installed on your system.
 
 Install [OpenEthereum, the Ethereum dependencies][oe] and the [Solidity
@@ -125,6 +125,7 @@ commands’ output on the screen as they’re being run.
 [bd]: Install-Bitcoind
 [md]: https://getmonero.org/downloads/#linux
 [ad]: https://download.bitcoinabc.org/
+[cnd]: https://bitcoincashnode.org/
 [ld]: https://download.litecoin.org/litecoin-0.17.1/
 [oe]: Altcoin-and-Forkcoin-Support#a_oe
 [sc]: Altcoin-and-Forkcoin-Support#a_dt
