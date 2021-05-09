@@ -28,6 +28,11 @@ Point the test suite to your copy of the Bitcoin Core repo:
 
 	$ export CORE_REPO_ROOT=/path/to/bitcoin/core/repo
 
+CD to the MMGen repository root and build without installing:
+
+	$ cd path/to/mmgen/repo
+	$ python3 setup.py build
+
 Run the test suite, skipping altcoin tests:
 
 	$ test/test-release.sh -F noalt
