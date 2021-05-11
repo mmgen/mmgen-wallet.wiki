@@ -225,7 +225,7 @@ Note that for non-legacy address types the code letter is included in the
 filename.
 
 To fund your MMGen wallet, first import the addresses into your tracking wallet
-and then spend some BTC into any of them.  If you run out of addresses, generate
+and then send some BTC to any of them.  If you run out of addresses, generate
 more.  To generate a hundred addresses you’d specify an address range of
 `1-100`.
 
