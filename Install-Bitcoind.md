@@ -28,7 +28,7 @@ more low-powered computer as your online machine.
 > **Bitcoin Cash Node (optional):**
 
 >> If you wish to transact BCH (Bitcoin Cash Node), then download the
->> appropriate [Bitcoin Cash Node binary][bchn] for your system as well.
+>> appropriate [Bitcoin Cash Node binary][bch] for your system.
 >> Windows users should choose the executable installer.
 
 > **Litecoin (optional):**
@@ -44,7 +44,6 @@ more low-powered computer as your online machine.
 >> **Windows:** Run the Windows installer with the default settings.
 >> At the end of the installation process, uncheck the Run box to prevent the
 >> client from starting.
->> Add `C:\Program Files\Bitcoin\daemon` to your [path][05].
 >>
 >> **Linux:** Unpack the archive and copy the `bitcoind` and `bitcoin-cli`
 >> binaries to `/usr/local/bin`.
@@ -54,9 +53,9 @@ more low-powered computer as your online machine.
 >> **Windows:** Run the Windows installer with the default settings.
 >> At the end of the installation process, uncheck the Run box to prevent the
 >> client from starting.
->> Add `C:\Program Files\Bitcoin-Cash-Node\daemon` to your [path][05].
->> Rename the file `bitcoind` in that folder to `bitcoind-bchn` and
->> `bitcoin-cli` to `bitcoin-cli-bchn`.
+>>
+>> Navigate to `C:\Program Files\Bitcoin-Cash-Node\daemon` and rename the file
+>> `bitcoind` to `bitcoind-bchn` and `bitcoin-cli` to `bitcoin-cli-bchn`.
 >>
 >> **Linux:** Unpack the archive, rename `bitcoind` to `bitcoind-bchn` and
 >> copy it to `/usr/local/bin`.
@@ -66,7 +65,6 @@ more low-powered computer as your online machine.
 >> **Windows:** Run the Windows installer with the default settings.
 >> At the end of the installation process, uncheck the Run box to prevent the
 >> client from starting.
->> Add `C:\Program Files\Litecoin\daemon` to your [path][05].
 >>
 >> **Linux:** Unpack the archive and copy the `litecoind` and
 >> `litecoin-cli` binaries to `/usr/local/bin`.
@@ -134,10 +132,8 @@ more low-powered computer as your online machine.
 > have a blockchain consisting of one block, and use practically no CPU power
 > once running.
 
-[00]: https://bitcoin.org/bin/
-[01]: https://bitcoincore.org/bin/
-[bd]: https://bitcoin.org/bin/blockchain/
-[05]: Editing-the-user-path-in-Windows
-[abc]: https://download.bitcoinabc.org/
-[lc]: https://download.litecoin.org/litecoin-0.17.1/
-[bchn]: https://github.com/bitcoin-cash-node/bitcoin-cash-node
+[00]:  https://bitcoin.org/bin/
+[01]:  https://bitcoincore.org/bin/
+[bd]:  https://bitcoin.org/bin/blockchain/
+[lc]:  https://litecoin.org
+[bch]: https://bitcoincashnode.org/en/download.html
