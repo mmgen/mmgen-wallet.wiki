@@ -27,23 +27,25 @@ information on installing OpenEthereum on your system, visit the OpenEthereum
 [wiki][ow] or [Git repository][og].  OpenEthereum is not used for transaction
 signing, so you needn’t install it on your offline machine.
 
-OpenEthereum must be invoked with the `--jsonrpc-apis=all` option so that MMGen
-can communicate with it.  If you’re running the daemon and MMGen on different
-machines you’ll also need the following:
+OpenEthereum has dropped support for Ethereum Classic, so MMGen now supports
+transacting this coin via the legacy [Parity][pd] daemon.  Invoke parity with
+`--chain=classic --ports-shift=100`.  Other command-line options are the same
+as for OpenEthereum.
+
+If you’re running your daemon and MMGen on different machines, add the
+following options to the daemon command line:
 
 	--jsonrpc-hosts=all --jsonrpc-interface=<IP of OpenEthereum’s host>
 
-To transact Ethereum Classic, use `--chain=classic --jsonrpc-port=8555`
-
 To run the daemon offline, use `--mode=offline`, otherwise `--mode=active`.
 
-MMGen can also be used with OpenEthereum’s light client mode, which queries
-other nodes on the Ethereum network for blockchain data.  Add the `--light`
-option to the OpenEthereum command line and read the applicable note in the
-[Transacting](#a_tx) section below.
+MMGen can also be used with Parity’s light client mode, which queries other
+nodes on the network for blockchain data.  Add the `--light` option to the
+Parity command line and read the applicable note in the [Transacting](#a_tx)
+section below.
 
-You may require other options as well.  Consult `openethereum --help` for the
-full list.
+You may require other options as well.  Consult `openethereum --help` or
+`parity --help` for the full list.
 
 #### <a name='a_ed'>Install Ethereum dependencies</a>
 
@@ -319,6 +321,7 @@ the MMGen Project.
 
 [ow]: https://openethereum.github.io/wiki
 [og]: https://github.com/openethereum/openethereum/releases
+[pd]: https://github.com/openethereum/parity-ethereum/releases/tag/v2.7.2
 [y]: https://github.com/ethereum/pyethereum
 [P]: https://pypi.org/project/pip
 [M]: https://getmonero.org/downloads/#linux

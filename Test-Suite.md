@@ -42,11 +42,11 @@ Run the test suite, skipping altcoin tests:
 Make sure the [Bitcoin Cash Node][cnd], [Litecoin][ld] and [Monero][md]
 daemons are installed on your system.
 
-Install [OpenEthereum, the Ethereum dependencies][oe] and the [Solidity
-compiler][sc] as described on the Altcoin-and-Forkcoin-Support page.
+Install [OpenEthereum, Parity, the Ethereum dependencies][oe] and the
+[Solidity compiler][sc] as described on the Altcoin-and-Forkcoin-Support page.
 
 In addition, you must install the following helper programs and libraries (MSYS2
-users can omit MoneroPy, Zcash-Mini and Ethkey):
+users can omit MoneroPy and Zcash-Mini):
 
 #### Pycoin
 
@@ -81,7 +81,8 @@ users can omit MoneroPy, Zcash-Mini and Ethkey):
 
 #### Ethkey
 
-Download the ethkey [binary][ekb] for your architecture and copy it to `/usr/local/bin`.
+Copy the ethkey binary to `/usr/local/bin`.  The binary is included in the
+latest OpenEthereum release for your architecture.
 
 Alternatively, you may build ethkey from source:
 
@@ -134,4 +135,3 @@ commands’ output on the screen as they’re being run.
 [ld]: https://download.litecoin.org/litecoin-0.17.1/
 [oe]: Altcoin-and-Forkcoin-Support#a_oe
 [sc]: Altcoin-and-Forkcoin-Support#a_dt
-[ekb]: https://vanity-service.parity.io/parity-binaries?format=markdown&version=v2.7.2
