@@ -1,6 +1,6 @@
 ***NOTE: the following instructions apply to the current master branch.  If
 you’re running the stable version of MMGen, check out the stable tag and
-refer to the version of this file located in `doc/wiki/using-mmgen`.***
+refer to the version of this file located in `doc/wiki/install-linux`.***
 
 *NOTE: the instructions on this page are for a Bitcoin-only setup.  For
 altcoin support, additional installation steps are required.  See
