@@ -16,6 +16,22 @@ platforms may be much slower.
 
 ## Quick start
 
+### Container setup (if applicable)
+
+The test suite requires the `/dev/loopX` devices to exist and be enabled.  If
+you’re running in an LXC container, note that only privileged containers allow
+loop devices.  You may enable them in the config file as follows:
+
+	lxc.cgroup2.devices.allow = b 7:0 rwm # /dev/loop0
+	lxc.cgroup2.devices.allow = b 7:1 rwm # /dev/loop1
+	lxc.cgroup2.devices.allow = b 7:2 rwm # /dev/loop2
+
+Every time the container is started, the files must be created afresh:
+
+	# mknod /dev/loop0 b 7 0
+	# mknod /dev/loop1 b 7 1
+	# mknod /dev/loop2 b 7 2
+
 ### BTC-only testing
 
 Clone the Bitcoin Core repo somewhere on your system:
@@ -24,16 +40,16 @@ Clone the Bitcoin Core repo somewhere on your system:
 
 Install the Bitcoin Core daemon [(source)][sd] [(binaries)][bd].
 
-Point the test suite to your copy of the Bitcoin Core repo: 
+Point the test suite to your copy of the Bitcoin Core repo:
 
 	$ export CORE_REPO_ROOT=/path/to/bitcoin/core/repo
 
 CD to the MMGen repository root and build without installing:
 
 	$ cd path/to/mmgen/repo
-	$ python3 setup.py build
+	$ python3 setup.py build_ext --inplace
 
-Run the test suite, skipping altcoin tests:
+Run the test suite in fast mode, skipping altcoin tests:
 
 	$ test/test-release.sh -F noalt
 
@@ -42,8 +58,9 @@ Run the test suite, skipping altcoin tests:
 Make sure the [Bitcoin Cash Node][cnd], [Litecoin][ld] and [Monero][md]
 daemons are installed on your system.
 
-Install [OpenEthereum, Parity, the Ethereum dependencies][oe] and the
-[Solidity compiler][sc] as described on the Altcoin-and-Forkcoin-Support page.
+Install [OpenEthereum, Parity, Geth, the Ethereum dependencies][oe] and
+optionally the [Solidity compiler][sc] as described on the
+Altcoin-and-Forkcoin-Support page.
 
 In addition, you must install the following helper programs and libraries (MSYS2
 users can omit MoneroPy and Zcash-Mini):
@@ -75,8 +92,10 @@ users can omit MoneroPy and Zcash-Mini):
 	$ sudo apt-get install golang  # skip this if Go is already installed
     $ git clone https://github.com/FiloSottile/zcash-mini
     $ cd zcash-mini
-	$ make
-	$ sudo install --strip ./bin/zcash-mini /usr/local/bin
+	$ go mod init zcash-mini
+	$ go mod tidy
+	$ go build -mod=mod
+	$ sudo install --strip ./zcash-mini /usr/local/bin
 	$ cd ..
 
 #### Ethkey
@@ -93,6 +112,16 @@ Alternatively, you may build ethkey from source:
 	$ cargo build -p ethkey-cli --release
 	$ sudo install --strip ./target/release/ethkey /usr/local/bin
 	$ cd ..
+
+#### Monero note
+
+The Monero test (`test/test-release xmr`) creates a private network and mines
+coins, so is therefore non-deterministic and prone to random failures.  If you
+experience one, just restart the test.  To test relaying of transactions via
+SOCKS proxy, an SSH tunnel to `localhost` will be set up, so ensure that your
+SSH daemon is configured with the appropriate permissions.
+
+### Run the tests
 
 Now you can run the test suite for all coins:
 
@@ -111,7 +140,7 @@ arguments required by the tests are described in detail on their help screens.
 
 High-level testing of the MMGen system is performed by `test/test.py`, which
 uses the `pexpect` library to simulate interactive operation of MMGen user
-commands.  Launching `test/test.py` with the `-e` option will display the
+commands.  Running `test/test.py` with the `-e` option will display the
 commands’ output on the screen as they’re being run.
 
 | Test                  | What it tests                                        |
