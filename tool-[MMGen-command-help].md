@@ -15,6 +15,7 @@
 	                        'compressed', 'segwit', 'bech32', 'zcash_z')
 	  -v, --verbose         Produce more verbose output
 	  -X, --cached-balances Use cached balances (Ethereum only)
+	  -y, --yes             Answer 'yes' to prompts, suppress non-essential output
 
 
 	                                 COMMANDS
@@ -50,6 +51,7 @@
 	                  base 58
 	    randhex     - print 'n' bytes (default 32) of random data in hex format
 	    str2id6     - generate 6-character MMGen ID for a string, ignoring spaces
+	    to_bytespec - convert an integer to a byte specifier such as '1GB'
 	    unhexdump   - decode hexdump from file (use '-' for stdin) (warning:
 	                  outputs binary data)
 	    unhexlify   - convert hexadecimal value to bytes (warning: outputs binary
@@ -155,6 +157,7 @@
 	  Tracking wallet commands using the JSON-RPC interface:
 
 	    add_label      - add descriptive label for address in tracking wallet
+	    daemon_version - print coin daemon version
 	    getbalance     - list confirmed/unconfirmed, spendable/unspendable
 	                     balances in tracking wallet
 	    listaddress    - list the specified MMGen address and its balance
@@ -163,15 +166,6 @@
 	    remove_label   - remove descriptive label for address in tracking wallet
 	    twview         - view tracking wallet
 
-	  Monero wallet utilities:
-
-	  Note that the use of these commands requires private data to be exposed on
-	  A network-connected machine in order to unlock the Monero wallets.  This is
-	  A violation of good security practice.
-
-	    keyaddrlist2monerowallets - create Monero wallets from a key-address list
-	    syncmonerowallets         - sync Monero wallets from a key-address list
-
 	  Type 'mmgen-tool help <command>' for help on a particular command
 
-	  MMGEN v0.12.1                  June 2020                       MMGEN-TOOL(1)
+	  MMGEN v0.12.199                October 2021                    MMGEN-TOOL(1)

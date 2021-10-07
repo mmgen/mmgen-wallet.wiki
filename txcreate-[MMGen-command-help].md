@@ -42,9 +42,6 @@
 	  Network-estimated fees will be multiplied by the value of '--tx-fee-adj',
 	  if specified.
 
-	  Ages of transactions are approximate based on an average block discovery
-	  interval of one per 582 seconds.
-
 	  All addresses on the command line can be either Bitcoin addresses or MMGen
 	  addresses of the form <seed ID>:<index>.
 
@@ -56,4 +53,4 @@
 	  a plain decimal number, or as satoshis per byte, using an integer followed by
 	  's', for satoshi.
 
-	  MMGEN v0.12.1                  June 2020                   MMGEN-TXCREATE(1)
+	  MMGEN v0.12.199                October 2021                MMGEN-TXCREATE(1)

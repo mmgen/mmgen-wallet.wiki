@@ -1,20 +1,22 @@
 	  MMGEN-AUTOSIGN: Auto-sign MMGen transactions
 	  USAGE:          mmgen-autosign [opts] [command]
 	  OPTIONS:
-	  -h, --help          Print this help message
-	      --longhelp      Print help message for long options (common options)
-	  -c, --coins c       Coins to sign for (comma-separated list)
-	  -I, --no-insert-check Don't check for device insertion
-	  -l, --led           Use status LED to signal standby, busy and error
-	  -m, --mountpoint m  Specify an alternate mountpoint (default: '/mnt/tx')
-	  -n, --no-summary    Don't print a transaction summary
-	  -s, --stealth-led   Stealth LED mode - signal busy and error only, and only
-	                      after successful authorization.
-	  -S, --full-summary  Print a full summary of each signed transaction after
-	                      each autosign run. The default list of non-MMGen outputs
-	                      will not be printed.
-	  -q, --quiet         Produce quieter output
-	  -v, --verbose       Produce more verbose output
+	  -h, --help            Print this help message
+	      --longhelp        Print help message for long options (common options)
+	  -c, --coins c         Coins to sign for (comma-separated list)
+	  -I, --no-insert-check Don’t check for device insertion
+	  -l, --led             Use status LED to signal standby, busy and error
+	  -m, --mountpoint M    Specify an alternate mountpoint 'M' (default: '/mnt/tx')
+	  -M, --mnemonic-fmt F  During setup, prompt for mnemonic seed phrase of format
+	                        'F' (choices: 'mmgen','bip39'; default: 'mmgen')
+	  -n, --no-summary      Don’t print a transaction summary
+	  -s, --stealth-led     Stealth LED mode - signal busy and error only, and only
+	                        after successful authorization.
+	  -S, --full-summary    Print a full summary of each signed transaction after
+	                        each autosign run. The default list of non-MMGen outputs
+	                        will not be printed.
+	  -q, --quiet           Produce quieter output
+	  -v, --verbose         Produce more verbose output
 
 
 	                                COMMANDS
@@ -66,4 +68,4 @@
 
 	  This command is currently available only on Linux-based platforms.
 
-	  MMGEN v0.12.1                  June 2020                   MMGEN-AUTOSIGN(1)
+	  MMGEN v0.12.199                October 2021                MMGEN-AUTOSIGN(1)

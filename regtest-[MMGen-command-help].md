@@ -12,17 +12,16 @@
 	                           AVAILABLE COMMANDS
 
 	    setup           - set up Bob and Alice regtest mode
+	    start           - start the regtest coin daemon
 	    stop            - stop the regtest coin daemon
-	    bob             - switch to Bob's wallet, starting daemon if necessary
-	    alice           - switch to Alice's wallet, starting daemon if necessary
-	    miner           - switch to Miner's wallet, starting daemon if necessary
-	    user            - show current user
 	    generate N      - mine N blocks (defaults to 1)
 	    send ADDR AMT   - send amount AMT of miner funds to address ADDR
 	    state           - show current state of daemon (ready, busy, or stopped)
 	    balances        - get Bob and Alice's balances
 	    mempool         - show transaction IDs in mempool
 	    cli             - execute an RPC call with supplied arguments
+	    wallet_cli      - execute a wallet RPC call with supplied arguments (wallet
+	                      is first argument)
 
 
-	  MMGEN v0.12.1                  June 2020                    MMGEN-REGTEST(1)
+	  MMGEN v0.12.199                October 2021                 MMGEN-REGTEST(1)

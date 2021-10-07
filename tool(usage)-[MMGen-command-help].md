@@ -32,6 +32,7 @@
 	    randb58     "nbytes" [int=32] "pad" [int=0]
 	    randhex     "nbytes" [str='32']
 	    str2id6     string [str or STDIN]
+	    to_bytespec n [int] dd_style_byte_specifier [str] "fmt" [str='0.2'] "print_sym" [bool=True]
 	    unhexdump   infile [str]
 	    unhexlify   hexstr [str or STDIN]
 
@@ -94,17 +95,13 @@
 	  Tracking wallet commands using the JSON-RPC interface
 
 	    add_label      mmgen_or_coin_addr [str] label [str]
+	    daemon_version
 	    getbalance     "minconf" [int=1] "quiet" [bool=False] "pager" [bool=False]
 	    listaddress    mmgen_addr [str] "minconf" [int=1] "pager" [bool=False] "showempty" [bool=True] "showbtcaddr" [bool=True] "age_fmt" [str='confs' (valid options: 'confs','block','days','date','date_time')]
 	    listaddresses  "mmgen_addrs" [str='' (range or list)] "minconf" [int=1] "showempty" [bool=False] "pager" [bool=False] "showbtcaddrs" [bool=True] "all_labels" [bool=False] "sort" [str='' (valid options: 'reverse','age')] "age_fmt" [str='confs' (valid options: 'confs','block','days','date','date_time')]
 	    remove_address mmgen_or_coin_addr [str]
 	    remove_label   mmgen_or_coin_addr [str]
 	    twview         "pager" [bool=False] "reverse" [bool=False] "wide" [bool=False] "minconf" [int=1] "sort" [str='age'] "age_fmt" [str='confs' (valid options: 'confs','block','days','date','date_time')] "show_mmid" [bool=True] "wide_show_confs" [bool=True]
-
-	  Monero wallet utilities
-
-	    keyaddrlist2monerowallets xmr_keyaddrfile [str] "blockheight" [int=0 (default: current height)] "addrs" [str='' (integer range or list)]
-	    syncmonerowallets         xmr_keyaddrfile [str] "addrs" [str='' (integer range or list)]
 
 	  To force a command to read from STDIN instead of file (for commands taking
 	  a filename as their first argument), substitute "-" for the filename.
@@ -135,4 +132,4 @@
 	  Same as above, but use a pipe:
 	  $ echo "deadbeefcafe" | mmgen-tool hexreverse -
 
-	  MMGEN v0.12.1                  June 2020                MMGEN-TOOL(USAGE)(1)
+	  MMGEN v0.12.199                October 2021             MMGEN-TOOL(USAGE)(1)

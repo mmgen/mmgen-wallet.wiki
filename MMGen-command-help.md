@@ -19,5 +19,6 @@
 * [mmgen-walletchk](walletchk-[MMGen-command-help])
 * [mmgen-walletconv](walletconv-[MMGen-command-help])
 * [mmgen-walletgen](walletgen-[MMGen-command-help])
+* [mmgen-xmrwallet](xmrwallet-[MMGen-command-help])
 
 [u]: tool(usage)-[MMGen-command-help]

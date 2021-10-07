@@ -1,4 +1,4 @@
-	  MMGEN-SPLIT: Split funds in a MMGen wallet after a chain fork using a
+	  MMGEN-SPLIT: Split funds in an MMGen wallet after a chain fork using a
 	               timelocked transaction
 	  USAGE:       mmgen-split [opts] [output addr1] [output addr2]
 	  OPTIONS:
@@ -45,4 +45,4 @@
 	  behind the timelock, protection is contingent on getting the non-timelocked
 	  transaction reconfirmed before the timelock expires. Use at your own risk.
 
-	  MMGEN v0.12.1                  June 2020                      MMGEN-SPLIT(1)
+	  MMGEN v0.12.199                October 2021                   MMGEN-SPLIT(1)
