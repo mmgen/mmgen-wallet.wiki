@@ -11,7 +11,7 @@ are performed via the `/` key.
 
 > #### [Install on Microsoft Windows](Install-MMGen-on-Microsoft-Windows)
 
-> #### [Install on Debian, Ubuntu, Raspbian or Armbian Linux](Install-MMGen-on-Debian-or-Ubuntu-Linux)
+> #### [Install on Debian, Ubuntu, Raspbian, Armbian or Arch Linux](Install-MMGen-on-Linux)
 
 
 ### Using MMGen

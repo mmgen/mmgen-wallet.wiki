@@ -3,7 +3,7 @@
 #### Download/Install
 
 * [Install on Microsoft Windows][1]
-* [Install on Debian, Ubuntu, Raspbian or Armbian Linux][2]
+* [Install on Debian, Ubuntu, Raspbian, Armbian or Arch Linux][2]
 
 #### Using MMGen
 
@@ -18,7 +18,7 @@
 * [Tool API][11]
 
 [1]: Install-MMGen-on-Microsoft-Windows
-[2]: Install-MMGen-on-Debian-or-Ubuntu-Linux
+[2]: Install-MMGen-on-Linux
 [3]: Getting-Started-with-MMGen
 [4]: MMGen-Quick-Start-with-Regtest-Mode
 [5]: MMGen-command-help
