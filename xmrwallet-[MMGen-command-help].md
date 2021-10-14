@@ -135,4 +135,4 @@
 	  Relay the created sweep transaction via a host on the Tor network:
 	  $ mmgen-xmrwallet --tx-relay-daemon=abcdefghijklmnop.onion:127.0.0.1:9050 relay *XMR*.sigtx
 
-	  MMGEN v0.12.199                October 2021               MMGEN-XMRWALLET(1)
+	  MMGEN v13.0.0                  October 2021               MMGEN-XMRWALLET(1)

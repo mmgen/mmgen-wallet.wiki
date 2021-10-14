@@ -120,4 +120,4 @@
 	    MMGenWallet        .mmdat    wallet,w
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-	  MMGEN v0.12.1                  June 2020                     MMGEN-KEYGEN(1)
+	  MMGEN v13.0.0                  October 2021                  MMGEN-KEYGEN(1)

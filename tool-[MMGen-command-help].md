@@ -168,4 +168,4 @@
 
 	  Type 'mmgen-tool help <command>' for help on a particular command
 
-	  MMGEN v0.12.199                October 2021                    MMGEN-TOOL(1)
+	  MMGEN v13.0.0                  October 2021                    MMGEN-TOOL(1)

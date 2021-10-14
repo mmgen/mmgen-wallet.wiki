@@ -8,4 +8,4 @@
 	  -s, --status    Get status of a sent transaction
 	  -y, --yes       Answer 'yes' to prompts, suppress non-essential output
 
-	  MMGEN v0.12.1                  June 2020                     MMGEN-TXSEND(1)
+	  MMGEN v13.0.0                  October 2021                  MMGEN-TXSEND(1)

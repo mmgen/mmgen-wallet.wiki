@@ -26,7 +26,7 @@ loop devices.  You may enable them in the config file as follows:
 	lxc.cgroup2.devices.allow = b 7:1 rwm # /dev/loop1
 	lxc.cgroup2.devices.allow = b 7:2 rwm # /dev/loop2
 
-Every time the container is started, the files must be created afresh:
+Every time the container is started, you may need to create the files afresh:
 
 	# mknod /dev/loop0 b 7 0
 	# mknod /dev/loop1 b 7 1
@@ -62,21 +62,24 @@ Install [OpenEthereum, Parity, Geth, the Ethereum dependencies][oe] and
 optionally the [Solidity compiler][sc] as described on the
 Altcoin-and-Forkcoin-Support page.
 
+The XMR test sets up a local SOCKS proxy to test transaction relaying, so make
+sure you can SSH to localhost without a password.  Alternatively, you may set
+up the proxy yourself with the following command:
+
+	$ ssh -fxN -D localhost:9060 localhost
+
 In addition, you must install the following helper programs and libraries (MSYS2
 users can omit MoneroPy and Zcash-Mini):
 
 #### Pycoin
 
-	$ git clone https://github.com/richardkiss/pycoin
-	$ cd pycoin
-	$ sudo python3 ./setup.py install
-	$ cd ..
+	$ python3 -m pip install --user pycoin
 
 #### MoneroPy
 
 	$ git clone https://github.com/bigreddmachine/MoneroPy
 	$ cd MoneroPy
-	$ sudo python3 ./setup.py install
+	$ sudo python3 setup.py install
 	$ cd ..
 
 #### Vanitygen Plus

@@ -53,4 +53,4 @@
 	  a plain decimal number, or as satoshis per byte, using an integer followed by
 	  's', for satoshi.
 
-	  MMGEN v0.12.199                October 2021                MMGEN-TXCREATE(1)
+	  MMGEN v13.0.0                  October 2021                MMGEN-TXCREATE(1)

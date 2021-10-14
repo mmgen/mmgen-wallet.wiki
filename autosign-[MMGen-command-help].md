@@ -35,11 +35,11 @@
 	  If invoked with 'wait', the program waits in a loop, mounting, signing and
 	  unmounting every time the removable device is inserted.
 
-	  On supported platforms (currently Orange Pi and Raspberry Pi boards), the
-	  status LED indicates whether the program is busy or in standby mode, i.e.
+	  On supported platforms (currently Orange Pi, Rock Pi and Raspberry Pi boards),
+	  the status LED indicates whether the program is busy or in standby mode, i.e.
 	  ready for device insertion or removal.
 
-	  The removable device must have a partition labeled MMGEN_TX and a user-
+	  The removable device must have a partition labeled MMGEN_TX with a user-
 	  writable directory '/tx', where unsigned MMGen transactions are placed.
 
 	  On the signing machine the mount point '/mnt/tx' must exist and /etc/fstab
@@ -68,4 +68,4 @@
 
 	  This command is currently available only on Linux-based platforms.
 
-	  MMGEN v0.12.199                October 2021                MMGEN-AUTOSIGN(1)
+	  MMGEN v13.0.0                  October 2021                MMGEN-AUTOSIGN(1)

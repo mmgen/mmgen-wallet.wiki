@@ -107,7 +107,7 @@ will produce a listing of the same directory.
 >> <https://mirror.yandex.ru/mirrors/msys2/mingw/clang64/clang64.db>  
 >> <https://mirror.yandex.ru/mirrors/msys2/mingw/clang64/clang64.db.sig>  
 >> <https://mirror.yandex.ru/mirrors/msys2/mingw/ucrt64/ucrt64.db>  
->> <https://mirror.yandex.ru/mirrors/msys2/mingw/ucrt64/ucrt64.db.sig>  
+>> <https://mirror.yandex.ru/mirrors/msys2/mingw/ucrt64/ucrt64.db.sig>
 
 > Copy the files to your offline machine, replacing the originals at
 > `C:\msys64\var\lib\pacman\sync`.
@@ -139,7 +139,7 @@ this folder.
 
 > Now reissue the `pacman -Sup` command, which will generate a much longer list
 > of URLs this time.  Repeat the same download/copy/install procedure with the
-> new URLs, only using a new `packages2` directory instead of `packages1`. 
+> new URLs, only using a new `packages2` directory instead of `packages1`.
 
 > Your system upgrade is now complete.
 
@@ -198,25 +198,15 @@ path):
 Save and exit.  Close and reopen the terminal window to update your working
 environment.
 
-### 6. Install MMGen dependencies not provided by MSYS2
+### 6. Install the Python ECDSA library (offline install only)
 
-Four of MMGen’s Python dependencies, `ecdsa`, `py_ecc`, `mypy_extensions` and
-`socks`, are not provided by MSYS2.  If you’re online, you can install them
-using the pip package installer as follows:
+On your online machine:
 
-	$ pip3 install --no-deps ecdsa==0.13 py_ecc==1.6.0 mypy_extensions==0.4.1 socks
+	$ pip3 download ecdsa
 
-For an offline install, first download the packages on your online machine like
-this:
+Copy the downloaded file to your offline machine and install:
 
-	$ pip3 download --no-deps ecdsa==0.13 py_ecc==1.6.0 mypy_extensions==0.4.1 socks
-
-Then transfer the downloaded files to your offline machine, `cd` to the directory
-containing the files and install them as follows:
-
-	$ pip3 install --no-deps *.whl
-	$ tar zxvf socks-0.tar.gz
-	$ (cd socks-0; python3 setup.py install)
+	$ pip3 install --user ecdsa-*.whl
 
 ### 7. Install the standalone scrypt package (required for strong password hashing)
 
@@ -256,21 +246,18 @@ Save the file and exit the editor.  Now build and install:
 	$ python3 setup.py build --compiler=mingw32
 	$ python3 setup.py install
 
-### 8. Install the secp256k1 library
+### 8. Clone and copy the secp256k1 library (offline install only)
 
-On your online machine, clone the repository:
+On your online machine, clone the secp256k1 repository from Github:
 
 	$ git clone https://github.com/bitcoin-core/secp256k1.git
 
-If you’re doing an offline install, copy the cloned secp256k1 directory
-to your offline machine.
+On your offline machine, create a magic location and copy the cloned secp256k1
+directory into it:
 
-Enter the directory, configure, build and install:
-
-	$ cd secp256k1
-	$ ./autogen.sh
-	$ ./configure --disable-dependency-tracking
-	$ mingw32-make.exe install MAKE=mingw32-make LIBTOOL=$(which libtool)
+	$ mkdir -p ~/.cache/mmgen
+	$ cp -a /path/to/secp256k1/repo/secp256k1 ~/.cache/mmgen
+	$ ls ~/.cache/mmgen/secp256k1/autogen.sh # check that the location is correct
 
 ### 9. Install MMGen
 
@@ -280,8 +267,8 @@ repository:
 	$ git clone https://github.com/mmgen/mmgen
 	Cloning into ’mmgen’...
 
-If you’re doing an offline install, you can then copy the cloned mmgen directory
-to your offline machine.
+If you’re doing an offline install, then copy the cloned mmgen directory to
+your offline machine.
 
 Enter the directory and install:
 
@@ -298,7 +285,23 @@ before being pushed to the public repository, it’s not guaranteed to install o
 run on MSYS2.  Installation or runtime issues may also arise due to missing
 dependencies or installation steps not yet covered in the documentation.
 
-### 10. Install and launch your coin daemons
+### 10. Install Python Ethereum dependencies (Ethereum users only)
+
+If you’ll be using MMGen with Ethereum, then you must install a few
+dependencies.  From the MMGen repository root, type the following:
+
+	$ pip3 install --no-deps --user -r eth-requirements.txt
+
+For an offline install, do this instead:
+
+	$ pip3 download --no-deps -r eth-requirements.txt
+
+Then transfer the downloaded files to your offline machine, `cd` to the
+directory containing the files and install them as follows:
+
+	$ pip3 install --no-deps --user *.whl
+
+### 11. Install and launch your coin daemons
 
 At this point your MMGen installation will be able to generate wallets, along
 with keys and addresses for all supported coins.  However, if you intend to do
@@ -326,7 +329,7 @@ Typically you’ll wish to launch OpenEthereum as follows:
 
 More information on OpenEthereum’s command-line options can be found [here][pl].
 
-### 11. You’re done!
+### 12. You’re done!
 
 Congratulations, your installation is now complete, and you can proceed to
 [**Getting Started with MMGen**][gs].  Note that all features supported by

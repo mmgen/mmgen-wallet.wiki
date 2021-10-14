@@ -1,9 +1,5 @@
 ## Table of Contents
 
-***NOTE: the following instructions apply to the current master branch.  If
-you’re running the stable version of MMGen, check out the stable tag and
-refer to the version of this file located in `doc/wiki/using-mmgen`.***
-
 #### [Introduction](#a_g)
 
 #### [Ethereum (ETH), Ethereum Classic (ETC) and ERC20 Tokens](#a_eth)

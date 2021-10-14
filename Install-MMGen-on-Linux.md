@@ -1,7 +1,3 @@
-***NOTE: the following instructions apply to the current master branch.  If
-you’re running the stable version of MMGen, check out the stable tag and
-refer to the version of this file located in `doc/wiki/install-linux`.***
-
 *NOTE: the instructions on this page are for a Bitcoin-only setup.  For
 altcoin support, additional installation steps are required.  See
 [**Altcoin and Forkcoin Support**][af] for more information.*
@@ -28,15 +24,18 @@ For computers with no Internet connection, see **Note for offline machines** bel
 
 	$ git clone https://github.com/mmgen/mmgen.git
 	$ cd mmgen
+	$ git checkout stable_linux # see 'Note' below
 	$ python3 -m build --no-isolation
 	$ python3 -m pip install --user --upgrade dist/*.whl # see 'Testing Note' below
 	$ cd ..
 
-**Note:** Bear in mind that while the tip of `master` is always tested on
-Linux before being pushed to the public repository, security vulnerabilities
-are more likely to be present in new code than in a stable release.  In
-addition, new code may require dependencies or installation steps not yet
-covered in the documentation.
+**Note:** if you want to use features that have appeared since the latest
+`stable_linux` release, then you can omit the `git checkout` step and remain on
+the `master` branch.  Please bear in mind, however, that while the tip of
+`master` is always tested on Linux before being pushed to the public repository,
+security vulnerabilities are more likely to be present in new code than in a
+stable release.  In addition, new code may require dependencies or installation
+steps not yet covered in the documentation.
 
 Install your coin daemon(s).  To install prebuilt binaries, go [here][01].  To
 install from source, go [here][02].
@@ -69,11 +68,11 @@ the following steps:
 > Debian/Ubuntu packages with `sudo dpkg -i` and the Python packages with
 > `python3 -m pip install --user`.
 >
-> Clone the [secp256k1][ec] repository and copy it to `~/.cache` directory on
-> the offline machine (or copy it from your online machine’s `~/.cache`).
-> Copy the MMGen repository to the offline machine and install MMGen as
-> described above.  If your online and offline machines have different
-> architecture, then make sure to clean up any build/dist files in the
+> Clone the [secp256k1][ec] repository and copy it to `~/.cache/mmgen`
+> directory on the offline machine (or copy it from your online machine’s
+> `~/.cache/mmgen`).  Copy the MMGen repository to the offline machine and
+> install MMGen as described above.  If your online and offline machines have
+> different architecture, make sure to clean up any build/dist files in the
 > repositories before installing (in `secp256k1` this is accomplished by `make
 > clean`).
 
