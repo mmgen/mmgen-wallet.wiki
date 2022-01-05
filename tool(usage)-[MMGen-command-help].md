@@ -132,4 +132,4 @@
 	  Same as above, but use a pipe:
 	  $ echo "deadbeefcafe" | mmgen-tool hexreverse -
 
-	  MMGEN v13.0.0                  October 2021             MMGEN-TOOL(USAGE)(1)
+	  MMGEN v13.0.1                  January 2022             MMGEN-TOOL(USAGE)(1)

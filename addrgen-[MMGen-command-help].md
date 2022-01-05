@@ -116,4 +116,4 @@
 	    MMGenWallet        .mmdat    wallet,w
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-	  MMGEN v13.0.0                  October 2021                 MMGEN-ADDRGEN(1)
+	  MMGEN v13.0.1                  January 2022                 MMGEN-ADDRGEN(1)

@@ -68,4 +68,4 @@
 
 	  This command is currently available only on Linux-based platforms.
 
-	  MMGEN v13.0.0                  October 2021                MMGEN-AUTOSIGN(1)
+	  MMGEN v13.0.1                  January 2022                MMGEN-AUTOSIGN(1)
