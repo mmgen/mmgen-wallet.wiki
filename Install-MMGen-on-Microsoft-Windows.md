@@ -382,6 +382,7 @@ commands:
 	$ git checkout master
 	$ git pull
 	$ git checkout stable_msys2 # See 'Note' to step 9
+	$ rm -r dist/* build/*
 
 Then invoke the following (for newer MSYS2 installations):
 
