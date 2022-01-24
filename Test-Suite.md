@@ -49,6 +49,10 @@ CD to the MMGen repository root and build without installing:
 	$ cd path/to/mmgen/repo
 	$ python3 setup.py build_ext --inplace
 
+Run the following if upgrading from a previous version of MMGen:
+
+	$ test/test.py clean
+
 Run the test suite in fast mode, skipping altcoin tests:
 
 	$ test/test-release.sh -F noalt

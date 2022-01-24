@@ -29,9 +29,8 @@
 	                         is required only for brainwallet and incognito inputs
 	                         with non-standard (< 256-bit) seed lengths.
 	  -k, --keys-from-file f Provide additional keys for non-MMGen addresses
-	  -K, --key-generator  m Use method 'm' for public key generation
-	                         Options: 1:python-ecdsa 2:libsecp256k1
-	                         (default: 2)
+	  -K, --keygen-backend n Use backend 'n' for public key generation.  Options
+	                         for BTC: 1:libsecp256k1 [default] 2:python-ecdsa
 	  -L, --locktime       t Lock time (block height or unix seconds) (default: 0)
 	  -m, --minconf n        Minimum number of confirmations required to spend
 	                         outputs (default: 1)
@@ -101,6 +100,8 @@
 	  Seed source files must have the canonical extensions listed in the 'FileExt'
 	  column below:
 
+	  FMT CODES:
+
 	    Format             FileExt   Valid codes
 	    ------             -------   -----------
 	    BIP39Mnemonic      .bip39    bip39
@@ -115,4 +116,4 @@
 	    MMGenWallet        .mmdat    wallet,w
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-	  MMGEN v13.0.1                  January 2022                    MMGEN-TXDO(1)
+	  MMGEN v13.1.dev009             January 2022                    MMGEN-TXDO(1)

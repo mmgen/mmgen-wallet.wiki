@@ -24,6 +24,9 @@
 	  -S, --no-stop-wallet-daemon      Don’t stop the wallet daemon at exit
 	  -w, --wallet-dir D               Output or operate on wallets in directory 'D'
 	                                   instead of the working directory
+	  -H, --wallet-rpc-host host       Wallet RPC hostname (default: 'localhost')
+	  -U, --wallet-rpc-user user       Wallet RPC username (default: 'monero')
+	  -P, --wallet-rpc-password pass   Wallet RPC password (default: '')
 
 
 	  All operations require a running Monero daemon.  Unless --daemon is specified,
@@ -135,4 +138,4 @@
 	  Relay the created sweep transaction via a host on the Tor network:
 	  $ mmgen-xmrwallet --tx-relay-daemon=abcdefghijklmnop.onion:127.0.0.1:9050 relay *XMR*.sigtx
 
-	  MMGEN v13.0.1                  January 2022               MMGEN-XMRWALLET(1)
+	  MMGEN v13.1.dev009             January 2022               MMGEN-XMRWALLET(1)

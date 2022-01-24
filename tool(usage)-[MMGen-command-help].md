@@ -4,12 +4,12 @@
 	  Quoted arguments are optional, default values will be used
 	  Argument types and default values are shown in square brackets
 
-	  Miscellaneous commands
+	  Help/usage commands:
 
 	    help  "command_name" [str='']
 	    usage "command_name" [str='']
 
-	  General string conversion and hashing utilities
+	  General string conversion and hashing utilities:
 
 	    b32tohex    b32num [str or STDIN] "pad" [int=0]
 	    b58chktohex b58chk_num [str or STDIN]
@@ -36,7 +36,7 @@
 	    unhexdump   infile [str]
 	    unhexlify   hexstr [str or STDIN]
 
-	  Cryptocoin key/address utilities
+	  Cryptocoin key/address utilities:
 
 	    addr2pubhash         addr [str or STDIN]
 	    addr2scriptpubkey    addr [str or STDIN]
@@ -55,7 +55,7 @@
 	    wif2redeem_script    wifkey [str or STDIN]
 	    wif2segwit_pair      wifkey [str or STDIN]
 
-	  Seed phrase utilities (valid formats: 'mmgen' (default), 'bip39', 'xmrseed')
+	  Seed phrase utilities (valid formats: 'mmgen' (default), 'bip39', 'xmrseed'):
 
 	    hex2mn             hexstr [str or STDIN] "fmt" [str='mmgen' (valid options: 'mmgen','bip39','xmrseed')]
 	    mn2hex             seed_mnemonic [str or STDIN] "fmt" [str='mmgen' (valid options: 'mmgen','bip39','xmrseed')]
@@ -66,24 +66,24 @@
 	    mn_rand256         "fmt" [str='mmgen' (valid options: 'mmgen','bip39','xmrseed')]
 	    mn_stats           "fmt" [str='mmgen' (valid options: 'mmgen','bip39','xmrseed')]
 
-	  Utilities for viewing/checking MMGen address and transaction files
+	  Utilities for viewing/checking MMGen address and transaction files:
 
 	    addrfile_chksum    mmgen_addrfile [str]
 	    keyaddrfile_chksum mmgen_keyaddrfile [str]
 	    passwdfile_chksum  mmgen_passwdfile [str]
 	    txview             mmgen_tx_file(s) [str] "pager" [bool=False] "terse" [bool=False] "sort" [str='addr' (valid options: 'addr','raw')] "filesort" [str='mtime' (valid options: 'mtime','ctime','atime')]
 
-	  File encryption and decryption
+	  File encryption and decryption:
 
 	    decrypt infile [str] "outfile" [str=''] "hash_preset" [str='']
 	    encrypt infile [str] "outfile" [str=''] "hash_preset" [str='']
 
-	  File utilities
+	  File utilities:
 
 	    find_incog_data filename [str] incog_id [str] "keep_searching" [bool=False]
 	    rand2file       outfile [str] nbytes [str] "threads" [int=4] "silent" [bool=False]
 
-	  Key, address or subseed generation from an MMGen wallet
+	  Key, address or subseed generation from an MMGen wallet:
 
 	    gen_addr               mmgen_addr [str] "wallet" [str=''] "target" [str='addr']
 	    gen_key                mmgen_addr [str] "wallet" [str='']
@@ -92,7 +92,7 @@
 	    list_shares            share_count [int] "id_str" [str='default'] "master_share" [int=0 (min:1, max:1024, 0=no master share)] "wallet" [str='']
 	    list_subseeds          subseed_idx_range [str] "wallet" [str='']
 
-	  Tracking wallet commands using the JSON-RPC interface
+	  Tracking wallet commands using the JSON-RPC interface:
 
 	    add_label      mmgen_or_coin_addr [str] label [str]
 	    daemon_version
@@ -132,4 +132,4 @@
 	  Same as above, but use a pipe:
 	  $ echo "deadbeefcafe" | mmgen-tool hexreverse -
 
-	  MMGEN v13.0.1                  January 2022             MMGEN-TOOL(USAGE)(1)
+	  MMGEN v13.1.dev009             January 2022             MMGEN-TOOL(USAGE)(1)

@@ -52,4 +52,4 @@
 	    MMGenWallet        .mmdat    wallet,w
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-	  MMGEN v13.0.1                  January 2022               MMGEN-WALLETGEN(1)
+	  MMGEN v13.1.dev009             January 2022               MMGEN-WALLETGEN(1)

@@ -1,29 +1,31 @@
 	  MMGEN-TOOL: Perform various MMGen- and cryptocoin-related operations
 	  USAGE:      mmgen-tool [opts] <command> <command args>
 	  OPTIONS:
-	  -d, --outdir        d Specify an alternate directory 'd' for output
-	  -h, --help            Print this help message
-	      --longhelp        Print help message for long options (common options)
+	  -d, --outdir        d  Specify an alternate directory 'd' for output
+	  -h, --help             Print this help message
+	      --longhelp         Print help message for long options (common options)
 	  -k, --use-internal-keccak-module Force use of the internal keccak module
-	  -p, --hash-preset  p  Use the scrypt hash parameters defined by preset 'p'
-	                        for password hashing (default: '3')
-	  -P, --passwd-file  f  Get passphrase from file 'f'.
-	  -q, --quiet           Produce quieter output
-	  -r, --usr-randchars n Get 'n' characters of additional randomness from
-	                        user (min=10, max=80)
-	  -t, --type t          Specify address type (valid options: 'legacy',
-	                        'compressed', 'segwit', 'bech32', 'zcash_z')
-	  -v, --verbose         Produce more verbose output
-	  -X, --cached-balances Use cached balances (Ethereum only)
-	  -y, --yes             Answer 'yes' to prompts, suppress non-essential output
+	  -K, --keygen-backend n Use backend 'n' for public key generation.  Options
+	                         for BTC: 1:libsecp256k1 [default] 2:python-ecdsa
+	  -p, --hash-preset  p   Use the scrypt hash parameters defined by preset 'p'
+	                         for password hashing (default: '3')
+	  -P, --passwd-file  f   Get passphrase from file 'f'.
+	  -q, --quiet            Produce quieter output
+	  -r, --usr-randchars n  Get 'n' characters of additional randomness from
+	                         user (min=10, max=80)
+	  -t, --type t           Specify address type (valid options: 'legacy',
+	                         'compressed', 'segwit', 'bech32', 'zcash_z')
+	  -v, --verbose          Produce more verbose output
+	  -X, --cached-balances  Use cached balances (Ethereum only)
+	  -y, --yes              Answer 'yes' to prompts, suppress non-essential output
 
 
 	                                 COMMANDS
 
-	  Miscellaneous commands:
+	  Help/usage commands:
 
 	    help  - display usage information for a single command or all commands
-	    usage - display usage information for a single command or all commands
+	    usage - display usage information for a single command
 
 	  General string conversion and hashing utilities:
 
@@ -168,4 +170,4 @@
 
 	  Type 'mmgen-tool help <command>' for help on a particular command
 
-	  MMGEN v13.0.1                  January 2022                    MMGEN-TOOL(1)
+	  MMGEN v13.1.dev009             January 2022                    MMGEN-TOOL(1)

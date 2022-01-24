@@ -17,7 +17,7 @@
 	                        generate passwords of half the default length.
 	  -l, --seed-len     l  Specify wallet seed length of 'l' bits.  This option
 	                        is required only for brainwallet and incognito inputs
-	                        with non-standard (< 256-bit) seed lengths
+	                        with non-standard (< 256-bit) seed lengths.
 	  -p, --hash-preset  p  Use the scrypt hash parameters defined by preset 'p'
 	                        for password hashing (default: '3')
 	  -z, --show-hash-presets Show information on available hash presets
@@ -99,4 +99,4 @@
 	    MMGenWallet        .mmdat    wallet,w
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-	  MMGEN v13.0.1                  January 2022                 MMGEN-PASSGEN(1)
+	  MMGEN v13.1.dev009             January 2022                 MMGEN-PASSGEN(1)

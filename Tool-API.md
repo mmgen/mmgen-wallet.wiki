@@ -6,7 +6,7 @@ and call signatures.
 
 ### Initialize:
 
-	from mmgen.tool import tool_api
+	from mmgen.tool.api import tool_api
 	tool = tool_api()
 
 ### Key/address generation:
