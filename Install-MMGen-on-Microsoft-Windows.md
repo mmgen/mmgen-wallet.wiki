@@ -306,7 +306,7 @@ Enter the repo directory and build:
 Exit the repo directory and install:
 
 	$ cd ..
-	$ python3 -m pip install --upgrade mmgen/dist/*.whl
+	$ python3 -m pip install --upgrade mmgen/dist/*.whl # see 'Install Note' below
 
 **Note:** if you want to use features that have appeared since the latest
 `stable_msys2` release, then you can omit the `git checkout stable_msys2`
@@ -317,6 +317,10 @@ Linux before being pushed to the public repository, it’s not guaranteed to
 install or run on MSYS2.  Installation or runtime issues may also arise due
 to missing dependencies or installation steps not yet covered in the
 documentation.
+
+**Install Note:** The `--force` and `--no-deps` options also come in handy on
+occasion.  Note that MMGen may be tested in place without installation.  Refer
+to the [Test Suite][ts] wiki page for details.
 
 ### <a name='a_pe'>10. Install Python Ethereum dependencies (Ethereum users only)</a>
 
@@ -426,3 +430,4 @@ continue from the `git checkout stable_msys2` step.
 [pl]: Altcoin-and-Forkcoin-Support#a_oe
 [ax]: autosign-[MMGen-command-help]
 [mc]: Altcoin-and-Forkcoin-Support#a_xmr
+[ts]: Test-Suite
