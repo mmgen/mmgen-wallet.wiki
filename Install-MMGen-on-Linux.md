@@ -40,9 +40,11 @@ security vulnerabilities are more likely to be present in new code than in a
 stable release.  In addition, new code may require dependencies or installation
 steps not yet covered in the documentation.
 
-**Install Note:** The `--force` and `--no-deps` options also come in handy on
-occasion.  Note that MMGen may be tested in place without installation.  Refer
-to the [Test Suite][ts] wiki page for details.
+**Install Note:** The `--force` and `--no-deps` options also come in handy
+on occasion.
+
+If you plan to run the test suite, additional installation steps are required.
+Refer to the [Test Suite][ts] wiki page for details.
 
 Install your coin daemon(s).  To install prebuilt binaries, go [here][01].  To
 install from source, go [here][02].

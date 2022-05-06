@@ -66,14 +66,32 @@ Install [OpenEthereum, Parity, Geth, the Ethereum dependencies][oe] and
 optionally the [Solidity compiler][sc] as described on the
 Altcoin-and-Forkcoin-Support page.
 
-The XMR test sets up a local SOCKS proxy to test transaction relaying, so make
-sure you can SSH to localhost without a password.  Alternatively, you may set
-up the proxy yourself with the following command:
-
-	$ ssh -fxN -D localhost:9060 localhost
-
 In addition, you must install the following helper programs and libraries (MSYS2
-users can omit MoneroPy and Zcash-Mini):
+users can omit Zcash-Mini and leave out `sudo` in commands):
+
+#### SSH daemon setup (MSYS2 only)
+
+The XMR test sets up a local SOCKS proxy to test transaction relaying.  This
+requires the SSH daemon to be set up and running.  On MSYS2 systems, SSHD
+is not configured by default, but it may be easily set up with the following
+steps:
+
+Open PowerShell as administrator, and at the DOS prompt, execute:
+
+	system32> net user administrator /active:yes
+	system32> C:\\msys64\usr\bin\bash.exe --login
+
+Now, at the MSYS2 prompt, cd to the MMGen repository root and run the setup
+script:
+
+	$ scripts/msys2-sshd-setup.sh
+
+The daemon should now start automatically every time the system is booted. It
+may also be started and stopped manually at the DOS or MSYS2 prompt as follows
+(PowerShell must be running with admin privileges):
+
+	# net start msys2_sshd
+	# net stop msys2_sshd
 
 #### Pycoin
 
@@ -83,15 +101,16 @@ users can omit MoneroPy and Zcash-Mini):
 
 	$ git clone https://github.com/bigreddmachine/MoneroPy
 	$ cd MoneroPy
-	$ sudo python3 setup.py install
+	$ python3 setup.py install --user
 	$ cd ..
 
-#### Vanitygen Plus
+#### Vanitygen PlusPlus (forked from Vanitygen Plus)
 
-    $ git clone https://github.com/exploitagency/vanitygen-plus
-	$ cd vanitygen-plus
+    $ git clone https://github.com/10gic/vanitygen-plusplus
+	$ cd vanitygen-plusplus
+	$ git checkout -b vanitygen-plus e7858035d092  # rewind to fork commit
 	$ make keyconv # mingw32-make.exe keyconv on MSYS2
-	$ sudo install --strip keyconv /usr/local/bin
+	$ sudo install --strip keyconv /usr/local/bin  # ‘keyconv.exe’ for MSYS2
 	$ cd ..
 
 #### Zcash-Mini
@@ -101,16 +120,17 @@ users can omit MoneroPy and Zcash-Mini):
     $ cd zcash-mini
 	$ go mod init zcash-mini
 	$ go mod tidy
-	$ go build -mod=mod
+	$ go build -mod=mod # or just ’go build’
 	$ sudo install --strip ./zcash-mini /usr/local/bin
 	$ cd ..
 
 #### Ethkey
 
-Copy the ethkey binary to `/usr/local/bin`.  The binary is included in the
-latest OpenEthereum release for your architecture.
+On Arch Linux systems, ethkey is included in the OpenEthereum package:
 
-Alternatively, you may build ethkey from source:
+	$ pacman -S openethereum
+
+For other systems, you may have to build ethkey from source:
 
 	$ sudo apt-get install rustc  # skip this if Rust is already installed
 	$ git clone https://github.com/openethereum/openethereum
@@ -124,9 +144,7 @@ Alternatively, you may build ethkey from source:
 
 The Monero test (`test/test-release xmr`) creates a private network and mines
 coins, so is therefore non-deterministic and prone to random failures.  If you
-experience one, just restart the test.  To test relaying of transactions via
-SOCKS proxy, an SSH tunnel to `localhost` will be set up, so ensure that your
-SSH daemon is configured with the appropriate permissions.
+experience such a failure, just restart the test.
 
 ### Run the tests
 
