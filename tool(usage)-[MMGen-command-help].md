@@ -40,6 +40,7 @@
 
 	    addr2pubhash         addr [str or STDIN]
 	    addr2scriptpubkey    addr [str or STDIN]
+	    eth_checksummed_addr addr [str or STDIN]
 	    hex2wif              privhex [str or STDIN]
 	    privhex2addr         privhex [str or STDIN] "output_pubhex" [bool=False]
 	    privhex2pubhex       privhex [str or STDIN]
@@ -80,8 +81,9 @@
 
 	  File utilities:
 
-	    find_incog_data filename [str] incog_id [str] "keep_searching" [bool=False]
-	    rand2file       outfile [str] nbytes [str] "threads" [int=4] "silent" [bool=False]
+	    extract_key_from_geth_wallet wallet_file [str] "check_addr" [bool=True]
+	    find_incog_data              filename [str] incog_id [str] "keep_searching" [bool=False]
+	    rand2file                    outfile [str] nbytes [str] "threads" [int=4] "silent" [bool=False]
 
 	  Key, address or subseed generation from an MMGen wallet:
 
@@ -132,4 +134,4 @@
 	  Same as above, but use a pipe:
 	  $ echo "deadbeefcafe" | mmgen-tool hexreverse -
 
-	  MMGEN v13.1.dev009             January 2022             MMGEN-TOOL(USAGE)(1)
+	  MMGEN v13.1.0                  May 2022                 MMGEN-TOOL(USAGE)(1)

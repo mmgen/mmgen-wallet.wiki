@@ -142,9 +142,9 @@ For other systems, you may have to build ethkey from source:
 
 #### Monero note
 
-The Monero test (`test/test-release xmr`) creates a private network and mines
-coins, so is therefore non-deterministic and prone to random failures.  If you
-experience such a failure, just restart the test.
+The Monero test (`test/test-release.sh xmr`) creates a private network and
+mines coins, so is therefore non-deterministic and prone to random failures.
+If you experience such a failure, just restart the test.
 
 ### Run the tests
 

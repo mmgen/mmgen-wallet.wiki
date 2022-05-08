@@ -300,16 +300,12 @@ repository:
 If you’re doing an offline install, then copy the cloned mmgen directory to
 your offline machine.
 
-Enter the repo directory and build:
+Enter the repo directory, build and install:
 
 	$ cd mmgen
 	$ git checkout stable_msys2 # See 'Note' below
 	$ python3 -m build --no-isolation
-
-Exit the repo directory and install:
-
-	$ cd ..
-	$ python3 -m pip install --upgrade mmgen/dist/*.whl # see 'Install Note' below
+	$ python3 -m pip install --user --upgrade dist/*.whl
 
 **Note:** if you want to use features that have appeared since the latest
 `stable_msys2` release, then you can omit the `git checkout stable_msys2`
@@ -322,8 +318,8 @@ to missing dependencies or installation steps not yet covered in the
 documentation.
 
 **Install Note:** The `--force` and `--no-deps` options also come in handy on
-occasion.  Note that MMGen may be tested in place without installation.  Refer
-to the [Test Suite][ts] wiki page for details.
+occasion.  Note that MMGen has a test suite.  Refer to the [Test Suite][ts]
+wiki page for details.
 
 ### <a name='a_pe'>10. Install Python Ethereum dependencies (Ethereum users only)</a>
 

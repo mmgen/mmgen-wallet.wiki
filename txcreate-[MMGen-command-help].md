@@ -12,7 +12,7 @@
 	  -E, --fee-estimate-mode M Specify the network fee estimate mode.  Choices:
 	                        'conservative','economical'.  Default: 'conservative'
 	  -f, --tx-fee       f  Transaction fee, as a decimal BTC amount or as
-	                        satoshis per byte (an integer followed by s).
+	                        satoshis per byte (an integer followed by 's').
 	                        See FEE SPECIFICATION below.  If omitted, fee will be
 	                        calculated using network fee estimation.
 	  -g, --tx-gas       g  Specify start gas amount in Wei (ETH only)
@@ -53,4 +53,4 @@
 	  a plain decimal number, or as satoshis per byte, using an integer followed by
 	  's', for satoshi.
 
-	  MMGEN v13.1.dev009             January 2022                MMGEN-TXCREATE(1)
+	  MMGEN v13.1.0                  May 2022                    MMGEN-TXCREATE(1)

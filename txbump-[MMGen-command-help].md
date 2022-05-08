@@ -11,7 +11,7 @@
 	  -d, --outdir         d Specify an alternate directory 'd' for output
 	  -e, --echo-passphrase  Print passphrase to screen when typing it
 	  -f, --tx-fee         f Transaction fee, as a decimal BTC amount or as
-	                         satoshis per byte (an integer followed by s).
+	                         satoshis per byte (an integer followed by 's').
 	                         See FEE SPECIFICATION below.
 	  -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
 	                        'f' at offset 'o' (comma-separated)
@@ -74,15 +74,15 @@
 	    Format             FileExt   Valid codes
 	    ------             -------   -----------
 	    BIP39Mnemonic      .bip39    bip39
-	    Brainwallet        .mmbrain  mmbrain,brainwallet,brain,bw,b
-	    DieRollSeedFile    .b6d      b6d,die,dieroll
+	    Brainwallet        .mmbrain  mmbrain,brainwallet,brain,bw
+	    DieRollWallet      .b6d      b6d,die,dieroll
 	    IncogWallet        .mmincog  mmincog,incog,icg,i
-	    IncogWalletHex     .mmincox  mmincox,incox,incog_hex,xincog,ix,xi
+	    IncogWalletHex     .mmincox  mmincox,incox,incog_hex,ix,xi
 	    IncogWalletHidden  None      incog_hidden,hincog,ih,hi
 	    MMGenHexSeedFile   .mmhex    seedhex,hexseed,mmhex
-	    MMGenMnemonic      .mmwords  mmwords,words,mnemonic,mnem,mn,m
+	    MMGenMnemonic      .mmwords  mmwords,words,mnemonic,mn,m
 	    MMGenSeedFile      .mmseed   mmseed,seed,s
 	    MMGenWallet        .mmdat    wallet,w
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-	  MMGEN v13.1.dev009             January 2022                  MMGEN-TXBUMP(1)
+	  MMGEN v13.1.0                  May 2022                      MMGEN-TXBUMP(1)

@@ -4,6 +4,7 @@
 	  -d, --outdir        d  Specify an alternate directory 'd' for output
 	  -h, --help             Print this help message
 	      --longhelp         Print help message for long options (common options)
+	  -e, --echo-passphrase  Echo passphrase or mnemonic to screen upon entry
 	  -k, --use-internal-keccak-module Force use of the internal keccak module
 	  -K, --keygen-backend n Use backend 'n' for public key generation.  Options
 	                         for BTC: 1:libsecp256k1 [default] 2:python-ecdsa
@@ -69,6 +70,7 @@
 
 	    addr2pubhash         - convert coin address to public key hash
 	    addr2scriptpubkey    - convert coin address to scriptPubKey
+	    eth_checksummed_addr - create a checksummed Ethereum address
 	    hex2wif              - convert a private key from hex to WIF format
 	    privhex2addr         - generate coin address from raw private key data in
 	                           hexadecimal format
@@ -138,8 +140,12 @@
 
 	  File utilities:
 
-	    find_incog_data - Use an Incog ID to find hidden incognito wallet data
-	    rand2file       - write 'n' bytes of random data to specified file
+	    extract_key_from_geth_wallet - decrypt the encrypted private key in a Geth
+	                                   keystore wallet, returning the decrypted key
+	    find_incog_data              - Use an Incog ID to find hidden incognito
+	                                   wallet data
+	    rand2file                    - write 'n' bytes of random data to specified
+	                                   file
 
 	  Key, address or subseed generation from an MMGen wallet:
 
@@ -170,4 +176,4 @@
 
 	  Type 'mmgen-tool help <command>' for help on a particular command
 
-	  MMGEN v13.1.dev009             January 2022                    MMGEN-TOOL(1)
+	  MMGEN v13.1.0                  May 2022                        MMGEN-TOOL(1)

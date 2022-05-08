@@ -2,6 +2,7 @@
 * [mmgen-addrimport](addrimport-[MMGen-command-help])
 * [mmgen-autosign](autosign-[MMGen-command-help])
 * [mmgen-keygen](keygen-[MMGen-command-help])
+* [mmgen-msg](msg-[MMGen-command-help])
 * [mmgen-passchg](passchg-[MMGen-command-help])
 * [mmgen-passgen](passgen-[MMGen-command-help])
 * [mmgen-regtest](regtest-[MMGen-command-help])

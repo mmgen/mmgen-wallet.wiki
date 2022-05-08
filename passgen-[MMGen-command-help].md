@@ -88,15 +88,15 @@
 	    Format             FileExt   Valid codes
 	    ------             -------   -----------
 	    BIP39Mnemonic      .bip39    bip39
-	    Brainwallet        .mmbrain  mmbrain,brainwallet,brain,bw,b
-	    DieRollSeedFile    .b6d      b6d,die,dieroll
+	    Brainwallet        .mmbrain  mmbrain,brainwallet,brain,bw
+	    DieRollWallet      .b6d      b6d,die,dieroll
 	    IncogWallet        .mmincog  mmincog,incog,icg,i
-	    IncogWalletHex     .mmincox  mmincox,incox,incog_hex,xincog,ix,xi
+	    IncogWalletHex     .mmincox  mmincox,incox,incog_hex,ix,xi
 	    IncogWalletHidden  None      incog_hidden,hincog,ih,hi
 	    MMGenHexSeedFile   .mmhex    seedhex,hexseed,mmhex
-	    MMGenMnemonic      .mmwords  mmwords,words,mnemonic,mnem,mn,m
+	    MMGenMnemonic      .mmwords  mmwords,words,mnemonic,mn,m
 	    MMGenSeedFile      .mmseed   mmseed,seed,s
 	    MMGenWallet        .mmdat    wallet,w
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-	  MMGEN v13.1.dev009             January 2022                 MMGEN-PASSGEN(1)
+	  MMGEN v13.1.0                  May 2022                     MMGEN-PASSGEN(1)
