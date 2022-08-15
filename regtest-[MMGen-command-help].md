@@ -24,4 +24,4 @@
 	                      is first argument)
 
 
-	  MMGEN v13.1.0                  May 2022                     MMGEN-REGTEST(1)
+	  MMGEN v13.2.dev13              August 2022                  MMGEN-REGTEST(1)

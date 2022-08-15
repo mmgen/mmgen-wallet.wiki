@@ -2,8 +2,10 @@
 	                   in an MMGen XMR key-address file
 	  USAGE:           mmgen-xmrwallet [opts] create   <xmr_keyaddrfile> [wallets]
 	                   mmgen-xmrwallet [opts] sync     <xmr_keyaddrfile> [wallets]
-	                   mmgen-xmrwallet [opts] transfer <xmr_keyaddrfile> <transfer_spec>
-	                   mmgen-xmrwallet [opts] sweep    <xmr_keyaddrfile> <sweep_spec>
+	                   mmgen-xmrwallet [opts] list     <xmr_keyaddrfile> [wallets]
+	                   mmgen-xmrwallet [opts] new      <xmr_keyaddrfile> NEW_ADDRESS_SPEC
+	                   mmgen-xmrwallet [opts] transfer <xmr_keyaddrfile> TRANSFER_SPEC
+	                   mmgen-xmrwallet [opts] sweep    <xmr_keyaddrfile> SWEEP_SPEC
 	                   mmgen-xmrwallet [opts] relay    <TX_file>
 	  OPTIONS:
 	  -h, --help                       Print this help message
@@ -44,6 +46,8 @@
 
 	  create    - create wallet for all or specified addresses in key-address file
 	  sync      - sync wallet for all or specified addresses in key-address file
+	  list      - same as 'sync', but also list detailed address info for accounts
+	  new       - create a new account in a wallet, or a new address in an account
 	  transfer  - transfer specified XMR amount to specified address from specified
 	              wallet:account
 	  sweep     - sweep funds in specified wallet:account to new address in same
@@ -52,18 +56,29 @@
 	              or 'transfer' with the --do-not-relay option
 
 
-	                        CREATE AND SYNC OPERATION NOTES
+	                   'CREATE', 'SYNC' AND 'LIST' OPERATION NOTES
 
 	  These operations take an optional `wallets` argument: one or more address
 	  indexes (expressed as a comma-separated list, hyphenated range, or both)
 	  in the specified key-address file, each corresponding to a Monero wallet
-	  to be created or synced.  If omitted, all wallets are operated upon.
+	  to be created, synced or listed.  If omitted, all wallets are operated upon.
 
 
-	                            TRANSFER OPERATION NOTES
+	                             'NEW' OPERATION NOTES
 
-	  The transfer operation takes a `transfer specifier` arg with the following
-	  format:
+	  This operation takes a NEW_ADDRESS_SPEC arg with the following format:
+
+	      WALLET[:ACCOUNT][,"label text"]
+
+	  where WALLET is a wallet number and ACCOUNT an account index.  If ACCOUNT is
+	  omitted, a new account will be created in the wallet, otherwise a new address
+	  will be created in the specified account.  An optional label text may be
+	  appended to the spec following a comma.
+
+
+	                           'TRANSFER' OPERATION NOTES
+
+	  The transfer operation takes a TRANSFER_SPEC arg with the following format:
 
 	      SOURCE:ACCOUNT:ADDRESS,AMOUNT
 
@@ -71,9 +86,9 @@
 	  and AMOUNT the destination Monero address and XMR amount, respectively.
 
 
-	                             SWEEP OPERATION NOTES
+	                             'SWEEP' OPERATION NOTES
 
-	  The sweep operation takes a `sweep specifier` arg with the following format:
+	  The sweep operation takes a SWEEP_SPEC arg with the following format:
 
 	      SOURCE:ACCOUNT[,DEST]
 
@@ -92,7 +107,7 @@
 	  in an account.
 
 
-	                             RELAY OPERATION NOTES
+	                             'RELAY' OPERATION NOTES
 
 	  By default, transactions are relayed to a monerod running on localhost at the
 	  default RPC port.  To relay transactions to a remote or non-default monerod
@@ -138,4 +153,10 @@
 	  Relay the created sweep transaction via a host on the Tor network:
 	  $ mmgen-xmrwallet --tx-relay-daemon=abcdefghijklmnop.onion:127.0.0.1:9050 relay *XMR*.sigtx
 
-	  MMGEN v13.1.0                  May 2022                   MMGEN-XMRWALLET(1)
+	  Create a new account in wallet 2:
+	  $ mmgen-xmrwallet new *.akeys.mmenc 2
+
+	  Create a new address in account 1 of wallet 2, with label:
+	  $ mmgen-xmrwallet new *.akeys.mmenc 2:1,"from ABC exchange"
+
+	  MMGEN v13.2.dev13              August 2022                MMGEN-XMRWALLET(1)

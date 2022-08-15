@@ -141,4 +141,4 @@
 	    MMGenWallet        .mmdat    wallet,w
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-	  MMGEN v13.1.0                  May 2022                   MMGEN-SEEDSPLIT(1)
+	  MMGEN v13.2.dev13              August 2022                MMGEN-SEEDSPLIT(1)

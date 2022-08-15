@@ -11,6 +11,7 @@
 * [mmgen-subwalletgen](subwalletgen-[MMGen-command-help])
 * [mmgen-tool](tool-[MMGen-command-help])
 * [mmgen-tool (usage)][u]
+* [mmgen-tool (detailed usage)][d]
 * [mmgen-txbump](txbump-[MMGen-command-help])
 * [mmgen-txcreate](txcreate-[MMGen-command-help])
 * [mmgen-txdo](txdo-[MMGen-command-help])
@@ -22,3 +23,4 @@
 * [mmgen-xmrwallet](xmrwallet-[MMGen-command-help])
 
 [u]: tool(usage)-[MMGen-command-help]
+[d]: tool(detail)-[MMGen-command-help]
