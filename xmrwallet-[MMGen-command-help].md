@@ -159,4 +159,4 @@
 	  Create a new address in account 1 of wallet 2, with label:
 	  $ mmgen-xmrwallet new *.akeys.mmenc 2:1,"from ABC exchange"
 
-	  MMGEN v13.2.dev13              August 2022                MMGEN-XMRWALLET(1)
+	  MMGEN v13.2.0                  August 2022                MMGEN-XMRWALLET(1)

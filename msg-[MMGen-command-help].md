@@ -103,4 +103,4 @@
 	  Verify and display the exported JSON signature data:
 	  $ mmgen-msg verify signatures.json
 
-	  MMGEN v13.2.dev13              August 2022                      MMGEN-MSG(1)
+	  MMGEN v13.2.0                  August 2022                      MMGEN-MSG(1)

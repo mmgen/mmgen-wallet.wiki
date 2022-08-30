@@ -893,14 +893,14 @@
 	  
 	  Optional KEYWORD ARGS (type and default value shown in square brackets):
 	  
-	    mmgen_addrs [str='']      Hyphenated range or comma-separated list of addresses
-	    minconf     [int=1]       Minimum number of confirmations
-	    pager       [bool=False]  Send output to pager
-	    showbtcaddr [bool=True]   Display coin addresses in addition to MMGen IDs
-	    showempty   [bool=True]   Show addresses with no balances
-	    all_labels  [bool=False]  Show all addresses with labels
-	    age_fmt     [str='confs'] Format for the Age/Date column (valid choices: 'confs','block','days','date','date_time')
-	    sort        [str='']      Address sort order (valid choices: 'reverse','age')
+	    mmgen_addrs  [str='']      Hyphenated range or comma-separated list of addresses
+	    minconf      [int=1]       Minimum number of confirmations
+	    pager        [bool=False]  Send output to pager
+	    showbtcaddrs [bool=True]   Display coin addresses in addition to MMGen IDs
+	    showempty    [bool=True]   Show addresses with no balances
+	    all_labels   [bool=False]  Show all addresses with labels
+	    age_fmt      [str='confs'] Format for the Age/Date column (valid choices: 'confs','block','days','date','date_time')
+	    sort         [str='']      Address sort order (valid choices: 'reverse','age')
 
 ### `mmgen-tool remove_address`
 

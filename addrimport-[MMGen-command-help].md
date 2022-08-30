@@ -30,4 +30,4 @@
 
 	  It’s recommended to use ‘--rpc-backend=aio’ with ‘--rescan’.
 
-	  MMGEN v13.2.dev13              August 2022               MMGEN-ADDRIMPORT(1)
+	  MMGEN v13.2.0                  August 2022               MMGEN-ADDRIMPORT(1)

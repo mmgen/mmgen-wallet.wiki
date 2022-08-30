@@ -78,4 +78,4 @@
 	    MMGenWallet        .mmdat    wallet,w
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-	  MMGEN v13.2.dev13              August 2022                   MMGEN-TXSIGN(1)
+	  MMGEN v13.2.0                  August 2022                   MMGEN-TXSIGN(1)
