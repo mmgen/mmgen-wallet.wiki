@@ -38,7 +38,7 @@
 	    randb58     nbytes [int=32] pad [int=0]
 	    randhex     nbytes [int=32]
 	    str2id6     string [str or STDIN]
-	    to_bytespec n [int] dd_style_byte_specifier [str] fmt [str='0.2'] print_sym [bool=True]
+	    to_bytespec n [int] dd_style_byte_specifier [str] fmt [str='0.2'] print_sym [bool=True] strip [bool=False] add_space [bool=False]
 	    unhexdump   infile [str]
 	    unhexlify   hexstr [str or STDIN]
 
@@ -183,4 +183,5 @@
 
 	  Same as above, but supply input via STDIN:
 	  $ echo "deadbeefcafe" | mmgen-tool hexreverse -
-	  MMGEN v13.2.0                  August 2022              MMGEN-TOOL(USAGE)(1)
+
+	  MMGEN v13.3.dev16              November 2022            MMGEN-TOOL(USAGE)(1)

@@ -297,8 +297,10 @@
 	  
 	  Optional KEYWORD ARGS (type and default value shown in square brackets):
 	  
-	    fmt       [str='0.2'] Width and precision of output
-	    print_sym [bool=True] Print the specifier after the numerical value
+	    fmt       [str='0.2']  Width and precision of output
+	    print_sym [bool=True]  Print the specifier after the numerical value
+	    strip     [bool=False] Strip trailing zeroes
+	    add_space [bool=False] With print_sym, add space between value and specifier
 	  
 	  Supported specifiers:
 	  
@@ -1035,3 +1037,5 @@
 	    sort        [str='age']   Transaction sort order (valid choices: 'age','blockheight','amt','total_amt','txid')
 	    age_fmt     [str='confs'] Format for the Age/Date column (valid choices: 'confs','block','days','date','date_time')
 	    interactive [bool=False]  Enable interactive operation
+
+	  MMGEN v13.3.dev16              November 2022
