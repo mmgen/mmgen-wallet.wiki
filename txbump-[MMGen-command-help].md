@@ -10,7 +10,7 @@
 	  -c, --comment-file   f Source the transaction's comment from file 'f'
 	  -d, --outdir         d Specify an alternate directory 'd' for output
 	  -e, --echo-passphrase  Print passphrase to screen when typing it
-	  -f, --tx-fee         f Transaction fee, as a decimal BTC amount or as
+	  -f, --fee            f Transaction fee, as a decimal BTC amount or as
 	                         satoshis per byte (an integer followed by 's').
 	                         See FEE SPECIFICATION below.
 	  -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
@@ -41,10 +41,11 @@
 	  -z, --show-hash-presets Show information on available hash presets
 
 
-	  FEE SPECIFICATION: Transaction fees, both on the command line and at the
-	  interactive prompt, may be specified as either absolute BTC amounts, using
-	  a plain decimal number, or as satoshis per byte, using an integer followed by
-	  's', for satoshi.
+	                                 FEE SPECIFICATION
+
+	  Transaction fees, both on the command line and at the interactive prompt, may
+	  be specified as either absolute BTC amounts, using a plain decimal number, or
+	  as satoshis per byte, using an integer followed by 's', for satoshi.
 
 	  Transactions may contain both MMGen or non-MMGen input addresses.
 
@@ -85,4 +86,4 @@
 	    MMGenWallet        .mmdat    wallet,w
 	    PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-	  MMGEN v13.2.0                  August 2022                   MMGEN-TXBUMP(1)
+	  MMGEN v13.3.dev23              November 2022                 MMGEN-TXBUMP(1)

@@ -883,9 +883,10 @@
 	  
 	  Optional KEYWORD ARGS (type and default value shown in square brackets):
 	  
-	    minconf     [int=1]       Minimum number of confirmations
-	    showbtcaddr [bool=True]   Display coin address in addition to MMGen ID
-	    age_fmt     [str='confs'] Format for the Age/Date column (valid choices: 'confs','block','days','date','date_time')
+	    wide         [bool=False]  Display data in wide tabular format
+	    minconf      [int=1]       Minimum number of confirmations
+	    showcoinaddr [bool=True]   Display coin address in addition to MMGen ID
+	    age_fmt      [str='confs'] Format for the Age/Date column (valid choices: 'confs','block','days','date','date_time')
 
 ### `mmgen-tool listaddresses`
 
@@ -895,14 +896,18 @@
 	  
 	  Optional KEYWORD ARGS (type and default value shown in square brackets):
 	  
-	    mmgen_addrs  [str='']      Hyphenated range or comma-separated list of addresses
-	    minconf      [int=1]       Minimum number of confirmations
-	    pager        [bool=False]  Send output to pager
-	    showbtcaddrs [bool=True]   Display coin addresses in addition to MMGen IDs
-	    showempty    [bool=True]   Show addresses with no balances
-	    all_labels   [bool=False]  Show all addresses with labels
-	    age_fmt      [str='confs'] Format for the Age/Date column (valid choices: 'confs','block','days','date','date_time')
-	    sort         [str='']      Address sort order (valid choices: 'reverse','age')
+	    pager         [bool=False]  Send output to pager
+	    reverse       [bool=False]  Reverse order of unspent outputs
+	    wide          [bool=False]  Display data in wide tabular format
+	    minconf       [int=1]       Minimum number of confirmations
+	    sort          [str='']      Address sort order (valid choices: 'reverse','mmid','addr','amt')
+	    age_fmt       [str='confs'] Format for the Age/Date column (valid choices: 'confs','block','days','date','date_time')
+	    interactive   [bool=False]  Enable interactive operation
+	    mmgen_addrs   [str='']      Hyphenated range or comma-separated list of addresses
+	    showcoinaddrs [bool=True]   Display coin addresses in addition to MMGen IDs
+	    showempty     [bool=True]   Show addresses with no balances
+	    showused      [int=1]       Show used addresses (tristate: 0=no, 1=yes, 2=all)
+	    all_labels    [bool=False]  Show all addresses with labels
 
 ### `mmgen-tool remove_address`
 
@@ -1038,4 +1043,6 @@
 	    age_fmt     [str='confs'] Format for the Age/Date column (valid choices: 'confs','block','days','date','date_time')
 	    interactive [bool=False]  Enable interactive operation
 
-	  MMGEN v13.3.dev16              November 2022
+### ~~~
+
+	  MMGEN v13.3.dev23              November 2022

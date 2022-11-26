@@ -141,8 +141,8 @@
 	    add_label         mmgen_or_coin_addr [str] label [str]
 	    daemon_version
 	    getbalance        minconf [int=1] quiet [bool=False] pager [bool=False]
-	    listaddress       mmgen_addr [str] minconf [int=1] showbtcaddr [bool=True] age_fmt [str='confs']
-	    listaddresses     mmgen_addrs [str=''] minconf [int=1] pager [bool=False] showbtcaddrs [bool=True] showempty [bool=True] all_labels [bool=False] age_fmt [str='confs'] sort [str='']
+	    listaddress       mmgen_addr [str] wide [bool=False] minconf [int=1] showcoinaddr [bool=True] age_fmt [str='confs']
+	    listaddresses     pager [bool=False] reverse [bool=False] wide [bool=False] minconf [int=1] sort [str=''] age_fmt [str='confs'] interactive [bool=False] mmgen_addrs [str=''] showcoinaddrs [bool=True] showempty [bool=True] showused [int=1] all_labels [bool=False]
 	    remove_address    mmgen_or_coin_addr [str]
 	    remove_label      mmgen_or_coin_addr [str]
 	    rescan_address    mmgen_or_coin_addr [str]
@@ -184,4 +184,4 @@
 	  Same as above, but supply input via STDIN:
 	  $ echo "deadbeefcafe" | mmgen-tool hexreverse -
 
-	  MMGEN v13.3.dev16              November 2022            MMGEN-TOOL(USAGE)(1)
+	  MMGEN v13.3.dev23              November 2022            MMGEN-TOOL(USAGE)(1)
