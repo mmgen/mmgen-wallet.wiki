@@ -9,29 +9,29 @@ are performed via the `/` key.
 
 ### Download/Install
 
-> #### [Install on Microsoft Windows](Install-MMGen-on-Microsoft-Windows)
+> #### [Install on Microsoft Windows](wiki/Install-MMGen-on-Microsoft-Windows)
 
-> #### [Install on Debian, Ubuntu, Raspbian, Armbian or Arch Linux](Install-MMGen-on-Linux)
+> #### [Install on Debian, Ubuntu, Raspbian, Armbian or Arch Linux](wiki/Install-MMGen-on-Linux)
 
 
 ### Using MMGen
 
-> #### [Getting Started with MMGen](Getting-Started-with-MMGen)
+> #### [Getting Started with MMGen](wiki/Getting-Started-with-MMGen)
 
-> #### [MMGen Quick Start with Regtest Mode](MMGen-Quick-Start-with-Regtest-Mode)
+> #### [MMGen Quick Start with Regtest Mode](wiki/MMGen-Quick-Start-with-Regtest-Mode)
 
-> #### [MMGen command help](MMGen-command-help)
+> #### [MMGen command help](wiki/MMGen-command-help)
 
-> #### [Recovering your keys without the MMGen software](Recovering-Your-Keys-Without-the-MMGen-Software)
+> #### [Recovering your keys without the MMGen software](wiki/Recovering-Your-Keys-Without-the-MMGen-Software)
 
-> #### [Altcoin and Forkcoin support (ETH,ETC,XMR,ZEC,LTC,BCH and 144 Bitcoin-derived alts)](Altcoin-and-Forkcoin-Support)
+> #### [Altcoin and Forkcoin support (ETH,ETC,XMR,ZEC,LTC,BCH and 144 Bitcoin-derived alts)](wiki/Altcoin-and-Forkcoin-Support)
 
-> #### [Subwallets](Subwallets)
+> #### [Subwallets](wiki/Subwallets)
 
-> #### [XOR Seed Splitting](https://github.com/mmgen/mmgen/wiki/XOR-Seed-Splitting:-Theory-and-Practice)
+> #### [XOR Seed Splitting](wiki/XOR-Seed-Splitting:-Theory-and-Practice)
 
-> #### [Test Suite](Test-Suite)
+> #### [Test Suite](wiki/Test-Suite)
 
-> #### [Tool API](Tool-API)
+> #### [Tool API](wiki/Tool-API)
 
 [cn]: https://github.com/mmgen/mmgen/commits/master
