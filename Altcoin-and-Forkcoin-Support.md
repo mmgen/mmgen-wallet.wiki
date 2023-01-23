@@ -16,26 +16,26 @@
 
 #### [Key/address generation for 144 Bitcoin-derived altcoins](#a_kg)
 
-### <a name='a_g'>Introduction</a>
+### <a id="a_g">Introduction</a>
 
 Depending on your setup, the instructions on this page may apply to your
 offline machine, your online machine, or both.  If you’re confused as to
 which, please familiarize yourself with the basics of MMGen by reading the
 [**Getting Started**][gs] guide.
 
-### <a name='a_eth'>Ethereum (ETH), Ethereum Classic (ETC) and ERC20 Tokens</a>
+### <a id="a_eth">Ethereum (ETH), Ethereum Classic (ETC) and ERC20 Tokens</a>
 
 MMGen supports all operations for Ethereum, Ethereum Classic and ERC20 tokens.
 In addition, ERC20 token creation and deployment are supported via the
 `create-token.py` script.
 
-#### <a name='a_ed'>Install the Ethereum dependencies</a>
+#### <a id="a_ed">Install the Ethereum dependencies</a>
 
 From the MMGen repository root, type:
 
 	$ python3 -m pip install --no-deps --user -r eth-requirements.txt
 
-#### <a name='a_oe'>Install and run Geth, Parity or OpenEthereum</a>
+#### <a id="a_oe">Install and run Geth, Parity or OpenEthereum</a>
 
 MMGen can use either Go-Ethereum (Geth) or OpenEthereum to communicate with
 the Ethereum network.  For information on installing Geth or OE on your
@@ -70,7 +70,7 @@ section below.
 You may require other options as well.  Invoke your daemon with the `--help`
 switch for more complete information.
 
-#### <a name='a_tx'>Transacting and other basic operations</a>
+#### <a id="a_tx">Transacting and other basic operations</a>
 
 Basic operations with ETH, ETC and ERC20 tokens work as described in the
 [Getting Started][bo] guide, with some differences.  Please note the following:
@@ -130,7 +130,7 @@ View your EOS tracking wallet:
 
 To transact ETH instead of EOS, omit the `--token` and `--token-addr` arguments.
 
-#### <a name='a_dt'>Creating and deploying ERC20 tokens</a>
+#### <a id="a_dt">Creating and deploying ERC20 tokens</a>
 
 ##### Install the Solidity compiler
 
@@ -184,7 +184,7 @@ View your MFT tracking wallet:
 Other token parameters can be customized too.  Type `scripts/create-token.py --help`
 for details.
 
-### <a name='a_bch'>Bitcoin Cash Node (BCH) and Litecoin (LTC)</a>
+### <a id="a_bch">Bitcoin Cash Node (BCH) and Litecoin (LTC)</a>
 
 Bitcoin Cash Node (BCH) and Litecoin are fully supported by MMGen, on the same
 level as Bitcoin.
@@ -200,7 +200,7 @@ MMGen requires that the bitcoin-bchn daemon be listening on non-standard
 Then just add the `--coin=bch` or `--coin=ltc` option to all your MMGen
 commands.  It’s that simple!
 
-### <a name='a_xmr'>Monero (XMR)</a>
+### <a id="a_xmr">Monero (XMR)</a>
 
 MMGen’s Monero support includes automated wallet creation/syncing and
 transaction creation/relaying via the `mmgen-xmrwallet` command.  Make sure
@@ -244,7 +244,7 @@ have multiple wallets requiring long sync times.
 `mmgen-xmrwallet` supports transacting via the `sweep` and `transfer`
 subcommands.  Type `mmgen-xmrwallet --help` for details.
 
-### <a name='a_zec'>Key/address generation for Zcash (ZEC)</a>
+### <a id="a_zec">Key/address generation for Zcash (ZEC)</a>
 
 MMGen’s enhanced support for Zcash includes generation of **z-addresses.**
 
@@ -263,7 +263,7 @@ To generate Zcash t-addresses, just omit the `--type` argument:
 
 	$ mmgen-keygen --coin=zec 1-10
 
-### <a name='a_kg'>Key/address generation for 144 Bitcoin-derived altcoins</a>
+### <a id="a_kg">Key/address generation for 144 Bitcoin-derived altcoins</a>
 
 To generate key/address pairs for these coins, just specify the coin’s symbol
 with the `--coin` argument:

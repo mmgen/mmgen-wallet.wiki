@@ -23,7 +23,7 @@
 * [MSYS2](#a_us)
 * [MMGen](#a_um)
 
-## <a name='a_i'>Introduction</a>
+## <a id="a_i">Introduction</a>
 
 MMGen is supported on Microsoft Windows via [MSYS2][mh], which provides a
 Unix-like command-line environment within Windows.  Windows 7 and later versions
@@ -53,9 +53,9 @@ that’s *already* offline.  These steps will be additionally outlined in
 sections entitled **Offline install.**  When doing an online install you may
 skip over these sections.
 
-## <a name='a_m'>Install MSYS2 and MMGen</a>
+## <a id="a_m">Install MSYS2 and MMGen</a>
 
-### <a name='a_ms'>1. Install MSYS2</a>
+### <a id="a_ms">1. Install MSYS2</a>
 
 Download the MSYS2 executable installer for your architecture from the [MSYS2
 homepage][mh], but ignore the installation instructions there.
@@ -63,7 +63,7 @@ homepage][mh], but ignore the installation instructions there.
 Run the installer, accepting all defaults.  At the end of the installation,
 uncheck “Run MSYS2 now” and click Finish.
 
-### <a name='a_ps'>2. Set up PowerShell as your MSYS2 terminal</a>
+### <a id="a_ps">2. Set up PowerShell as your MSYS2 terminal</a>
 
 MMGen is incompatible with the terminal provided by the MSYS2 project.  However,
 it works just fine with Windows’ native PowerShell.
@@ -83,9 +83,9 @@ following commands, for example, will produce a listing of the same directory:
 		$ ls 'C:\\msys64\etc'  # the path as seen by Windows
 
 
-### <a name='a_ug'>3. Upgrade MSYS2</a>
+### <a id="a_ug">3. Upgrade MSYS2</a>
 
-#### <a name='a_ug1'>Online users:</a>
+#### <a id="a_ug1">Online users:</a>
 
 > Optionally edit your mirror lists as described in **Offline install** below.
 
@@ -101,7 +101,7 @@ following commands, for example, will produce a listing of the same directory:
 
 		$ pacman -Su
 
-#### <a name='a_ug2'>Offline install:</a>
+#### <a id="a_ug2">Offline install:</a>
 
 > You must now download the required database and package files from the
 > Internet on your online computer and copy them to your offline box.  A USB
@@ -172,12 +172,12 @@ this folder.
 
 > Your system upgrade is now complete.
 
-### <a name='a_md'>4. Install MSYS2 MMGen dependencies</a>
+### <a id="a_md">4. Install MSYS2 MMGen dependencies</a>
 
 Now that your system’s fully up to date, you’re ready to install the packages
 specifically required by MMGen.
 
-#### <a name='a_md1'>Offline install:</a>
+#### <a id="a_md1">Offline install:</a>
 
 > As you’ve probably noticed by now, the command `pacman -S <pgknames>`
 > installs MSYS2 packages and their dependencies, while `pacman -Sp
@@ -208,7 +208,7 @@ Install the MMGen requirements and their dependencies:
 		mingw-w64-x86_64-python-aiohttp \
 		mingw-w64-x86_64-python-pyreadline3
 
-### <a name='a_ev'>5. Set up your environment</a>
+### <a id="a_ev">5. Set up your environment</a>
 
 Create the `/usr/local/bin` directory.  This is where you’ll place various
 binaries required by MMGen:
@@ -229,7 +229,7 @@ path):
 Save and exit.  Close and reopen the terminal window to update your working
 environment.
 
-### <a name='a_ec'>6. Install the Python ECDSA library (offline install only)</a>
+### <a id="a_ec">6. Install the Python ECDSA library (offline install only)</a>
 
 On your online machine:
 
@@ -239,7 +239,7 @@ Copy the downloaded file to your offline machine and install:
 
 	$ pip3 install --user ecdsa-*.whl
 
-### <a name='a_sc'>7. Install the standalone scrypt package (required for strong password hashing)</a>
+### <a id="a_sc">7. Install the standalone scrypt package (required for strong password hashing)</a>
 
 Thanks to a faulty implementation of the `scrypt` function included in Python’s
 `hashlib`, the standalone `scrypt` module is required for stronger-than-default
@@ -271,7 +271,7 @@ Save the file and exit the editor.  Now build and install:
 
 	$ python3 setup.py install --user
 
-### <a name='a_se'>8. Clone and copy the secp256k1 library (offline install only)</a>
+### <a id="a_se">8. Clone and copy the secp256k1 library (offline install only)</a>
 
 On your online machine, clone the secp256k1 repository from Github:
 
@@ -284,7 +284,7 @@ directory into it:
 	$ cp -a /path/to/secp256k1/repo/secp256k1 ~/.cache/mmgen
 	$ ls ~/.cache/mmgen/secp256k1/autogen.sh # check that the location is correct
 
-### <a name='a_mm'>9. Install MMGen</a>
+### <a id="a_mm">9. Install MMGen</a>
 
 Now you’re ready to install MMGen itself.  On your online machine, clone the
 repository:
@@ -316,7 +316,7 @@ documentation.
 occasion.  Note that MMGen has a test suite.  Refer to the [Test Suite][ts]
 wiki page for details.
 
-### <a name='a_pe'>10. Install Python Ethereum dependencies (Ethereum users only)</a>
+### <a id="a_pe">10. Install Python Ethereum dependencies (Ethereum users only)</a>
 
 If you’ll be using MMGen with Ethereum, then you must install a few
 dependencies.  From the MMGen repository root, type the following:
@@ -332,7 +332,7 @@ directory containing the files and install them as follows:
 
 	$ pip3 install --no-deps --user *.whl
 
-### <a name='a_cd'>11. Install and launch your coin daemons</a>
+### <a id="a_cd">11. Install and launch your coin daemons</a>
 
 At this point your MMGen installation will be able to generate wallets, along
 with keys and addresses for all supported coins.  However, if you intend to do
@@ -358,7 +358,7 @@ Please note that Ethereum daemons perform rather poorly under Windows due to
 threading limitations.  Unless you have very fast hardware, transacting and
 syncing the blockchain might be painfully slow.
 
-### <a name='a_do'>12. You’re done!</a>
+### <a id="a_do">12. You’re done!</a>
 
 Congratulations, your installation is now complete, and you can proceed to
 [**Getting Started with MMGen**][gs].  Note that all features supported by
@@ -371,9 +371,9 @@ Please be aware of the following, however:
 + The Bitcoin Cash Node daemon cannot handle non-ASCII pathnames.  This is an
   issue with the Bitcoin Cash Node implementation for Windows, not MMGen.
 
-## <a name='a_u'>Keeping your installation up to date</a>
+## <a id="a_u">Keeping your installation up to date</a>
 
-### <a name='a_us'>MSYS2</a>
+### <a id="a_us">MSYS2</a>
 
 You should periodically upgrade your MSYS2 installation, especially when [new
 releases][mh] of the installer appear.  You can check your currently installed
@@ -386,7 +386,7 @@ parts relating to downloading and editing mirrorlists.
 Note that [Step 4](#a_md) need not be performed, as the MMGen dependencies
 are already in `pacman`’s database.
 
-### <a name='a_um'>MMGen</a>
+### <a id="a_um">MMGen</a>
 
 You should periodically upgrade your MMGen installation from the MMGen public
 repository, especially when [new releases][mr] appear.  You can check your

@@ -31,9 +31,9 @@
 	* [With an offline (cold storage) wallet](#a_rbf_onf)
 * [Keeping your installation up to date](#a_utd)
 
-### <a name='a_i'>Preliminaries</a>
+### <a id="a_i">Preliminaries</a>
 
-#### <a name='a_bb'>Before you begin</a>
+#### <a id="a_bb">Before you begin</a>
 
 Before you begin, note that the filenames, seed IDs and Bitcoin addresses used
 in this primer are intentionally invalid and are for purposes of illustration
@@ -48,7 +48,7 @@ modification they may be used with altcoins and forkcoins for which MMGen
 supports transaction operations (BCH, LTC, ETH and ETC as of this writing).
 See [Altcoin-and-Forkcoin-Support][09] for more details.
 
-#### <a name='a_iv'>Invocation</a>
+#### <a id="a_iv">Invocation</a>
 
 The MMGen wallet system is not a single program but a suite of lightweight
 scripts run from the command line.  MMGen’s commands all begin, not
@@ -79,7 +79,7 @@ Sample MMGen command invocations:
 	$ mmgen-walletgen
 	$ mmgen-walletgen --quiet --seed-len 128
 
-#### <a name='a_cf'>Configuration file</a>
+#### <a id="a_cf">Configuration file</a>
 
 Just like Bitcoin Core, MMGen has its own data directory and configuration file.
 The data directory is `.mmgen` in the user’s home directory and the config
@@ -89,7 +89,7 @@ include the maximum transaction fee; the user name, password and hostname
 used for communicating with your Bitcoin or altcoin daemon; and a number of
 others.
 
-#### <a name='a_ts'>Bob and Alice regtest mode</a>
+#### <a id="a_ts">Bob and Alice regtest mode</a>
 
 If you just want to quickly try out MMGen, it’s possible to perform all wallet
 generation, wallet format conversion, address and key generation, and address
@@ -107,9 +107,9 @@ it an ideal way to learn to use the MMGen wallet without risking real coins.
 You may wish to pause here and perform the steps in the tutorial [MMGen Quick
 Start with Regtest Mode][04] before continuing on.
 
-### <a name='a_bo'>Basic Operations</a>
+### <a id="a_bo">Basic Operations</a>
 
-#### <a name='a_gw'>Generate an MMGen wallet (offline computer)</a>
+#### <a id="a_gw">Generate an MMGen wallet (offline computer)</a>
 
 *NOTE: MMGen supports a “default wallet” feature.  After generating your wallet,
 you’ll be prompted to make it your default.  If you answer ‘y’, the wallet will
@@ -158,7 +158,7 @@ your seed phrase to be surprisingly easy. And the peace of mind that comes with
 knowing that your coins are recoverable **even if you lose all your physical
 backups** can’t be overestimated.
 
-#### <a name='a_ga'>Generate addresses (offline computer)</a>
+#### <a id="a_ga">Generate addresses (offline computer)</a>
 
 Now generate ten Segwit-P2SH addresses with your just-created wallet:
 
@@ -266,7 +266,7 @@ of lines as well.
 
 Save the file, copy it onto a USB stick and transfer it to your online computer.
 
-#### <a name='a_ia'>Import addresses (online computer)</a>
+#### <a id="a_ia">Import addresses (online computer)</a>
 
 On your online computer, go to your coin daemon’s data directory (`~/.bitcoin`
 by default for Bitcoin Core) and move any existing `wallet.dat` file out of
@@ -326,7 +326,7 @@ have confirmed:
 	89ABCDEF:S:4  Storage 3    0.4
 	TOTAL: 1 BTC
 
-#### <a name='a_ct'>Create a transaction (online computer)</a>
+#### <a id="a_ct">Create a transaction (online computer)</a>
 
 Now that you have some BTC under MMGen’s control, you’re ready to create a
 transaction.  Note that transactions are harmless until they’re signed and
@@ -398,7 +398,7 @@ non-change spend amount.
 As you can see, MMGen gives you complete control over your transaction inputs
 and change addresses.  This feature will be appreciated by privacy-conscious users.
 
-#### <a name='a_sg'>Sign a transaction (offline computer)</a>
+#### <a id="a_sg">Sign a transaction (offline computer)</a>
 
 Now transfer the the raw transaction file to your offline computer and sign it
 using your default wallet:
@@ -409,7 +409,7 @@ using your default wallet:
 
 Note that the signed transaction file has a new extension, `.sigtx`.
 
-#### <a name='a_st'>Send a transaction (online computer)</a>
+#### <a id="a_st">Send a transaction (online computer)</a>
 
 Now you’re ready for the final step: broadcasting the transaction to the
 network.  Start bitcoind if it’s not already running, and make sure your
@@ -454,9 +454,9 @@ BTC plus the transaction fee of 0.0001 BTC.
 Congratulations!  You’ve now mastered the basics of MMGen!  To learn about some
 of MMGen’s more advanced features, continue reading.
 
-### <a name='a_af'>Additional Features</a>
+### <a id="a_af">Additional Features</a>
 
-#### <a name='a_ms'>Using the mnemonic, seed and hexseed formats</a>
+#### <a id="a_ms">Using the mnemonic, seed and hexseed formats</a>
 
 Using your default wallet from the exercises above, generate a mnemonic:
 
@@ -557,7 +557,7 @@ Mnemonics and hexseeds can be used to generate keys even without the MMGen
 software, using basic command-line utilities, as explained in [this
 tutorial][03].
 
-#### <a name='a_ai'>Mnemonics, seeds and hexseeds: additional information</a>
+#### <a id="a_ai">Mnemonics, seeds and hexseeds: additional information</a>
 
 All MMGen commands that take mnemonic, seed or hexseed data may receive the data
 interactively from the user instead of from a file.  This feature allows you to
@@ -589,7 +589,7 @@ using the `--outdir` or `-d` option.  For example, on a Linux system you can use
 ensuring that no trace of your secret data remains once your computer’s been
 powered down.
 
-#### <a name='a_dr'>Die roll wallet generation</a>
+#### <a id="a_dr">Die roll wallet generation</a>
 
 Interactive dieroll wallet generation works just like the interactive mnemonic
 input described in the preceding section.  To generate a new dieroll wallet,
@@ -604,7 +604,7 @@ To save the wallet in a format of your choice, use the `-o` option:
 50, 75 and 100 rolls of the die are required to create 128, 192 and 256-bit
 seeds, respectively.
 
-#### <a name='a_39'>BIP39 support</a>
+#### <a id="a_39">BIP39 support</a>
 
 BIP39 mnemonic support and usage is identical to that for native MMGen mnemonics
 described above.  Just use the `bip39` format specifier and extension instead of
@@ -618,7 +618,7 @@ Restore an MMGen wallet from a BIP39 seed phrase in a file:
 
 	$ mmgen-walletconv seed.bip39
 
-#### <a name='a_mm'>Monero mnemonic support</a>
+#### <a id="a_mm">Monero mnemonic support</a>
 
 MMGen has limited support for Monero new-style mnemonics.  While they can’t be
 used as wallets, they’re supported as a password format by the `mmgen-passgen`
@@ -637,7 +637,7 @@ default wallet:
 
 	$ mmgen-passgen -f xmrseed 'foo' 1-10
 
-#### <a name='a_ic'>Incognito wallets</a>
+#### <a id="a_ic">Incognito wallets</a>
 
 An incognito format wallet is indistinguishable from random data, allowing you
 to hide your wallet at an offset within a random-data-filled file or partition.
@@ -715,7 +715,7 @@ MMGen wallet, mnemonic or seed file to generate addresses and sign transactions:
 	...
 	Signed transaction written to file FABCDE[0.3].sigtx
 
-##### <a name='a_hi'>Hidden incognito wallets</a>
+##### <a id="a_hi">Hidden incognito wallets</a>
 
 With the `-o hincog` option, incognito wallet data can be created and hidden at
 a specified offset in a file or partition in a single convenient operation, with
@@ -760,9 +760,9 @@ Transaction signing uses the same syntax:
 	...
 	Signed transaction written to file 'ABCDEF[0.1].sigtx'
 
-### <a name='a_at'>Advanced Topics</a>
+### <a id="a_at">Advanced Topics</a>
 
-#### <a name='a_hw'>Hot wallets</a>
+#### <a id="a_hw">Hot wallets</a>
 
 Chances are you’ll want to use MMGen not only for cold storage but for
 day-to-day transactions too.  For this you’ll need to place a portion of your
@@ -830,7 +830,7 @@ as it can always be regenerated from its offline parent.  If you ever wish to
 delete it, however, you should do so securely if there are still funds under its
 control.
 
-#### <a name='a_fee'>Transaction Fees</a>
+#### <a id="a_fee">Transaction Fees</a>
 
 MMGen gives you several options for dealing with transaction fees.
 
@@ -855,7 +855,7 @@ MMGen has a hard maximum fee (currently 0.003 BTC) which is alterable only in th
 config file.  Thus MMGen will never create or broadcast any transaction with a
 mistakenly or dangerously high fee unless you expressly permit it to.
 
-#### <a name='a_rbf'>BIP 125 replace-by-fee (RBF) transactions</a>
+#### <a id="a_rbf">BIP 125 replace-by-fee (RBF) transactions</a>
 
 As of version 0.9.1, MMGen supports creating replaceable and replacement
 transactions in accordance with the BIP 125 replace-by-fee (RBF) specification.
@@ -874,7 +874,7 @@ initial and replacement transactions will be created, signed and sent in one
 operation.  In the second, a batch of replacement transactions with
 incrementally increasing fees will created online and then signed offline.
 
-#### <a name='a_rbf_onl'>With an online (hot) wallet</a>
+#### <a id="a_rbf_onl">With an online (hot) wallet</a>
 
 Create, sign and send a BIP 125 replaceable transaction with a fee of 50
 satoshis per byte:
@@ -913,7 +913,7 @@ only thing you have to modify with each iteration is the argument to `--tx-fee`.
 To reduce your typing even further, use the `--yes` switch to skip all
 non-essential prompts.
 
-#### <a name='a_rbf_onf'>With an offline (cold storage) wallet</a>
+#### <a id="a_rbf_onf">With an offline (cold storage) wallet</a>
 
 To achieve the same result as in the above example using a cold wallet, just
 create the initial transaction with `mmgen-txcreate` instead of `mmgen-txdo`:
@@ -951,7 +951,7 @@ them in turn until you get a confirmation:
 	$ mmgen-txsend 124FFF[0.1,150].sigtx  # ...if this doesn’t confirm, then
 	$ mmgen-txsend 73DABB[0.1,200].sigtx
 
-#### <a name='a_utd'>Keeping your installation up to date</a>
+#### <a id="a_utd">Keeping your installation up to date</a>
 
 To make sure you have all the latest features and bugfixes, it’s a good idea to
 keep your MMGen installation upgraded to the latest version.  MMGen does no

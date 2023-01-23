@@ -6,7 +6,7 @@
    - [Master Shares](#a_ms)
 + [Seed Splitting with MMGen](#a_ss)
 
-### <a name="a_xor">XOR Seed Splitting: A Theoretical Introduction</a>
+### <a id="a_xor">XOR Seed Splitting: A Theoretical Introduction</a>
 
 The bitwise exclusive-or operation (usually denoted as `XOR`, or “![⊕]”)
 has interesting properties that make it very useful in cryptography.
@@ -94,7 +94,7 @@ Join shares 1 through *n* to recover the seed:
 
 Knowledge of any combination of *n*-1 shares reveals nothing about the seed.
 
-#### <a name="a_ds">Deterministic Shares</a>
+#### <a id="a_ds">Deterministic Shares</a>
 
 So we’ve seen that the mathematics behind XOR seed splitting is basically
 trivial.  In practice, though, there are several issues that need to be
@@ -160,7 +160,7 @@ algorithm is ideally suited for this:
 Using these unique pseudorandom values, we can now split and rejoin our seed in
 the manner described at the end of the previous section.
 
-#### <a name="a_ns">Named Splits</a>
+#### <a id="a_ns">Named Splits</a>
 
 Now, we’d like to use seed splitting as part of our backup strategy, entrusting
 shares of our seed with various people we know.  Multiple 2-way splits seems
@@ -197,7 +197,7 @@ Create a 4-way split “friends” with Bob, Alice and Carol:
 
 Thus we’ve ensured the uniqueness of all shares across all possible splits.
 
-#### <a name="a_ms">Master Shares</a>
+#### <a id="a_ms">Master Shares</a>
 
 As the number of splits we create grows, the question of how to store our shares
 becomes especially problematic.  Each new split creates another new share that
@@ -235,7 +235,7 @@ Also note that an additional field, `master<n>`, has been appended to the share
 identifiers.  This is to ensure that the shares of each master share split are
 unique, and differ from their non-master-share counterparts.
 
-### <a name="a_ss">Seed Splitting with MMGen</a>
+### <a id="a_ss">Seed Splitting with MMGen</a>
 
 The MMGen wallet implements the seed splitting and joining functionality
 described above via the commands [`mmgen-seedsplit`][SS] and

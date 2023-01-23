@@ -17,7 +17,7 @@ synchronize often (once a week, for example) and take care to import your
 addresses **before** spending into them, then it’s possible to get by with a
 more low-powered computer as your online machine.
 
-### <a name='a_d'>Download:</a>
+### <a id="a_d">Download:</a>
 
 > **Bitcoin Core:**
 
@@ -37,7 +37,7 @@ more low-powered computer as your online machine.
 >> versions appropriate for your online and offline computers.  Windows users
 >> should choose the executable installer.
 
-### <a name='a_i'>Install (both online and offline computers):</a>
+### <a id="a_i">Install (both online and offline computers):</a>
 
 > **Bitcoin Core:**
 
@@ -69,7 +69,7 @@ more low-powered computer as your online machine.
 >> **Linux:** Unpack the archive and copy the `litecoind` and
 >> `litecoin-cli` binaries to `/usr/local/bin`.
 
-### <a name='a_r'>Run (both online and offline computers):</a>
+### <a id="a_r">Run (both online and offline computers):</a>
 
 > **Windows:**
 
