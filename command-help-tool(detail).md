@@ -10,7 +10,7 @@
 * [Key, address or subseed generation from an MMGen wallet](#a_7)
 * [Tracking-wallet commands using the JSON-RPC interface](#a_8)
 
-## <a name="a_1">General string conversion and hashing utilities:</a>
+## <a id="a_1">General string conversion and hashing utilities:</a>
 
 ### `mmgen-tool b32tohex`
 
@@ -341,7 +341,7 @@
 	    hexstr [str] (use '-' to read from STDIN)
 
 
-## <a name="a_2">Cryptocoin key/address utilities:</a>
+## <a id="a_2">Cryptocoin key/address utilities:</a>
 
 ### `mmgen-tool addr2pubhash`
 
@@ -506,7 +506,7 @@
 	    wifkey [str] (use '-' to read from STDIN)
 
 
-## <a name="a_3">Seed phrase utilities:</a>
+## <a id="a_3">Seed phrase utilities:</a>
 
 ### `mmgen-tool hex2mn`
 
@@ -601,7 +601,7 @@
 	    fmt [str='mmgen'] Seed phrase format (valid choices: 'mmgen','bip39','xmrseed')
 
 
-## <a name="a_4">Utilities for viewing/checking MMGen address and transaction files:</a>
+## <a id="a_4">Utilities for viewing/checking MMGen address and transaction files:</a>
 
 ### `mmgen-tool addrfile_chksum`
 
@@ -651,7 +651,7 @@
 	    filesort [str='mtime'] File sort order (valid choices: 'mtime','ctime','atime')
 
 
-## <a name="a_5">File encryption and decryption:</a>
+## <a id="a_5">File encryption and decryption:</a>
 
 ### `mmgen-tool decrypt`
 
@@ -684,7 +684,7 @@
 	    hash_preset [str='']
 
 
-## <a name="a_6">File utilities:</a>
+## <a id="a_6">File utilities:</a>
 
 ### `mmgen-tool extract_key_from_geth_wallet`
 
@@ -750,7 +750,7 @@
 	    E  = 1152921504606846976
 
 
-## <a name="a_7">Key, address or subseed generation from an MMGen wallet:</a>
+## <a id="a_7">Key, address or subseed generation from an MMGen wallet:</a>
 
 ### `mmgen-tool gen_addr`
 
@@ -840,7 +840,7 @@
 	    wallet [str='']
 
 
-## <a name="a_8">Tracking-wallet commands using the JSON-RPC interface:</a>
+## <a id="a_8">Tracking-wallet commands using the JSON-RPC interface:</a>
 
 ### `mmgen-tool add_label`
 
@@ -976,6 +976,8 @@
 	  
 	    include_amts [bool=True]
 	    pretty       [bool=False]
+	    prune        [bool=False]
+	    warn_used    [bool=False]
 	  
 	  NOTES:
 	  
@@ -985,6 +987,13 @@
 	  
 	    If ‘pretty’ is true, JSON will be dumped in human-readable format to allow
 	    for editing of comment fields.
+	  
+	    If ‘prune’ is true, an interactive menu will be launched allowing the user
+	    to prune unwanted addresses before creating the JSON dump.  Pruning has no
+	    effect on the existing tracking wallet.
+	  
+	    If ‘warn_used’ is true, the user will be prompted before pruning used
+	    addresses.
 
 ### `mmgen-tool twimport`
 
@@ -1045,4 +1054,4 @@
 
 ### ~~~
 
-	  MMGEN v13.3.dev23              November 2022
+	  MMGEN v13.3.dev24              December 2022

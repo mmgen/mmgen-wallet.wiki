@@ -994,7 +994,7 @@ features or requirements.  Now build and install:
 [04]: MMGen-Quick-Start-with-Regtest-Mode
 [05]: Key-address-files
 [06]: Subwallets
-[07]: autosign-[MMGen-command-help]
+[07]: command-help-autosign
 [08]: Install-Bitcoind
 [09]: Altcoin-and-Forkcoin-Support
 [hc]: https://github.com/mmgen/mmgen/commits/master

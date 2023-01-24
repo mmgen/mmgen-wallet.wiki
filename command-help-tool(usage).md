@@ -148,7 +148,7 @@
 	    rescan_address    mmgen_or_coin_addr [str]
 	    rescan_blockchain start_block [int=None] stop_block [int=None]
 	    resolve_address   mmgen_or_coin_addr [str]
-	    twexport          include_amts [bool=True] pretty [bool=False]
+	    twexport          include_amts [bool=True] pretty [bool=False] prune [bool=False] warn_used [bool=False]
 	    twimport          filename [str] ignore_checksum [bool=False] batch [bool=False]
 	    twview            pager [bool=False] reverse [bool=False] wide [bool=False] minconf [int=1] sort [str='age'] age_fmt [str='confs'] interactive [bool=False] show_mmid [bool=True]
 	    txhist            pager [bool=False] reverse [bool=False] detail [bool=False] sinceblock [int=0] sort [str='age'] age_fmt [str='confs'] interactive [bool=False]
@@ -184,4 +184,4 @@
 	  Same as above, but supply input via STDIN:
 	  $ echo "deadbeefcafe" | mmgen-tool hexreverse -
 
-	  MMGEN v13.3.dev23              November 2022            MMGEN-TOOL(USAGE)(1)
+	  MMGEN v13.3.dev24              December 2022            MMGEN-TOOL(USAGE)(1)

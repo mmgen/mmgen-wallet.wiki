@@ -130,4 +130,4 @@ screen][sh].
 [c1]: https://github.com/mmgen/mmgen/commit/7538a9460e897b9b23d8ac58853c33713334043f
 [c2]: https://github.com/mmgen/mmgen/commit/d1b8aefde6d3a13337cbe3147d9913eb09b6765b
 [c3]: https://github.com/mmgen/mmgen/commit/82086c9936843dc43c1892b672cdf1680763ee84
-[sh]: https://github.com/mmgen/mmgen/wiki/subwalletgen-[MMGen-command-help]
+[sh]: https://github.com/mmgen/mmgen/wiki/command-help-subwalletgen

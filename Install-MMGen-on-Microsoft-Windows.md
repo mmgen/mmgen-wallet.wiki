@@ -419,6 +419,6 @@ continue from the `git checkout stable_msys2` step.
 [ib]: Install-Bitcoind
 [gs]: Getting-Started-with-MMGen
 [pl]: Altcoin-and-Forkcoin-Support#a_oe
-[ax]: autosign-[MMGen-command-help]
+[ax]: command-help-autosign
 [mc]: Altcoin-and-Forkcoin-Support#a_xmr
 [ts]: Test-Suite
