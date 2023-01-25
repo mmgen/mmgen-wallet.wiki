@@ -6,10 +6,10 @@
 * [1. Install MSYS2](#a_ms)
 * [2. Set up PowerShell as your MSYS2 terminal](#a_ps)
 * [3. Upgrade MSYS2](#a_ug)
-	* [Online users](#a_ug1)
-	* [Offline install](#a_ug2)
+* [Online users](#a_ug1)
+* [Offline install](#a_ug2)
 * [4. Install MSYS2 MMGen dependencies](#a_md)
-	* [Offline install](#a_md1)
+* [Offline install](#a_md1)
 * [5. Set up your environment](#a_ev)
 * [6. Install the Python ECDSA library (offline install only)](#a_ec)
 * [7. Install the standalone scrypt package (required for strong password hashing)](#a_sc)
@@ -79,9 +79,10 @@ PowerShell.  From now on, all your work will be done in this terminal.
 Note that the root of your MSYS2 installation is located in `C:\\msys64`, so the
 following commands, for example, will produce a listing of the same directory:
 
-		$ ls /etc              # the path as seen within MSYS2
-		$ ls 'C:\\msys64\etc'  # the path as seen by Windows
-
+```text
+$ ls /etc              # the path as seen within MSYS2
+$ ls 'C:\\msys64\etc'  # the path as seen by Windows
+```
 
 ### <a id="a_ug">3. Upgrade MSYS2</a>
 
@@ -91,7 +92,9 @@ following commands, for example, will produce a listing of the same directory:
 
 > Update the package database and core system packages:
 
-		$ pacman -Syu
+```text
+$ pacman -Syu
+```
 
 > Exit and restart the terminal.  If you’re using modified mirror lists, they
 > may have been overwritten by the update operation, in which case you should
@@ -99,7 +102,9 @@ following commands, for example, will produce a listing of the same directory:
 
 > Now complete upgrading the system:
 
-		$ pacman -Su
+```text
+$ pacman -Su
+```
 
 #### <a id="a_ug2">Offline install:</a>
 
@@ -115,13 +120,17 @@ following commands, for example, will produce a listing of the same directory:
 > first in the list.  For this you may use a text editor such as Notepad or
 > Nano:
 
-		$ nano /etc/pacman.d/mirrorlist.msys
-		... repeat for remaining mirrorlist files ...
+```text
+$ nano /etc/pacman.d/mirrorlist.msys
+... repeat for remaining mirrorlist files ...
+```
 
 > You need to update your database files as well.  The database files and their
 > associated signature files can be listed by issuing the following command:
 
-		$ ls /var/lib/pacman/sync
+```text
+$ ls /var/lib/pacman/sync
+```
 
 > Download up-to-date versions of these files from a fast MSYS2 mirror:
 
@@ -143,7 +152,9 @@ following commands, for example, will produce a listing of the same directory:
 
 > Now issue the following command:
 
-		$ pacman -Sup > urls.txt
+```text
+$ pacman -Sup > urls.txt
+```
 
 > This command may cause your MSYS terminal window to close.  If so, just
 > reopen another one.
@@ -154,14 +165,18 @@ following commands, for example, will produce a listing of the same directory:
 
 > Create a new folder on your offline machine:
 
-		$ mkdir packages1
+```text
+$ mkdir packages1
+```
 
 Transfer the downloaded package files to the offline machine and place them in
 this folder.
 
 > Now issue the following command to install the packages:
 
-		$ pacman -U packages1/*
+```text
+$ pacman -U packages1/*
+```
 
 > When the process is finished, close your terminal window and reopen another
 > one.
@@ -189,42 +204,50 @@ specifically required by MMGen.
 
 Install the MMGen requirements and their dependencies:
 
-	$ pacman -S tar git vim autoconf automake-wrapper autogen libtool cygrunsrv \
-		mingw-w64-x86_64-python-build \
-		mingw-w64-x86_64-python-wheel \
-		mingw-w64-x86_64-python-pip \
-		mingw-w64-x86_64-libltdl \
-		mingw-w64-x86_64-gcc \
-		mingw-w64-x86_64-make \
-		mingw-w64-x86_64-pcre \
-		mingw-w64-x86_64-libsodium \
-		mingw-w64-x86_64-python-cryptography \
-		mingw-w64-x86_64-python-six \
-		mingw-w64-x86_64-python-pexpect \
-		mingw-w64-x86_64-python-gmpy2 \
-		mingw-w64-x86_64-python-pynacl \
-		mingw-w64-x86_64-python-pysocks \
-		mingw-w64-x86_64-python-requests \
-		mingw-w64-x86_64-python-aiohttp \
-		mingw-w64-x86_64-python-pyreadline3
+```text
+$ pacman -S tar git vim autoconf automake-wrapper autogen libtool cygrunsrv \
+	mingw-w64-x86_64-python-build \
+	mingw-w64-x86_64-python-wheel \
+	mingw-w64-x86_64-python-pip \
+	mingw-w64-x86_64-libltdl \
+	mingw-w64-x86_64-gcc \
+	mingw-w64-x86_64-make \
+	mingw-w64-x86_64-pcre \
+	mingw-w64-x86_64-libsodium \
+	mingw-w64-x86_64-python-cryptography \
+	mingw-w64-x86_64-python-six \
+	mingw-w64-x86_64-python-pexpect \
+	mingw-w64-x86_64-python-gmpy2 \
+	mingw-w64-x86_64-python-pynacl \
+	mingw-w64-x86_64-python-pysocks \
+	mingw-w64-x86_64-python-requests \
+	mingw-w64-x86_64-python-aiohttp \
+	mingw-w64-x86_64-python-pyreadline3
+```
 
 ### <a id="a_ev">5. Set up your environment</a>
 
 Create the `/usr/local/bin` directory.  This is where you’ll place various
 binaries required by MMGen:
 
-	$ mkdir -p /usr/local/bin  # seen by Windows as 'C:\\msys64\usr\local\bin'
+```text
+$ mkdir -p /usr/local/bin  # seen by Windows as 'C:\\msys64\usr\local\bin'
+```
 
 Open your shell’s runtime configuration file in a text editor:
 
-	$ nano ~/.bashrc
+```text
+$ nano ~/.bashrc
+```
 
 Add the following two lines to the end of the file (if this is a Bitcoin-only
 installation, you may omit the Litecoin and Bitcoin Cash Node components of the
 path):
 
-	export PATH="$HOMEPATH/.local/bin:/mingw64/bin:$PATH:/c/Program Files/Bitcoin/daemon:/c/Program Files/Litecoin/daemon:/c/Program Files/Bitcoin-Cash-Node/daemon"
-	export PYTHONUTF8=1
+```bash
+export PATH="$HOMEPATH/.local/bin:/mingw64/bin:$PATH:/c/Program Files/Bitcoin/daemon:/c/Program Files/Litecoin/daemon:/c/Program Files/Bitcoin-Cash-Node/daemon"
+export PYTHONUTF8=1
+```
 
 Save and exit.  Close and reopen the terminal window to update your working
 environment.
@@ -233,11 +256,15 @@ environment.
 
 On your online machine:
 
-	$ pip3 download ecdsa
+```text
+$ pip3 download ecdsa
+```
 
 Copy the downloaded file to your offline machine and install:
 
-	$ pip3 install --user ecdsa-*.whl
+```text
+$ pip3 install --user ecdsa-*.whl
+```
 
 ### <a id="a_sc">7. Install the standalone scrypt package (required for strong password hashing)</a>
 
@@ -248,59 +275,77 @@ therefore highly recommended.
 
 On your online machine, download the tar archive:
 
-	$ pip3 download --no-deps scrypt==0.8.20
+```text
+$ pip3 download --no-deps scrypt==0.8.20
+```
 
 On your offline machine, unpack and enter the archive:
 
-	$ tar fax scrypt-0.8.20.tar.gz
-	$ cd scrypt-0.8.20
+```text
+$ tar fax scrypt-0.8.20.tar.gz
+$ cd scrypt-0.8.20
+```
 
 Open the file `setup.py` in your text editor.  Right before the line reading:
 
-	elif sys.platform.startswith('win32'):
+```python
+elif sys.platform.startswith('win32'):
+```
 
 insert the following lines, carefully preserving indentation:
 
-	elif os.environ.get('MSYSTEM') == 'MSYS':
-	    define_macros = []
-	    includes = ['/mingw64/include']
-	    libraries = ['libcrypto']
-	    CFLAGS.append('-O2')
+```python
+elif os.environ.get('MSYSTEM') == 'MSYS':
+    define_macros = []
+    includes = ['/mingw64/include']
+    libraries = ['libcrypto']
+    CFLAGS.append('-O2')
+```
 
 Save the file and exit the editor.  Now build and install:
 
-	$ python3 setup.py install --user
+```text
+$ python3 setup.py install --user
+```
 
 ### <a id="a_se">8. Clone and copy the secp256k1 library (offline install only)</a>
 
 On your online machine, clone the secp256k1 repository from Github:
 
-	$ git clone https://github.com/bitcoin-core/secp256k1.git
+```text
+$ git clone https://github.com/bitcoin-core/secp256k1.git
+```
 
 On your offline machine, create a magic location and copy the cloned secp256k1
 directory into it:
 
-	$ mkdir -p ~/.cache/mmgen
-	$ cp -a /path/to/secp256k1/repo/secp256k1 ~/.cache/mmgen
-	$ ls ~/.cache/mmgen/secp256k1/autogen.sh # check that the location is correct
+```text
+$ mkdir -p ~/.cache/mmgen
+$ cp -a /path/to/secp256k1/repo/secp256k1 ~/.cache/mmgen
+$ ls ~/.cache/mmgen/secp256k1/autogen.sh # check that the location is correct
+```
 
 ### <a id="a_mm">9. Install MMGen</a>
 
 Now you’re ready to install MMGen itself.  On your online machine, clone the
 repository:
 
-	$ git clone https://github.com/mmgen/mmgen
-	Cloning into ’mmgen’...
+```text
+$ git clone https://github.com/mmgen/mmgen
+Cloning into ’mmgen’...
+```
 
 If you’re doing an offline install, then copy the cloned mmgen directory to
 your offline machine.
 
 Enter the repo directory, build and install:
 
-	$ cd mmgen
-	$ git checkout stable_msys2 # See 'Note' below
-	$ python3 -m build --no-isolation
-	$ python3 -m pip install --user --upgrade dist/*.whl
+```text
+$ cd mmgen
+$ git checkout stable_msys2 # See 'Note' below
+$ python3 -m build --no-isolation
+$ python3 -m pip install --user --upgrade dist/*.whl
+```
 
 **Note:** if you want to use features that have appeared since the latest
 `stable_msys2` release, then you can omit the `git checkout stable_msys2`
@@ -321,16 +366,22 @@ wiki page for details.
 If you’ll be using MMGen with Ethereum, then you must install a few
 dependencies.  From the MMGen repository root, type the following:
 
-	$ pip3 install --no-deps --user -r eth-requirements.txt
+```text
+$ pip3 install --no-deps --user -r eth-requirements.txt
+```
 
 For an offline install, do this instead:
 
-	$ pip3 download --no-deps -r eth-requirements.txt
+```text
+$ pip3 download --no-deps -r eth-requirements.txt
+```
 
 Then transfer the downloaded files to your offline machine, `cd` to the
 directory containing the files and install them as follows:
 
-	$ pip3 install --no-deps --user *.whl
+```text
+$ pip3 install --no-deps --user *.whl
+```
 
 ### <a id="a_cd">11. Install and launch your coin daemons</a>
 
@@ -396,13 +447,15 @@ currently installed version of MMGen by issuing the command `mmgen-tool
 To perform the upgrade, enter the MMGen repository root on your online
 computer and issue the following commands:
 
-	$ git checkout master
-	$ git pull
-	$ git checkout stable_msys2 # See 'Note' to step 9
-	$ rm -rf dist build
-	$ rm -r /mingw64/lib/python*/site-packages/{mmgen,MMGen}*
-	$ python3 -m build --no-isolation
-	$ python3 -m pip install --upgrade dist/*.whl
+```text
+$ git checkout master
+$ git pull
+$ git checkout stable_msys2 # See 'Note' to step 9
+$ rm -rf dist build
+$ rm -r /mingw64/lib/python*/site-packages/{mmgen,MMGen}*
+$ python3 -m build --no-isolation
+$ python3 -m pip install --upgrade dist/*.whl
+```
 
 To update your offline installation, copy the updated repository (after `git
 pull`) to your offline machine, `cd` to the root of the copied repository and

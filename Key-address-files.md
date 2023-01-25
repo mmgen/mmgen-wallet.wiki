@@ -19,9 +19,11 @@ well as addresses, thus functioning as a hot wallet for a range of addresses.
 Assuming your hot address range begins at 1001, you could start by creating a
 key-address file for a hundred hot addresses like this:
 
-	$ mmgen-keygen --type=segwit 1001-1100
-	...
-	Secret keys written to file '89ABCDEF-S[1001-1100].akeys.mmenc'
+```text
+$ mmgen-keygen --type=segwit 1001-1100
+...
+Secret keys written to file '89ABCDEF-S[1001-1100].akeys.mmenc'
+```
 
 `mmgen-keygen` prompts you for a password to encrypt the key-address file with.
 This is a wise precaution, as it provides at least some security for keys that
@@ -30,14 +32,18 @@ will be stored on an online machine.
 Now copy the key-address file to your online machine and import the addresses
 into your tracking wallet:
 
-	$ mmgen-addrimport --batch --keyaddr-file '89ABCDEF-S[1001-1100].akeys.mmenc'
+```text
+$ mmgen-addrimport --batch --keyaddr-file '89ABCDEF-S[1001-1100].akeys.mmenc'
+```
 
 After funding your hot wallet by spending into some addresses in this range you
 can do quickie transactions with these funds using the `mmgen-txdo` command:
 
-	$ mmgen-txdo -M '89ABCDEF-S[1001-1100].akeys.mmenc' 1AmkUxrfy5dMrfmeYwTxLxfIswUCcpeysc,0.1 89ABCDEF:S:1010
-	...
-	Transaction sent: dcea1357....
+```text
+$ mmgen-txdo -M '89ABCDEF-S[1001-1100].akeys.mmenc' 1AmkUxrfy5dMrfmeYwTxLxfIswUCcpeysc,0.1 89ABCDEF:S:1010
+...
+Transaction sent: dcea1357....
+```
 
 The `--mmgen-keys-from-file` or `-M` option is required when using a key-address
 file in place of a wallet.  Note that your change address `89ABCDEF:S:1010` is

@@ -246,37 +246,43 @@ Shares can be made from and exported to all supported MMGen wallet formats.
 This means you can split a BIP39 seed phrase, for example, and output the share
 back to BIP39 in one easy command:
 
-	# Create share 1 of a 2-way split of the provided BIP39 seed phrase:
-	$ mmgen-seedsplit -o bip39 sample.bip39 1:2
+```text
+# Create share 1 of a 2-way split of the provided BIP39 seed phrase:
+$ mmgen-seedsplit -o bip39 sample.bip39 1:2
+```
 
 Each share of a split has a unique share ID.  The share IDs are displayed by
 `mmgen-seedsplit` so that the user may record them for later reference.  They
 may also be viewed with the `mmgen-tool list_shares` command:
 
-	# List the share IDs of a 2-way named split 'alice' of your default wallet:
-	$ mmgen-tool list_shares 2 id_str=alice
+```bash
+# List the share IDs of a 2-way named split 'alice' of your default wallet:
+$ mmgen-tool list_shares 2 id_str=alice
 
-	Seed: 71CA5049 (256 bits)
-	Split Type: 2-of-2 (XOR)
-	ID String: alice
+Seed: 71CA5049 (256 bits)
+Split Type: 2-of-2 (XOR)
+ID String: alice
 
-	Shares
-	------
-	1: D0BBD210
-	2: 25F0BD65
+Shares
+------
+1: D0BBD210
+2: 25F0BD65
+```
 
-	# List the share IDs of a 3-way default split of provided BIP39 seed phrase:
-	$ mmgen-tool list_shares 3 wallet=sample.bip39
+```bash
+# List the share IDs of a 3-way default split of provided BIP39 seed phrase:
+$ mmgen-tool list_shares 3 wallet=sample.bip39
 
-	Seed: 03BAE887 (128 bits)
-	Split Type: 3-of-3 (XOR)
-	ID String: default
+Seed: 03BAE887 (128 bits)
+Split Type: 3-of-3 (XOR)
+ID String: default
 
-	Shares
-	------
-	1: 83B9AF74
-	2: 109485F4
-	3: 424522DC
+Shares
+------
+1: 83B9AF74
+2: 109485F4
+3: 424522DC
+```
 
 Share IDs are handy for checking the correctness of shares when rejoining a
 split.  Let’s say you’ve decided to rejoin your 2-way split with Alice, whose
@@ -294,8 +300,10 @@ First, each share must be converted to hexadecimal data.  If your shares are in
 BIP39 format, for example, there are command-line tools available to do this.
 Then a single line of Python code is all that’s required to finish the job:
 
-	$ python3
-	>>> seed_hex = hex(int(share1_hex,16) ^ int(share2_hex,16)) # rejoin a 2-way split
+```python
+$ python3
+>>> seed_hex = hex(int(share1_hex,16) ^ int(share2_hex,16)) # rejoin a 2-way split
+```
 
 (Note that the XOR operator in Python is `^`.)
 
