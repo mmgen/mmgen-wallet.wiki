@@ -1110,7 +1110,7 @@ $ git checkout stable_msys2 # for Microsoft Windows / MSYS2 systems
 Note that if you want to try out the latest “bleeding edge” (and possibly
 unstable) features, you can just remain on the master branch and omit the
 preceding step.  Information on recently added features can be found by typing
-`git log` or visiting the commits page on [Github][hc] or [Gitlab][lc].
+`git log` or visiting the online [commits page][cp].
 
 Check the latest release notes in `doc/release-notes` and make note of any new
 features or requirements.  Now build and install:
@@ -1130,5 +1130,4 @@ $ python3 -m pip install --user --upgrade dist/*.whl
 [07]: command-help-autosign
 [08]: Install-Bitcoind
 [09]: Altcoin-and-Forkcoin-Support
-[hc]: https://github.com/mmgen/mmgen/commits/master
-[lc]: https://gitlab.com/mmgen/mmgen/commits/master
+[cp]: ../commits/master

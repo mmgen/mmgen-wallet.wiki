@@ -355,7 +355,6 @@ the MMGen Project.
 [y]: https://github.com/ethereum/pyethereum
 [P]: https://pypi.org/project/pip
 [M]: https://getmonero.org/downloads/#linux
-[U]: https://github.com/mmgen/MMGenLive/blob/master/home.mmgen/bin/mmlive-daemon-upgrade
 [X]: command-help-autosign
 [gs]: Getting-Started-with-MMGen
 [bo]: Getting-Started-with-MMGen#a_bo

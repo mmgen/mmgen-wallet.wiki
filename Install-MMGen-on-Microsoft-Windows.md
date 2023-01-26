@@ -464,10 +464,10 @@ continue from the `git checkout stable_msys2` step.
 [mh]: https://www.msys2.org
 [mp]: https://sourceforge.net/projects/msys2
 [mw]: https://github.com/msys2/msys2/wiki
-[ov]: https://github.com/mmgen/mmgen/releases/tag/v0.9.8
+[ov]: ../releases/tag/v0.9.8
 [sd]: https://download.sysinternals.com/files/SDelete.zip
 [og]: https://github.com/openethereum/openethereum/releases
-[mr]: https://github.com/mmgen/mmgen/releases
+[mr]: ../releases
 [di]: Deprecated-MSWin-Installation
 [ib]: Install-Bitcoind
 [gs]: Getting-Started-with-MMGen
