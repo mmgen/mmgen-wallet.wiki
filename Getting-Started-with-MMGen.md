@@ -1130,4 +1130,4 @@ $ python3 -m pip install --user --upgrade dist/*.whl
 [07]: command-help-autosign
 [08]: Install-Bitcoind
 [09]: Altcoin-and-Forkcoin-Support
-[cp]: ../commits/master
+[cp]: https://gitlab.com/MMGen/mmgen/-/commits/master
