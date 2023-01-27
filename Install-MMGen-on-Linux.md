@@ -1,6 +1,6 @@
 *NOTE: the instructions on this page are for a Bitcoin-only setup.  For
-altcoin support, additional installation steps are required.  See
-[**Altcoin and Forkcoin Support**][af] for more information.*
+altcoin support, additional installation steps are required.  See*
+[**Altcoin and Forkcoin Support**][af] *for more information.*
 
 ### Perform the following steps on both your online and offline computers:
 
