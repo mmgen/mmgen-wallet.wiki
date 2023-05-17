@@ -725,6 +725,18 @@ Required ARG (type shown in square brackets):
   mmgen_keyaddrfile [str]
 ```
 
+### `mmgen-tool viewkeyaddrfile_chksum`
+
+```text
+Compute checksum for MMGen key-address file
+
+USAGE: mmgen-tool [OPTS] viewkeyaddrfile_chksum ARG
+
+Required ARG (type shown in square brackets):
+
+  mmgen_viewkeyaddrfile [str]
+```
+
 ### `mmgen-tool passwdfile_chksum`
 
 ```text
@@ -1209,5 +1221,5 @@ Optional KEYWORD ARGS (type and default value shown in square brackets):
 ```
 
 ```text
-MMGEN v13.3.dev24              December 2022              MMGEN-TOOL(DETAIL)(1)
+MMGEN v13.3.dev55              May 2023                   MMGEN-TOOL(DETAIL)(1)
 ```

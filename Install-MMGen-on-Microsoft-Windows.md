@@ -273,38 +273,18 @@ Thanks to a faulty implementation of the `scrypt` function included in Python’
 password hashing, i.e. hash presets greater than `3`.  Installing the package is
 therefore highly recommended.
 
-On your online machine, download the tar archive:
+On your online machine, clone the Py-Scrypt source repository:
 
 ```text
-$ pip3 download --no-deps scrypt==0.8.20
+$ git clone https://github.com/holgern/py-scrypt.git
 ```
 
-On your offline machine, unpack and enter the archive:
+Copy the cloned repo to your offline machine.
+
+On both online and offline machines, enter the repo root and install:
 
 ```text
-$ tar fax scrypt-0.8.20.tar.gz
-$ cd scrypt-0.8.20
-```
-
-Open the file `setup.py` in your text editor.  Right before the line reading:
-
-```python
-elif sys.platform.startswith('win32'):
-```
-
-insert the following lines, carefully preserving indentation:
-
-```python
-elif os.environ.get('MSYSTEM') == 'MSYS':
-    define_macros = []
-    includes = ['/mingw64/include']
-    libraries = ['libcrypto']
-    CFLAGS.append('-O2')
-```
-
-Save the file and exit the editor.  Now build and install:
-
-```text
+$ cd py-scrypt
 $ python3 setup.py install --user
 ```
 

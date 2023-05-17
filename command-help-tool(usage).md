@@ -103,10 +103,11 @@ GENERAL USAGE INFORMATION FOR MMGEN-TOOL COMMANDS
 
   Utilities for viewing/checking MMGen address and transaction files:
 
-    addrfile_chksum    mmgen_addrfile [str]
-    keyaddrfile_chksum mmgen_keyaddrfile [str]
-    passwdfile_chksum  mmgen_passwdfile [str]
-    txview             mmgen_tx_file(s) [str] pager [bool=False] terse [bool=False] sort [str='addr'] filesort [str='mtime']
+    addrfile_chksum        mmgen_addrfile [str]
+    keyaddrfile_chksum     mmgen_keyaddrfile [str]
+    viewkeyaddrfile_chksum mmgen_viewkeyaddrfile [str]
+    passwdfile_chksum      mmgen_passwdfile [str]
+    txview                 mmgen_tx_file(s) [str] pager [bool=False] terse [bool=False] sort [str='addr'] filesort [str='mtime']
 
 
   File encryption and decryption:
@@ -185,5 +186,5 @@ EXAMPLES:
   Same as above, but supply input via STDIN:
   $ echo "deadbeefcafe" | mmgen-tool hexreverse -
 
-  MMGEN v13.3.dev24              December 2022            MMGEN-TOOL(USAGE)(1)
+  MMGEN v13.3.dev55              May 2023                 MMGEN-TOOL(USAGE)(1)
 ```

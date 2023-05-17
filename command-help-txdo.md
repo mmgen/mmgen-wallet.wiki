@@ -33,7 +33,8 @@
   -k, --keys-from-file f Provide additional keys for non-MMGen addresses
   -K, --keygen-backend n Use backend 'n' for public key generation.  Options
                          for BTC: 1:libsecp256k1 [default] 2:python-ecdsa
-  -L, --locktime       t Lock time (block height or unix seconds) (default: 0)
+  -l, --locktime       t Lock time (block height or unix seconds) (default: 0)
+  -L, --autochg-ignore-labels Ignore labels when autoselecting change addresses
   -m, --minconf n        Minimum number of confirmations required to spend
                          outputs (default: 1)
   -M, --mmgen-keys-from-file f Provide keys for MMGen addresses in a key-
@@ -163,5 +164,5 @@
 
       $ mmgen-txdo S
 
-  MMGEN v13.3.dev23              November 2022                   MMGEN-TXDO(1)
+  MMGEN v13.3.dev55              May 2023                        MMGEN-TXDO(1)
 ```

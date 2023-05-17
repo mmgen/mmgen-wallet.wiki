@@ -22,7 +22,8 @@
   -I, --inputs       i  Specify transaction inputs (comma-separated list of
                         MMGen IDs or coin addresses).  Note that ALL unspent
                         outputs associated with each address will be included.
-  -L, --locktime     t  Lock time (block height or unix seconds) (default: 0)
+  -l, --locktime     t  Lock time (block height or unix seconds) (default: 0)
+  -L, --autochg-ignore-labels Ignore labels when autoselecting change addresses
   -m, --minconf      n  Minimum number of confirmations required to spend
                         outputs (default: 1)
   -q, --quiet           Suppress warnings; overwrite files without prompting
@@ -97,5 +98,5 @@
 
       $ mmgen-txcreate S
 
-  MMGEN v13.3.dev23              November 2022               MMGEN-TXCREATE(1)
+  MMGEN v13.3.dev55              May 2023                    MMGEN-TXCREATE(1)
 ```

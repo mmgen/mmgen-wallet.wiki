@@ -129,11 +129,12 @@
 
   Utilities for viewing/checking MMGen address and transaction files:
 
-    addrfile_chksum    - compute checksum for MMGen address file
-    keyaddrfile_chksum - compute checksum for MMGen key-address file
-    passwdfile_chksum  - compute checksum for MMGen password file
-    txview             - display specified raw or signed MMGen transaction
-                         files in human-readable form
+    addrfile_chksum        - compute checksum for MMGen address file
+    keyaddrfile_chksum     - compute checksum for MMGen key-address file
+    viewkeyaddrfile_chksum - compute checksum for MMGen key-address file
+    passwdfile_chksum      - compute checksum for MMGen password file
+    txview                 - display specified raw or signed MMGen transaction
+                             files in human-readable form
 
   File encryption and decryption:
 
@@ -196,5 +197,5 @@
 
   Type ‘mmgen-tool help <command>’ for help on a particular command
 
-  MMGEN v13.3.dev23              November 2022                   MMGEN-TOOL(1)
+  MMGEN v13.3.dev55              May 2023                        MMGEN-TOOL(1)
 ```

@@ -74,7 +74,7 @@ $ test/test.py clean
 Run the test suite in fast mode, skipping altcoin tests:
 
 ```text
-$ test/test-release.sh -F noalt
+$ test/test-release.sh -FA
 ```
 
 ### Complete testing (BTC plus all supported altcoins)

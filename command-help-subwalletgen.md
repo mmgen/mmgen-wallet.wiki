@@ -25,6 +25,7 @@
                         for password hashing (default: '3')
   -z, --show-hash-presets Show information on available hash presets
   -P, --passwd-file  f  Get wallet passphrase from file 'f'
+  -N, --passwd-file-new-only Use passwd file only for new, not existing, wallet
   -q, --quiet           Produce quieter output; suppress some warnings
   -r, --usr-randchars n Get 'n' characters of additional randomness from user
                         (min=10, max=80, default=30)
@@ -95,5 +96,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v13.2.0                  August 2022              MMGEN-SUBWALLETGEN(1)
+  MMGEN v13.3.dev55              May 2023                 MMGEN-SUBWALLETGEN(1)
 ```

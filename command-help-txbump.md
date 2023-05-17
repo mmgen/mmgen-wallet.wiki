@@ -87,5 +87,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v13.3.dev23              November 2022                 MMGEN-TXBUMP(1)
+  MMGEN v13.3.dev55              May 2023                      MMGEN-TXBUMP(1)
 ```

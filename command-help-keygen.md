@@ -31,6 +31,7 @@
                         (default: 'L' or 'legacy')
   -U, --subwallet    U  Generate keys for subwallet 'U' (see SUBWALLETS
                         below)
+  -V, --viewkeys        Print viewkeys, omitting secret keys
   -v, --verbose         Produce more verbose output
   -x, --b16             Print secret keys in hexadecimal too
 
@@ -119,5 +120,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v13.2.0                  August 2022                   MMGEN-KEYGEN(1)
+  MMGEN v13.3.dev55              May 2023                      MMGEN-KEYGEN(1)
 ```
