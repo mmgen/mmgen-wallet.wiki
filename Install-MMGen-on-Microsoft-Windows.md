@@ -144,6 +144,8 @@ $ ls /var/lib/pacman/sync
 >> <https://mirror.yandex.ru/mirrors/msys2/mingw/clang64/clang64.db.sig>  
 >> <https://mirror.yandex.ru/mirrors/msys2/mingw/clang32/clang32.db>  
 >> <https://mirror.yandex.ru/mirrors/msys2/mingw/clang32/clang32.db.sig>  
+>> <https://mirror.yandex.ru/mirrors/msys2/mingw/clangarm64/clangarm64.db>  
+>> <https://mirror.yandex.ru/mirrors/msys2/mingw/clangarm64/clangarm64.db.sig>  
 >> <https://mirror.yandex.ru/mirrors/msys2/mingw/ucrt64/ucrt64.db>  
 >> <https://mirror.yandex.ru/mirrors/msys2/mingw/ucrt64/ucrt64.db.sig>
 
@@ -214,11 +216,12 @@ $ pacman -S tar git vim autoconf automake-wrapper autogen libtool cygrunsrv \
 	mingw-w64-x86_64-make \
 	mingw-w64-x86_64-pcre \
 	mingw-w64-x86_64-libsodium \
+	mingw-w64-x86_64-python-pynacl \
 	mingw-w64-x86_64-python-cryptography \
+	mingw-w64-x86_64-python-pycryptodome \
 	mingw-w64-x86_64-python-six \
 	mingw-w64-x86_64-python-pexpect \
 	mingw-w64-x86_64-python-gmpy2 \
-	mingw-w64-x86_64-python-pynacl \
 	mingw-w64-x86_64-python-pysocks \
 	mingw-w64-x86_64-python-requests \
 	mingw-w64-x86_64-python-aiohttp \
@@ -257,13 +260,13 @@ environment.
 On your online machine:
 
 ```text
-$ pip3 download ecdsa
+$ python3 -m pip download ecdsa
 ```
 
 Copy the downloaded file to your offline machine and install:
 
 ```text
-$ pip3 install --user ecdsa-*.whl
+$ python3 -m pip install --user ecdsa-*.whl
 ```
 
 ### <a id="a_sc">7. Install the standalone scrypt package (required for strong password hashing)</a>
@@ -300,9 +303,9 @@ On your offline machine, create a magic location and copy the cloned secp256k1
 directory into it:
 
 ```text
-$ mkdir -p ~/.cache/mmgen
+$ mkdir -p ~/.cache/mmgen                # the magic location
 $ cp -a /path/to/secp256k1/repo/secp256k1 ~/.cache/mmgen
-$ ls ~/.cache/mmgen/secp256k1/autogen.sh # check that the location is correct
+$ ls ~/.cache/mmgen/secp256k1/autogen.sh # check that files were correctly copied
 ```
 
 ### <a id="a_mm">9. Install MMGen</a>
@@ -323,8 +326,8 @@ Enter the repo directory, build and install:
 ```text
 $ cd mmgen
 $ git checkout stable_msys2 # See 'Note' below
-$ python3 -m build --no-isolation
-$ python3 -m pip install --user --upgrade dist/*.whl
+$ python3 setup.py build --compiler=unix
+$ python3 setup.py install --user
 ```
 
 **Note:** if you want to use features that have appeared since the latest
@@ -337,9 +340,8 @@ install or run on MSYS2.  Installation or runtime issues may also arise due
 to missing dependencies or installation steps not yet covered in the
 documentation.
 
-**Install Note:** The `--force` and `--no-deps` options also come in handy on
-occasion.  Note that MMGen has a test suite.  Refer to the [Test Suite][ts]
-wiki page for details.
+Note that MMGen has a test suite.  Refer to the [Test Suite][ts] wiki page for
+details.
 
 ### <a id="a_pe">10. Install Python Ethereum dependencies (Ethereum users only)</a>
 
@@ -347,20 +349,20 @@ If you’ll be using MMGen with Ethereum, then you must install a few
 dependencies.  From the MMGen repository root, type the following:
 
 ```text
-$ pip3 install --no-deps --user -r eth-requirements.txt
+$ python3 -m pip install --no-deps --user -r eth-requirements.txt
 ```
 
 For an offline install, do this instead:
 
 ```text
-$ pip3 download --no-deps -r eth-requirements.txt
+$ python3 -m pip download --no-deps -r eth-requirements.txt
 ```
 
 Then transfer the downloaded files to your offline machine, `cd` to the
 directory containing the files and install them as follows:
 
 ```text
-$ pip3 install --no-deps --user *.whl
+$ python3 -m pip install --no-deps --user *.whl
 ```
 
 ### <a id="a_cd">11. Install and launch your coin daemons</a>
@@ -431,10 +433,11 @@ computer and issue the following commands:
 $ git checkout master
 $ git pull
 $ git checkout stable_msys2 # See 'Note' to step 9
-$ rm -rf dist build
-$ rm -r /mingw64/lib/python*/site-packages/{mmgen,MMGen}*
-$ python3 -m build --no-isolation
-$ python3 -m pip install --upgrade dist/*.whl
+$ rm -rf dist build *egg-info
+$ rm -rf /mingw64/lib/python*/site-packages/{mmgen,MMGen}*
+$ python3 setup.py build --compiler=unix
+$ python3 setup.py install --user --force
+$ rm -rf dist build *egg-info
 ```
 
 To update your offline installation, copy the updated repository (after `git

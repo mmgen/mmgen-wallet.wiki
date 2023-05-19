@@ -114,7 +114,7 @@ Transaction written to file '<something>.rawtx'
 This transaction can now be signed either with the subwallet itself:
 
 ```text
-$ mmgen-txsign *.rawtx 3E885EC4-ABCDEF00[128,3].mmdat 
+$ mmgen-txsign *.rawtx 3E885EC4-ABCDEF00[128,3].mmdat
 ...
 Signed transaction written to file '<something>.sigtx'
 ```

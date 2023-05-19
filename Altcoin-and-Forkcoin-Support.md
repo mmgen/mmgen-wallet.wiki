@@ -231,14 +231,14 @@ commands.  It’s that simple!
 ### <a id="a_xmr">Monero (XMR)</a>
 
 MMGen’s Monero support includes automated wallet creation/syncing and
-transaction creation/relaying via the `mmgen-xmrwallet` command.  Make sure
-that [Monerod][M] is installed and running and that `monero-wallet-rpc` is
-located in your executable path.
+transacting via the [`mmgen-xmrwallet`][mx] command.  Make sure that
+[Monerod][M] is installed and running and that `monero-wallet-rpc` is located
+in your executable path.
 
-*NOTE: by storing the Monero blockchain on a removable drive and installing
-Monerod on both your online and offline machines, it’s possible to perform
-wallet and transaction creation operations offline and thus avoid exposing
-private data on your online machine.*
+*The following instructions are applicable for a hot wallet setup.  To learn
+how to cold sign transactions using MMGen’s autosign feature, first
+familiarize yourself with the basic concepts here and then consult the OFFLINE
+AUTOSIGNING tutorial on the [`mmgen-xmrwallet`][mx] help screen.*
 
 To generate five Monero key/address pairs from your default wallet, invoke the
 following, making sure to answer ‘y’ at the Encrypt prompt:
@@ -277,8 +277,8 @@ $ mmgen-xmrwallet sync *XMR*.akeys.mmenc
 No user interaction is required here either, which is very helpful when you
 have multiple wallets requiring long sync times.
 
-`mmgen-xmrwallet` supports transacting via the `sweep` and `transfer`
-subcommands.  Type `mmgen-xmrwallet --help` for details.
+To learn how to transact using your wallets, continue on to the
+[`mmgen-xmrwallet`][mx] help screen.
 
 ### <a id="a_zec">Key/address generation for Zcash (ZEC)</a>
 
@@ -362,3 +362,4 @@ the MMGen Project.
 [bi]: Install-Bitcoind#a_d
 [p8]: Install-Bitcoind#a_r
 [ge]: https://github.com/ethereum/go-ethereum
+[mx]: command-help-xmrwallet
