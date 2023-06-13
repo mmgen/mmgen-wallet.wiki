@@ -164,5 +164,5 @@
 
       $ mmgen-txdo S
 
-  MMGEN v13.3.dev55              May 2023                        MMGEN-TXDO(1)
+  MMGEN v13.3.0                  June 2023                       MMGEN-TXDO(1)
 ```

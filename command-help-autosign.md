@@ -102,5 +102,5 @@
   Always remember to power off the signing machine when your signing session
   is over.
 
-  MMGEN v13.3.dev55              May 2023                    MMGEN-AUTOSIGN(1)
+  MMGEN v13.3.0                  June 2023                   MMGEN-AUTOSIGN(1)
 ```

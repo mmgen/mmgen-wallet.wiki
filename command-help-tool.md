@@ -197,5 +197,5 @@
 
   Type ‘mmgen-tool help <command>’ for help on a particular command
 
-  MMGEN v13.3.dev55              May 2023                        MMGEN-TOOL(1)
+  MMGEN v13.3.0                  June 2023                       MMGEN-TOOL(1)
 ```
