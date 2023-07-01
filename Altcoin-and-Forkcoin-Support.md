@@ -220,7 +220,7 @@ Litecoin daemons are properly installed ([source][si])([binaries][bi]),
 [running][p8] and synced.
 
 MMGen requires that the bitcoin-bchn daemon be listening on non-standard
-[RPC port 8442][p8].  If your daemon version is >= 0.16.2, you must use the
+[RPC port 8432][p8].  If your daemon version is >= 0.16.2, you must use the
 `--usecashaddr=0` option.
 
 Then just add the `--coin=bch` or `--coin=ltc` option to all your MMGen
