@@ -46,7 +46,7 @@ commands and filenames) will speed up your work at the command line greatly.
 
 The examples in this tutorial are geared towards Bitcoin, but with some
 modification they may be used with altcoins and forkcoins for which MMGen
-supports transaction operations (BCH, LTC, ETH and ETC as of this writing).
+supports transaction operations (BCH, LTC, ETH, ETC and XMR as of this writing).
 See [Altcoin-and-Forkcoin-Support][09] for more details.
 
 #### <a id="a_iv">Invocation</a>
