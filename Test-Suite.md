@@ -95,9 +95,9 @@ Complete the BTC-only installation steps above, without running the test.
 Make sure the [Bitcoin Cash Node][cnd], [Litecoin][ld] and [Monero][md]
 daemons are installed on your system.
 
-Install [OpenEthereum, Parity, Geth, the Ethereum dependencies][oe] and
-optionally the [Solidity compiler][sc] as described on the
-Altcoin-and-Forkcoin-Support page.
+Install [Parity, Geth, the ETH and XMR Python requirements][oe] and optionally
+the [Solidity compiler][sc] as described on the Altcoin-and-Forkcoin-Support
+page.
 
 In addition, you must install the following helper programs and libraries (MSYS2
 users can omit Zcash-Mini and leave out `sudo` in commands):

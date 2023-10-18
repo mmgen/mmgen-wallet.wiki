@@ -233,6 +233,12 @@ transacting via the [`mmgen-xmrwallet`][mx] command.  Make sure that
 [Monerod][M] is installed and running and that `monero-wallet-rpc` is located
 in your executable path.
 
+Install the Python XMR requirements:
+
+```text
+$ python3 -m pip install --user -r xmr-requirements.txt
+```
+
 *The following instructions are applicable for a hot wallet setup.  To learn
 how to cold sign transactions using MMGen’s autosign feature, first
 familiarize yourself with the basic concepts here and then consult the OFFLINE
