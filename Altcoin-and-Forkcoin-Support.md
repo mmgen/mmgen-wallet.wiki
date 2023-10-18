@@ -233,7 +233,7 @@ transacting via the [`mmgen-xmrwallet`][mx] command.  Make sure that
 [Monerod][M] is installed and running and that `monero-wallet-rpc` is located
 in your executable path.
 
-Install the Python XMR requirements:
+<a id="a_xmr_req">Install the Python XMR requirements:</a>
 
 ```text
 $ python3 -m pip install --user -r xmr-requirements.txt
