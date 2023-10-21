@@ -226,7 +226,7 @@ commands’ output on the screen as they’re being run.
 [ad]: https://download.bitcoinabc.org/
 [cnd]: https://bitcoincashnode.org/
 [ld]: https://download.litecoin.org/litecoin-0.17.1/
-[oe]: Altcoin-and-Forkcoin-Support#a_oe
+[oe]: Altcoin-and-Forkcoin-Support#a_ed
 [sc]: Altcoin-and-Forkcoin-Support#a_dt
 [xr]: Altcoin-and-Forkcoin-Support#a_xmr_req
 [oz]: https://github.com/openethereum/openethereum/releases/tag/v3.1.0
