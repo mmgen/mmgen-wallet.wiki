@@ -34,7 +34,8 @@ In addition, ERC20 token creation and deployment are supported via the
 From the MMGen repository root, type:
 
 ```text
-$ python3 -m pip install --no-deps --user -r eth-requirements.txt
+$ python3 -m pip install -r alt-requirements.txt
+$ python3 -m pip install --no-deps -r eth-requirements.txt
 ```
 
 #### <a id="a_geth">Install and run Geth or Parity</a>
@@ -236,7 +237,8 @@ in your executable path.
 <a id="a_xmr_req">Install the Python XMR requirements:</a>
 
 ```text
-$ python3 -m pip install --user -r xmr-requirements.txt
+$ python3 -m pip install -r alt-requirements.txt
+$ python3 -m pip install -r xmr-requirements.txt
 ```
 
 *The following instructions are applicable for a hot wallet setup.  To learn

@@ -11,13 +11,13 @@ For computers with no Internet connection, see **Note for offline machines** bel
 #### Debian/Ubuntu:
 
 ```text
-$ sudo apt-get install curl git gcc libtool make autoconf libgmp-dev libssl-dev libpcre3-dev libmpfr-dev libmpc-dev python3-dev python3-pip
+$ sudo apt-get install curl git gcc libtool make autoconf libgmp-dev libssl-dev libpcre3-dev libmpfr-dev libmpc-dev python3-dev python3-pip libsecp256k1-dev
 ```
 
 #### Arch Linux:
 
 ```text
-$ sudo pacman -S curl git gcc libtool make autoconf automake autogen pcre python-pip
+$ sudo pacman -S curl git gcc libtool make autoconf automake autogen pcre python-pip libsecp256k1
 ```
 
 ### Upgrade the build tools:

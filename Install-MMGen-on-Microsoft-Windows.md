@@ -168,9 +168,10 @@ $ pacman -U packages1/*
 > When the process is finished, close your terminal window and reopen another
 > one.
 
-> Now reissue the `pacman -Sup` command, which will generate a much longer list
-> of URLs this time.  Repeat the same download/copy/install procedure with the
-> new URLs, only using a new `packages2` directory instead of `packages1`.
+> Now reissue the `pacman -Sup` command, which may or may not generate another
+> list of URLs.  If it does, repeat the same download/copy/install procedure
+> with the new URLs, only using a new `packages2` directory instead of
+> `packages1`.
 
 > Your system upgrade is now complete.
 
