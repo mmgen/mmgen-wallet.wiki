@@ -338,7 +338,7 @@ If you’ll be using MMGen with Ethereum, then you must install a few
 dependencies.  From the MMGen repository root, type the following:
 
 ```text
-$ python3 -m pip install --no-deps --user -r eth-requirements.txt
+$ python3 -m pip install --no-deps -r eth-requirements.txt
 ```
 
 For an offline install, do this instead:

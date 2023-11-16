@@ -220,7 +220,7 @@ commands’ output on the screen as they’re being run.
 | `test/tooltest2.py`   | the `mmgen-tool` utility - data validity             |
 | `test/unit_tests.py`  | low-level subsystems                                 |
 
-[sd]: Install-Bitcoind-from-Source-on-Debian-or-Ubuntu-Linux
+[sd]: Install-Bitcoind-from-Source-on-Linux
 [bd]: Install-Bitcoind
 [md]: https://getmonero.org/downloads/#linux
 [ad]: https://download.bitcoinabc.org/

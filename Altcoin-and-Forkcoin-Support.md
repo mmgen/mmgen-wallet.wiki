@@ -34,7 +34,7 @@ In addition, ERC20 token creation and deployment are supported via the
 From the MMGen repository root, type:
 
 ```text
-$ python3 -m pip install -r alt-requirements.txt
+$ python3 -m pip install -r alt-requirements.txt # skip this for MSYS2
 $ python3 -m pip install --no-deps -r eth-requirements.txt
 ```
 
@@ -236,6 +236,9 @@ in your executable path.
 
 <a id="a_xmr_req">Install the Python XMR requirements:</a>
 
+(Note that this step is not required for MSYS2, as these requirements were
+already installed by pacman.)
+
 ```text
 $ python3 -m pip install -r alt-requirements.txt
 $ python3 -m pip install -r xmr-requirements.txt
@@ -362,7 +365,7 @@ the MMGen Project.
 [X]: command-help-autosign
 [gs]: Getting-Started-with-MMGen
 [bo]: Getting-Started-with-MMGen#a_bo
-[si]: Install-Bitcoind-from-Source-on-Debian-or-Ubuntu-Linux
+[si]: Install-Bitcoind-from-Source-on-Linux
 [bi]: Install-Bitcoind#a_d
 [p8]: Install-Bitcoind#a_r
 [ge]: https://github.com/ethereum/go-ethereum
