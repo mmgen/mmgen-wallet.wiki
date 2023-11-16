@@ -2,8 +2,8 @@
 
 In addition to low-level subsystems, the suite tests the overall operation of
 MMGen’s commands by running them interactively as a user would.  Thus the test
-suite is useful not only for ensuring the MMGen system is correctly installed
-and working on your platform but also for demonstrating how it works.
+suite is useful not only for ensuring the MMGen Wallet system is correctly
+installed and working on your platform but also for demonstrating how it works.
 
 BTC-only testing requires installation of Bitcoin Core and pycoin only, while
 altcoin testing requires additional helper programs and libraries, installation
@@ -69,7 +69,7 @@ Install Pylint:
 $ python3 -m pip install --user pylint
 ```
 
-CD to the MMGen repository root and build without installing:
+CD to the MMGen Wallet repository root and build without installing:
 
 ```text
 $ cd path/to/mmgen/repo
@@ -116,8 +116,8 @@ system32> net user administrator /active:yes
 system32> C:\\msys64\usr\bin\bash.exe --login
 ```
 
-Now, at the MSYS2 prompt, cd to the MMGen repository root and run the setup
-script:
+Now, at the MSYS2 prompt, cd to the MMGen Wallet repository root and run the
+setup script:
 
 ```text
 $ scripts/msys2-sshd-setup.sh
@@ -202,10 +202,10 @@ The test scripts themselves are all located in the `test/` directory and bear
 the `.py` extension.  They may be run individually if desired.  Options and
 arguments required by the tests are described in detail on their help screens.
 
-High-level testing of the MMGen system is performed by `test/cmdtest.py`, which
-uses the `pexpect` library to simulate interactive operation of MMGen user
-commands.  Running `test/cmdtest.py` with the `-e` option will display the
-commands’ output on the screen as they’re being run.
+High-level testing of the MMGen Wallet system is performed by `test/cmdtest.py`,
+which uses the `pexpect` library to simulate interactive operation of MMGen
+Wallet’s user commands.  Running `test/cmdtest.py` with the `-e` option will
+display the commands’ output on the screen as they’re being run.
 
 | Test                  | What it tests                                        |
 |:----------------------|:-----------------------------------------------------|
@@ -215,7 +215,7 @@ commands’ output on the screen as they’re being run.
 | `test/objtest.py`     | MMGen data objects - creation and error handling     |
 | `test/objattrtest.py` | MMGen data objects - immutable attributes            |
 | `test/scrambletest.py`| HMAC scramble strings used in key/password derivation|
-| `test/cmdtest.py`     | overall operation of MMGen commands                  |
+| `test/cmdtest.py`     | overall operation of MMGen Wallet commands           |
 | `test/tooltest.py`    | the `mmgen-tool` utility - overall operation         |
 | `test/tooltest2.py`   | the `mmgen-tool` utility - data validity             |
 | `test/unit_tests.py`  | low-level subsystems                                 |

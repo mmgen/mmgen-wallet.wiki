@@ -7,13 +7,13 @@
 * [2. Upgrade MSYS2](#a_ug)
 	* [Online install](#a_ug1)
 	* [Offline install](#a_ug2)
-* [3. Install MMGen MSYS2 dependencies](#a_md)
+* [3. Install MMGen Wallet’s MSYS2 dependencies](#a_md)
 	* [Offline install](#a_md1)
 * [4. Set up your environment](#a_ev)
 * [5. Install the Python ECDSA library (offline install only)](#a_ec)
 * [6. Install the standalone scrypt package (required for strong password hashing)](#a_sc)
 * [7. Clone and copy the secp256k1 library (offline install only)](#a_se)
-* [8. Install MMGen](#a_mm)
+* [8. Install MMGen Wallet](#a_mm)
 	* [Stable version](#a_mms)
 	* [Development version](#a_mmd)
 * [9. Install Python Ethereum dependencies (if applicable)](#a_pe)
@@ -28,7 +28,7 @@
 
 ## <a id="a_i">Introduction</a>
 
-MMGen is supported on Microsoft Windows via [MSYS2][mh], which provides a
+MMGen Wallet is supported on Microsoft Windows via [MSYS2][mh], which provides a
 Unix-like command-line environment within Windows.  Windows 8.1 and later
 versions are supported.
 
@@ -36,8 +36,8 @@ MSYS2 is the successor project to MinGW-64 and the earlier MSYS, bringing many
 improvements such as package management and support for Python 3.  The MSYS2
 project page is located [here][mp] and its wiki [here][mw].
 
-Before you get started, just a reminder that MMGen must be installed on two
-computers, one online and one offline.  All operations involving private
+Before you get started, just a reminder that MMGen Wallet must be installed on
+two computers, one online and one offline.  All operations involving private
 data—wallet generation, address generation and transaction signing—are handled
 offline, while the online machine takes care of tracking balances and creating
 and sending transactions.
@@ -159,7 +159,7 @@ $ pacman -U packages1/*
 
 > Your system upgrade is now complete.
 
-### <a id="a_md">3. Install MMGen MSYS2 dependencies</a>
+### <a id="a_md">3. Install MMGen Wallet’s MSYS2 dependencies</a>
 
 Now you’re ready to install the packages specifically required by MMGen.
 
@@ -173,7 +173,7 @@ Now you’re ready to install the packages specifically required by MMGen.
 > download/copy/install steps once again with the new URLs, downloading into
 > a new directory, say `packages3`.
 
-Install the MMGen requirements and their dependencies:
+Install the MMGen Wallet dependencies:
 
 ```text
 pacman -S tar git vim autoconf automake-wrapper autogen libtool cygrunsrv \
@@ -281,9 +281,9 @@ $ cp -a /path/to/secp256k1/repo/secp256k1 ~/.cache/mmgen
 $ ls ~/.cache/mmgen/secp256k1/autogen.sh # check that files were correctly copied
 ```
 
-### <a id="a_mm">8. Install MMGen</a>
+### <a id="a_mm">8. Install MMGen Wallet</a>
 
-Now you’re ready to install MMGen itself.
+Now you’re ready to install MMGen Wallet itself.
 
 #### <a id="a_mms">Stable version:</a>
 
@@ -314,7 +314,7 @@ it’s not guaranteed to run or even install on MSYS2.  Installation or runtime
 issues may also arise due to missing dependencies or installation steps not yet
 covered in the documentation.*
 
-On your online machine, clone the MMGen repository:
+On your online machine, clone the MMGen Wallet repository:
 
 ```text
 $ git clone https://github.com/mmgen/mmgen
@@ -336,12 +336,12 @@ $ python3 -m pip install dist/*.whl
 The `--force` and `--no-deps` options to `pip install` also come in handy on
 occasion.
 
-Note that MMGen has a test suite.  Refer to the [Test Suite][ts] wiki page for
-details.
+Note that MMGen Wallet has a test suite.  Refer to the [Test Suite][ts] wiki
+page for details.
 
 ### <a id="a_pe">9. Install Python Ethereum dependencies (if applicable)</a>
 
-If you’ll be using MMGen with Ethereum, then you must install a few
+If you’ll be using MMGen Wallet with Ethereum, then you must install a few
 dependencies.  From the MMGen repository root, type the following:
 
 Online install:
@@ -365,10 +365,10 @@ $ python3 -m pip install --no-deps *.whl
 
 ### <a id="a_cd">10. Install and launch your coin daemons</a>
 
-At this point your MMGen installation will be able to generate wallets, along
-with keys and addresses for all supported coins.  However, if you intend to do
-any transacting, as you probably do, you’ll need to install and launch a coin
-daemon or daemons.  MMGen has full transaction support for BTC, BCH, LTC, ETH,
+At this point your installation will be able to generate wallets, along with
+keys and addresses for all supported coins.  However, if you intend to do any
+transacting, as you probably do, you’ll need to install and launch a coin daemon
+or daemons.  MMGen Wallet has full transaction support for BTC, BCH, LTC, ETH,
 ETC and ERC20 tokens.
 
 Go to the [**Install Bitcoind and other supported coin daemons**][ib] wiki page
@@ -392,8 +392,8 @@ syncing the blockchain will be painfully slow.
 
 Congratulations, your installation is now complete, and you can proceed to
 [**Getting Started with MMGen**][gs].  Note that all features supported by
-MMGen on Linux, except for [autosigning][ax], are now supported on MSYS2 too.
-Please be aware of the following, however:
+MMGen Wallet on Linux, except for [autosigning][ax], are now supported on MSYS2
+too.  Please be aware of the following, however:
 
 + Non-ASCII filenames cannot be used with the `mmgen-xmrwallet` utility.  This
   is an issue with the Monero wallet RPC daemon rather than MMGen.
@@ -416,9 +416,9 @@ are already in `pacman`’s database.
 
 ### <a id="a_um">Upgrading MMGen</a>
 
-You should periodically upgrade your MMGen installation from the public
-repository, especially when [new releases][mr] appear.  You can check your
-currently installed version by executing `mmgen-tool --version`.
+You should periodically upgrade your MMGen Wallet installation from one of its
+public repositories, especially when [new releases][mr] appear.  You can check
+your currently installed version by executing `mmgen-tool --version`.
 
 #### <a id="a_ums">Upgrade to latest stable version:</a>
 
@@ -444,15 +444,15 @@ $ python3 -m pip install --no-build-isolation mmgen-wallet.*tar.gz
 
 #### <a id="a_umd">Upgrade to latest development version:</a>
 
-Enter the MMGen repository root on your online computer and issue the following
-commands:
+Enter the MMGen Wallet repository root on your online computer and issue the
+following commands:
 
 Online upgrade:
 
 ```text
 $ git checkout master
 $ git pull
-$ rm -rf dist build *egg-info
+$ rm -rf dist build *.egg-info
 $ python3 -m build --no-isolation
 $ python3 -m pip install dist/*.whl
 ```
@@ -471,7 +471,7 @@ steps.
 [mr]: https://gitlab.com/MMGen/mmgen/-/releases
 [di]: Deprecated-MSWin-Installation
 [ib]: Install-Bitcoind
-[gs]: Getting-Started-with-MMGen
+[gs]: Getting-Started-with-MMGen-Wallet
 [pl]: Altcoin-and-Forkcoin-Support#a_ed
 [ax]: command-help-autosign
 [mc]: Altcoin-and-Forkcoin-Support#a_xmr

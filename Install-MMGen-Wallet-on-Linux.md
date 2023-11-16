@@ -20,12 +20,13 @@ $ sudo apt-get install curl git gcc libtool make autoconf libgmp-dev libssl-dev 
 $ sudo pacman -S curl git gcc libtool make autoconf automake autogen pcre python-pip libsecp256k1
 ```
 
-To keep your MMGen installation isolated from the rest of your Python packages,
-you may wish to use a [virtual environment][ve].  If you choose not to do this,
-you may get an ‘externally-managed-environment’ error when installing packages
-with `pip`.  In this case, you must add `--break-system-packages` to the `pip`
-command line.  Note that this will not in fact break any system packages, as pip
-installs all packages under the user’s home directory when invoked as user.
+To keep your MMGen Wallet installation isolated from the rest of your Python
+packages, you may wish to use a [virtual environment][ve].  If you choose not to
+do this, you may get an ‘externally-managed-environment’ error when installing
+packages with `pip`.  In this case, you must add `--break-system-packages`
+to the `pip` command line.  Note that this will not in fact break any system
+packages, as pip installs all packages under the user’s home directory when
+invoked as user.
 
 ### Upgrade the Python build tools:
 
@@ -49,8 +50,8 @@ present in new code than in a stable release.  In addition, new code may require
 dependencies or installation steps not yet covered in the documentation.
 
 If not running in a virtual environment, make sure that `~/.local/bin` is in
-`PATH`.  Existing MMGen users should delete any old installations under `/usr`
-or `/usr/local`.
+`PATH`.  Existing MMGen Wallet users should delete any old installations under
+`/usr` or `/usr/local`.
 
 ```text
 $ git clone https://github.com/mmgen/mmgen.git
@@ -97,7 +98,7 @@ Congratulations, your installation is now complete!  You can now proceed to
 [01]: Install-Bitcoind
 [02]: Install-Bitcoind-from-Source-on-Linux
 [ts]: Test-Suite
-[gs]: Getting-Started-with-MMGen
+[gs]: Getting-Started-with-MMGen-Wallet
 [pi]: https://pypi.org
 [af]: Altcoin-and-Forkcoin-Support
 [ec]: https://github.com/bitcoin-core/secp256k1.git

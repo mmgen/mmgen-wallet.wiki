@@ -2,15 +2,15 @@
 information on this page is provided for the benefit of legacy installations
 only*
 
-Chances are you’ll want to use MMGen not only for cold storage but for
+Chances are you’ll want to use MMGen Wallet not only for cold storage but for
 day-to-day transactions too.  For this you’ll need to place a portion of your
 funds in a “hot wallet” on your online computer.  With hot wallet funds you
 can use the command `mmgen-txdo` to quickly create, sign and send transactions
 in one operation.
 
-You can partition your MMGen wallet by mentally setting aside “hot” and “cold”
-address ranges.  For example, you might choose to reserve all addresses in the
-range 1-1000 for cold storage and everything above that for your hot wallet.
+You can partition your wallet by mentally setting aside “hot” and “cold” address
+ranges.  For example, you might choose to reserve all addresses in the range
+1-1000 for cold storage and everything above that for your hot wallet.
 
 The next step is to create a key-address file for a sufficient number of “hot”
 addresses to cover your day-to-day transaction needs for the foreseeable future.

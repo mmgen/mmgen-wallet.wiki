@@ -1,24 +1,24 @@
-**This is the main documentation page for the MMGen wallet system.**
+**This is the main documentation page for the MMGen Wallet system.**
 
 Features added since the last release may not yet be documented here.  For
 these, check the [commit log][cn], which always documents new features, usually
 with helpful examples.  To search the commit log locally, `cd` to the root of
-your cloned MMGen repository, ensure that it’s up-to-date by doing a `git
+your cloned MMGen Wallet repository, ensure that it’s up-to-date by doing a `git
 checkout master && git pull`, and invoke `git log`.  Searches within the pager
 are performed via the `/` key. 
 
 ### Download/Install
 
-> #### [Install on Microsoft Windows](Install-MMGen-on-Microsoft-Windows)
+> #### [Install on Microsoft Windows](Install-MMGen-Wallet-on-Microsoft-Windows)
 
-> #### [Install on Debian, Ubuntu, Raspbian, Armbian or Arch Linux](Install-MMGen-on-Linux)
+> #### [Install on Debian, Ubuntu, Raspbian, Armbian or Arch Linux](Install-MMGen-Wallet-on-Linux)
 
 
 ### Using MMGen
 
-> #### [Getting Started with MMGen](Getting-Started-with-MMGen)
+> #### [Getting Started with MMGen](Getting-Started-with-MMGen-Wallet)
 
-> #### [MMGen Quick Start with Regtest Mode](MMGen-Quick-Start-with-Regtest-Mode)
+> #### [MMGen Wallet Quick Start with Regtest Mode](MMGen-Wallet-Quick-Start-with-Regtest-Mode)
 
 > #### [MMGen command help](MMGen-command-help)
 
