@@ -1,4 +1,4 @@
-### The MMGen Project Wiki
+### The MMGen Wallet Wiki
 
 #### Download/Install
 
