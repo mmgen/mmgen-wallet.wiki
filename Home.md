@@ -14,13 +14,13 @@ are performed via the `/` key.
 > #### [Install on Debian, Ubuntu, Raspbian, Armbian or Arch Linux](Install-MMGen-Wallet-on-Linux)
 
 
-### Using MMGen
+### Using MMGen Wallet
 
-> #### [Getting Started with MMGen](Getting-Started-with-MMGen-Wallet)
+> #### [Getting Started with MMGen Wallet](Getting-Started-with-MMGen-Wallet)
 
 > #### [MMGen Wallet Quick Start with Regtest Mode](MMGen-Wallet-Quick-Start-with-Regtest-Mode)
 
-> #### [MMGen command help](MMGen-command-help)
+> #### [MMGen Wallet command help](MMGen-command-help)
 
 > #### [Recovering your keys without the MMGen software](Recovering-Your-Keys-Without-the-MMGen-Software)
 

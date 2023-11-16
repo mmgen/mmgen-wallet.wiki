@@ -54,21 +54,21 @@
 
   SUBWALLETS:
 
-  Subwallets (subseeds) are specified by a "Subseed Index" consisting of:
+  Subwallets (subseeds) are specified by a ‘Subseed Index’ consisting of:
 
     a) an integer in the range 1-1000000, plus
-    b) an optional single letter, 'L' or 'S'
+    b) an optional single letter, ‘L’ or ‘S’
 
-  The letter designates the length of the subseed.  If omitted, 'L' is assumed.
+  The letter designates the length of the subseed.  If omitted, ‘L’ is assumed.
 
-  Long ('L') subseeds are the same length as their parent wallet's seed
-  (typically 256 bits), while short ('S') subseeds are always 128-bit.
+  Long (‘L’) subseeds are the same length as their parent wallet’s seed
+  (typically 256 bits), while short (‘S’) subseeds are always 128-bit.
   The long and short subseeds for a given index are derived independently,
   so both may be used.
 
-  MMGen has no notion of "depth", and to an outside observer subwallets are
-  identical to ordinary wallets.  This is a feature rather than a bug, as it
-  denies an attacker any way of knowing whether a given wallet has a parent.
+  MMGen Wallet has no notion of ‘depth’, and to an outside observer subwallets
+  are identical to ordinary wallets.  This is a feature rather than a bug, as
+  it denies an attacker any way of knowing whether a given wallet has a parent.
 
   Since subwallets are just wallets, they may be used to generate other
   subwallets, leading to hierarchies of arbitrary depth.  However, this is
@@ -81,7 +81,7 @@
   An exception to this caveat would be a multi-user setup where sibling
   subwallets are distributed to different users as their default wallets.
   Since the subseeds derived from these subwallets are private to each user,
-  Seed ID collisions among them doesn't present a problem.
+  Seed ID collisions among them doesn’t present a problem.
 
   A safe rule of thumb, therefore, is for *each user* to derive all of his/her
   subwallets from a single parent.  This leaves each user with a total of two
@@ -95,7 +95,7 @@
 
   BRAINWALLET NOTE:
 
-  To thwart dictionary attacks, it's recommended to use a strong hash preset
+  To thwart dictionary attacks, it’s recommended to use a strong hash preset
   with brainwallets.  For a brainwallet passphrase to generate the correct
   seed, the same seed length and hash preset parameters must always be used.
 
@@ -115,5 +115,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v13.3.0                  June 2023                    MMGEN-ADDRGEN(1)
+  MMGEN v14.0.dev20              November 2023                MMGEN-ADDRGEN(1)
 ```

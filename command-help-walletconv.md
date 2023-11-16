@@ -41,7 +41,7 @@
 
   BRAINWALLET NOTE:
 
-  To thwart dictionary attacks, it's recommended to use a strong hash preset
+  To thwart dictionary attacks, it’s recommended to use a strong hash preset
   with brainwallets.  For a brainwallet passphrase to generate the correct
   seed, the same seed length and hash preset parameters must always be used.
 
@@ -61,5 +61,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v13.3.0                  June 2023                 MMGEN-WALLETCONV(1)
+  MMGEN v14.0.dev20              November 2023             MMGEN-WALLETCONV(1)
 ```

@@ -1139,6 +1139,7 @@ Optional KEYWORD ARGS (type and default value shown in square brackets):
   pretty       [bool=False]
   prune        [bool=False]
   warn_used    [bool=False]
+  force        [bool=False]
 
 NOTES:
 
@@ -1155,6 +1156,8 @@ NOTES:
 
   If ‘warn_used’ is true, the user will be prompted before pruning used
   addresses.
+
+  If ‘force’ is true, any existing dump will be overwritten without prompting.
 ```
 
 ### `mmgen-tool twimport`
@@ -1221,5 +1224,5 @@ Optional KEYWORD ARGS (type and default value shown in square brackets):
 ```
 
 ```text
-MMGEN v13.3.0                  June 2023                  MMGEN-TOOL(DETAIL)(1)
+MMGEN v14.0.dev20              November 2023              MMGEN-TOOL(DETAIL)(1)
 ```

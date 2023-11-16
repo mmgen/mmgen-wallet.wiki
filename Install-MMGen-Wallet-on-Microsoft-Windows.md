@@ -2,7 +2,7 @@
 
 #### [Introduction](#a_i)
 
-#### [Install MSYS2 and MMGen](#a_m)
+#### [Install MSYS2 and MMGen Wallet](#a_m)
 * [1. Install MSYS2](#a_ms)
 * [2. Upgrade MSYS2](#a_ug)
 	* [Online install](#a_ug1)
@@ -22,7 +22,7 @@
 
 #### [Keeping your installation up to date](#a_u)
 * [Upgrading MSYS2](#a_us)
-* [Upgrading MMGen](#a_um)
+* [Upgrading MMGen Wallet](#a_um)
 	* [Upgrade to latest stable version](#a_ums)
 	* [Upgrade to latest development version](#a_umd)
 
@@ -52,7 +52,7 @@ that’s *already* offline.  These steps will be additionally outlined in
 sections entitled **Offline install.**  When doing an online install you will
 ignore these sections.
 
-## <a id="a_m">Install MSYS2 and MMGen</a>
+## <a id="a_m">Install MSYS2 and MMGen Wallet</a>
 
 ### <a id="a_ms">1. Install MSYS2</a>
 
@@ -414,7 +414,7 @@ To perform the upgrade, just repeat [Step 3](#a_ug) of this guide.
 Note that [Step 4](#a_md) need not be performed, as the MMGen dependencies
 are already in `pacman`’s database.
 
-### <a id="a_um">Upgrading MMGen</a>
+### <a id="a_um">Upgrading MMGen Wallet</a>
 
 You should periodically upgrade your MMGen Wallet installation from one of its
 public repositories, especially when [new releases][mr] appear.  You can check

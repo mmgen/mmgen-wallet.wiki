@@ -52,5 +52,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v13.3.0                  June 2023                    MMGEN-PASSCHG(1)
+  MMGEN v14.0.dev20              November 2023                MMGEN-PASSCHG(1)
 ```

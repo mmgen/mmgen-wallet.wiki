@@ -51,21 +51,21 @@
   Transactions may contain both MMGen or non-MMGen input addresses.
 
   To sign non-MMGen inputs, a bitcoind wallet dump or flat key list is used
-  as the key source ('--keys-from-file' option).
+  as the key source (--keys-from-file option).
 
   To sign MMGen inputs, key data is generated from a seed as with the
   mmgen-addrgen and mmgen-keygen commands.  Alternatively, a key-address file
   may be used (--mmgen-keys-from-file option).
 
   Multiple wallets or other seed files can be listed on the command line in
-  any order.  If the seeds required to sign the transaction's inputs are not
+  any order.  If the seeds required to sign the transaction’s inputs are not
   found in these files (or in the default wallet), the user will be prompted
   for seed data interactively.
 
   To prevent an attacker from crafting transactions with bogus MMGen-to-Bitcoin
   address mappings, all outputs to MMGen addresses are verified with a seed
   source.  Therefore, seed files or a key-address file for all MMGen outputs
-  must also be supplied on the command line if the data can't be found in the
+  must also be supplied on the command line if the data can’t be found in the
   default wallet.
 
   Seed source files must have the canonical extensions listed in the 'FileExt'
@@ -87,5 +87,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v13.3.0                  June 2023                     MMGEN-TXBUMP(1)
+  MMGEN v14.0.dev20              November 2023                 MMGEN-TXBUMP(1)
 ```

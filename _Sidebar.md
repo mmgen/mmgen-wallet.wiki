@@ -5,11 +5,11 @@
 * [Install on Microsoft Windows][1]
 * [Install on Debian, Ubuntu, Raspbian, Armbian or Arch Linux][2]
 
-#### Using MMGen
+#### Using MMGen Wallet
 
-* [Getting Started with MMGen][3]
+* [Getting Started with MMGen Wallet][3]
 * [MMGen Wallet Quick Start with Regtest Mode][4]
-* [MMGen command help][5]
+* [MMGen Wallet command help][5]
 * [Recovering your keys without the MMGen software][6]
 * [Altcoin and Forkcoin support (ETH, ETC, XMR, ZEC, LTC, BCH and 144 Bitcoin-derived alts)][7]
 * [Subwallets][8]

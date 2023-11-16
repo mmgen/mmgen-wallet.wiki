@@ -100,9 +100,9 @@
 
     Supported seed phrase formats: 'mmgen' (default), 'bip39', 'xmrseed'
 
-    IMPORTANT NOTE: MMGen’s default seed phrase format uses the Electrum
-    wordlist, however seed phrases are computed using a different algorithm
-    and are NOT Electrum-compatible!
+    IMPORTANT NOTE: MMGen Wallet’s default seed phrase format uses the
+    Electrum wordlist, however seed phrases are computed using a different
+    algorithm and are NOT Electrum-compatible!
 
     BIP39 support is fully compatible with the standard, allowing users to
     import and export seed entropy from BIP39-compatible wallets.  However,
@@ -197,5 +197,5 @@
 
   Type ‘mmgen-tool help <command>’ for help on a particular command
 
-  MMGEN v13.3.0                  June 2023                       MMGEN-TOOL(1)
+  MMGEN v14.0.dev20              November 2023                   MMGEN-TOOL(1)
 ```

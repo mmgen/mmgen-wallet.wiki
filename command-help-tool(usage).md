@@ -75,9 +75,9 @@ GENERAL USAGE INFORMATION FOR MMGEN-TOOL COMMANDS
 
     Supported seed phrase formats: 'mmgen' (default), 'bip39', 'xmrseed'
 
-    IMPORTANT NOTE: MMGen’s default seed phrase format uses the Electrum
-    wordlist, however seed phrases are computed using a different algorithm
-    and are NOT Electrum-compatible!
+    IMPORTANT NOTE: MMGen Wallet’s default seed phrase format uses the
+    Electrum wordlist, however seed phrases are computed using a different
+    algorithm and are NOT Electrum-compatible!
 
     BIP39 support is fully compatible with the standard, allowing users to
     import and export seed entropy from BIP39-compatible wallets.  However,
@@ -150,7 +150,7 @@ GENERAL USAGE INFORMATION FOR MMGEN-TOOL COMMANDS
     rescan_address    mmgen_or_coin_addr [str]
     rescan_blockchain start_block [int=None] stop_block [int=None]
     resolve_address   mmgen_or_coin_addr [str]
-    twexport          include_amts [bool=True] pretty [bool=False] prune [bool=False] warn_used [bool=False]
+    twexport          include_amts [bool=True] pretty [bool=False] prune [bool=False] warn_used [bool=False] force [bool=False]
     twimport          filename [str] ignore_checksum [bool=False] batch [bool=False]
     twview            pager [bool=False] reverse [bool=False] wide [bool=False] minconf [int=1] sort [str='age'] age_fmt [str='confs'] interactive [bool=False] show_mmid [bool=True]
     txhist            pager [bool=False] reverse [bool=False] detail [bool=False] sinceblock [int=0] sort [str='age'] age_fmt [str='confs'] interactive [bool=False]
@@ -186,5 +186,5 @@ EXAMPLES:
   Same as above, but supply input via STDIN:
   $ echo "deadbeefcafe" | mmgen-tool hexreverse -
 
-  MMGEN v13.3.0                  June 2023                MMGEN-TOOL(USAGE)(1)
+  MMGEN v14.0.dev20              November 2023            MMGEN-TOOL(USAGE)(1)
 ```
