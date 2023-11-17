@@ -145,7 +145,7 @@ the above examples that can be run as-is, see commits [`7538a94`][c1],
 For more detailed usage information, see the [`mmgen-subwalletgen` help
 screen][sh].
 
-[c1]: https://gitlab.com/MMGen/mmgen/-/commit/7538a9460e897b9b23d8ac58853c33713334043f
-[c2]: https://gitlab.com/MMGen/mmgen/-/commit/d1b8aefde6d3a13337cbe3147d9913eb09b6765b
-[c3]: https://gitlab.com/MMGen/mmgen/-/commit/82086c9936843dc43c1892b672cdf1680763ee84
+[c1]: https://gitlab.com/MMGen/mmgen-wallet/-/commit/7538a9460e897b9b23d8ac58853c33713334043f
+[c2]: https://gitlab.com/MMGen/mmgen-wallet/-/commit/d1b8aefde6d3a13337cbe3147d9913eb09b6765b
+[c3]: https://gitlab.com/MMGen/mmgen-wallet/-/commit/82086c9936843dc43c1892b672cdf1680763ee84
 [sh]: command-help-subwalletgen

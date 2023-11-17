@@ -504,7 +504,7 @@ False
 [01]: https://github.com/casascius/Bitcoin-Address-Utility
 [02]: https://github.com/matja/bitcoin-tool
 [03]: https://github.com/spesmilo/electrum/blob/1.9.5/lib/mnemonic.py
-[04]: https://github.com/mmgen/mmgen
-[05]: https://gitlab.com/mmgen/mmgen
-[06]: https://gitflic.ru/project/mmgen/mmgen
-[07]: https://mmgen.org/project/mmgen/mmgen
+[04]: https://github.com/mmgen/mmgen-wallet
+[05]: https://gitlab.com/mmgen/mmgen-wallet
+[06]: https://gitflic.ru/project/mmgen/mmgen-wallet
+[07]: https://mmgen.org/project/mmgen/mmgen-wallet

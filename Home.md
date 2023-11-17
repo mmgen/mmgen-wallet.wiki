@@ -34,4 +34,4 @@ are performed via the `/` key.
 
 > #### [Tool API](Tool-API)
 
-[cn]: https://gitlab.com/MMGen/mmgen/-/commits/master
+[cn]: https://gitlab.com/MMGen/mmgen-wallet/-/commits/master

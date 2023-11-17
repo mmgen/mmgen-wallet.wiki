@@ -317,7 +317,7 @@ covered in the documentation.*
 On your online machine, clone the MMGen Wallet repository:
 
 ```text
-$ git clone https://github.com/mmgen/mmgen
+$ git clone https://github.com/mmgen/mmgen-wallet
 Cloning into ’mmgen’...
 ```
 
@@ -466,9 +466,9 @@ steps.
 [mh]: https://www.msys2.org
 [mp]: https://sourceforge.net/projects/msys2
 [mw]: https://github.com/msys2/msys2/wiki
-[ov]: https://gitlab.com/MMGen/mmgen/-/releases/tag/v0.9.8
+[ov]: https://gitlab.com/MMGen/mmgen-wallet/-/releases/tag/v0.9.8
 [sd]: https://download.sysinternals.com/files/SDelete.zip
-[mr]: https://gitlab.com/MMGen/mmgen/-/releases
+[mr]: https://gitlab.com/MMGen/mmgen-wallet/-/releases
 [di]: Deprecated-MSWin-Installation
 [ib]: Install-Bitcoind
 [gs]: Getting-Started-with-MMGen-Wallet

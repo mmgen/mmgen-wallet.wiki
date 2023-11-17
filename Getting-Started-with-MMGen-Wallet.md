@@ -1114,9 +1114,9 @@ If you’ve deleted or lost your local copy of the MMGen Wallet repository, clon
 it again from Github, Gitlab or mmgen.org:
 
 ```text
-$ git clone https://github.com/mmgen/mmgen.git
-$ git clone https://gitlab.com/mmgen/mmgen.git
-$ git clone https://mmgen.org/project/mmgen/mmgen.git
+$ git clone https://github.com/mmgen/mmgen-wallet.git
+$ git clone https://gitlab.com/mmgen/mmgen-wallet.git
+$ git clone https://mmgen.org/project/mmgen/mmgen-wallet.git
 ```
 
 Enter the repository and check out the master branch.  Pull the latest changes
@@ -1150,7 +1150,7 @@ $ python3 -m pip install user --upgrade dist/*.whl
 [08]: Install-Bitcoind
 [09]: Altcoin-and-Forkcoin-Support
 [ax]: Altcoin-and-Forkcoin-Support#a_xmr
-[cp]: https://gitlab.com/MMGen/mmgen/-/commits/master
+[cp]: https://gitlab.com/MMGen/mmgen-wallet/-/commits/master
 [mx]: command-help-xmrwallet
 [li]: Install-MMGen-Wallet-on-Linux
 [wi]: Install-MMGen-Wallet-on-Microsoft-Windows

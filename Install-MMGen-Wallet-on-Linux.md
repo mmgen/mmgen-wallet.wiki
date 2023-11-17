@@ -54,7 +54,7 @@ If not running in a virtual environment, make sure that `~/.local/bin` is in
 `/usr` or `/usr/local`.
 
 ```text
-$ git clone https://github.com/mmgen/mmgen.git
+$ git clone https://github.com/mmgen/mmgen-wallet.git
 $ cd mmgen
 $ python3 -m build --no-isolation
 $ python3 -m pip install --upgrade dist/*.whl # see 'Install Note' below
