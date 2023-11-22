@@ -1123,7 +1123,7 @@ Enter the repository and check out the master branch.  Pull the latest changes
 from the remote repository:
 
 ```text
-$ cd mmgen
+$ cd mmgen-wallet
 $ git checkout master
 $ git pull
 ```
@@ -1142,7 +1142,7 @@ $ python3 -m pip install user --upgrade dist/*.whl
 
 [01]: Tracking-and-spending-ordinary-Bitcoin-addresses
 [02]: https://tpfaucet.appspot.com
-[03]: Recovering-Your-Keys-Without-the-MMGen-Software
+[03]: Recovering-Your-Keys-Without-the-MMGen-Wallet-Software
 [04]: MMGen-Wallet-Quick-Start-with-Regtest-Mode
 [05]: Key-address-files
 [06]: Subwallets

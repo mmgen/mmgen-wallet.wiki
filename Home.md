@@ -22,7 +22,7 @@ are performed via the `/` key.
 
 > #### [MMGen Wallet command help](MMGen-command-help)
 
-> #### [Recovering your keys without the MMGen software](Recovering-Your-Keys-Without-the-MMGen-Software)
+> #### [Recovering your keys without the MMGen Wallet software](Recovering-Your-Keys-Without-the-MMGen-Wallet-Software)
 
 > #### [Altcoin and Forkcoin support (ETH,ETC,XMR,ZEC,LTC,BCH and 144 Bitcoin-derived alts)](Altcoin-and-Forkcoin-Support)
 

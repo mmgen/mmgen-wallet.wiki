@@ -10,7 +10,7 @@
 * [Getting Started with MMGen Wallet][3]
 * [MMGen Wallet Quick Start with Regtest Mode][4]
 * [MMGen Wallet command help][5]
-* [Recovering your keys without the MMGen software][6]
+* [Recovering your keys without the MMGen Wallet software][6]
 * [Altcoin and Forkcoin support (ETH, ETC, XMR, ZEC, LTC, BCH and 144 Bitcoin-derived alts)][7]
 * [Subwallets][8]
 * [XOR Seed Splitting][9]
@@ -22,7 +22,7 @@
 [3]: Getting-Started-with-MMGen-Wallet
 [4]: MMGen-Wallet-Quick-Start-with-Regtest-Mode
 [5]: MMGen-command-help
-[6]: Recovering-Your-Keys-Without-the-MMGen-Software
+[6]: Recovering-Your-Keys-Without-the-MMGen-Wallet-Software
 [7]: Altcoin-and-Forkcoin-Support
 [8]: Subwallets
 [9]: https://github.com/mmgen/mmgen-wallet/wiki/XOR-Seed-Splitting:-Theory-and-Practice

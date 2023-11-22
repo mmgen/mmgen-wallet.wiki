@@ -318,17 +318,17 @@ On your online machine, clone the MMGen Wallet repository:
 
 ```text
 $ git clone https://github.com/mmgen/mmgen-wallet
-Cloning into ’mmgen’...
+Cloning into ’mmgen-wallet’...
 ```
 
 Offline install:
 
-> Copy the cloned mmgen directory to your offline machine.
+> Copy the cloned mmgen-wallet directory to your offline machine.
 
 Enter the repo directory, build and install:
 
 ```text
-$ cd mmgen
+$ cd mmgen-wallet
 $ python3 -m build --no-isolation
 $ python3 -m pip install dist/*.whl
 ```
@@ -391,9 +391,9 @@ syncing the blockchain will be painfully slow.
 ### <a id="a_do">11. You’re done!</a>
 
 Congratulations, your installation is now complete, and you can proceed to
-[**Getting Started with MMGen**][gs].  Note that all features supported by
-MMGen Wallet on Linux, except for [autosigning][ax], are now supported on MSYS2
-too.  Please be aware of the following, however:
+[**Getting Started with MMGen Wallet**][gs].  Note that all features supported
+by MMGen Wallet on Linux, except for [autosigning][ax], are now supported on
+MSYS2 too.  Please be aware of the following, however:
 
 + Non-ASCII filenames cannot be used with the `mmgen-xmrwallet` utility.  This
   is an issue with the Monero wallet RPC daemon rather than MMGen.

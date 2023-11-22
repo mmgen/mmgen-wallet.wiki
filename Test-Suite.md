@@ -57,17 +57,17 @@ Install Pycoin:
 
 ```text
 # online install:
-$ python3 -m pip install --user pycoin
+$ python3 -m pip install pycoin
 
 # offline install:
 $ python3 -m pip download pycoin # online
-$ python3 -m pip install --user --no-build-isolation pycoin-*.tar.gz # offline
+$ python3 -m pip install --no-build-isolation pycoin-*.tar.gz # offline
 ```
 
 Install Pylint:
 
 ```text
-$ python3 -m pip install --user pylint
+$ python3 -m pip install pylint
 ```
 
 CD to the MMGen Wallet repository root and build without installing:
@@ -136,8 +136,8 @@ may also be started and stopped manually at the DOS or MSYS2 prompt as follows
 #### Monero-Python
 
 ```text
-$ python3 -m pip install --user pycryptodomex ipaddress varint
-$ python3 -m pip install --user --no-deps monero
+$ python3 -m pip install pycryptodomex ipaddress varint
+$ python3 -m pip install --no-deps monero
 ```
 
 #### Vanitygen PlusPlus (forked from Vanitygen Plus)
