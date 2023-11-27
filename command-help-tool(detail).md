@@ -1224,5 +1224,5 @@ Optional KEYWORD ARGS (type and default value shown in square brackets):
 ```
 
 ```text
-MMGEN v14.0.dev20              November 2023              MMGEN-TOOL(DETAIL)(1)
+MMGEN v14.0.0                  November 2023              MMGEN-TOOL(DETAIL)(1)
 ```

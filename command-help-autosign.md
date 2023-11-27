@@ -28,7 +28,7 @@
                                  OPERATIONS
 
   gen_key - generate the wallet encryption key and copy it to the mountpoint
-            PosixPath('/mnt/mmgen_autosign') (as currently configured)
+            ‘/mnt/mmgen_autosign’ (as currently configured)
   setup   - generate both wallet encryption key and temporary signing wallet
   wait    - start in loop mode: wait-mount-sign-unmount-wait
 
@@ -102,5 +102,5 @@
   Always remember to power off the signing machine when your signing session
   is over.
 
-  MMGEN v14.0.dev20              November 2023               MMGEN-AUTOSIGN(1)
+  MMGEN v14.0.0                  November 2023               MMGEN-AUTOSIGN(1)
 ```

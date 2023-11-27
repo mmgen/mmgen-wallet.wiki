@@ -464,5 +464,5 @@
   to delete your old hot wallets, make sure to do so securely using ‘shred’,
   ‘wipe’ or some other secure deletion utility.
 
-  MMGEN v14.0.dev20              November 2023              MMGEN-XMRWALLET(1)
+  MMGEN v14.0.0                  November 2023              MMGEN-XMRWALLET(1)
 ```

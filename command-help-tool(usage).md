@@ -186,5 +186,5 @@ EXAMPLES:
   Same as above, but supply input via STDIN:
   $ echo "deadbeefcafe" | mmgen-tool hexreverse -
 
-  MMGEN v14.0.dev20              November 2023            MMGEN-TOOL(USAGE)(1)
+  MMGEN v14.0.0                  November 2023            MMGEN-TOOL(USAGE)(1)
 ```

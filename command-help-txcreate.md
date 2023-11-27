@@ -98,5 +98,5 @@
 
       $ mmgen-txcreate S
 
-  MMGEN v14.0.dev20              November 2023               MMGEN-TXCREATE(1)
+  MMGEN v14.0.0                  November 2023               MMGEN-TXCREATE(1)
 ```

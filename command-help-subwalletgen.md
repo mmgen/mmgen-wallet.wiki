@@ -96,5 +96,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v14.0.dev20              November 2023            MMGEN-SUBWALLETGEN(1)
+  MMGEN v14.0.0                  November 2023            MMGEN-SUBWALLETGEN(1)
 ```
