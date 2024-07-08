@@ -148,13 +148,14 @@
 
   File utilities:
 
-    extract_key_from_geth_wallet - decrypt the encrypted private key in a Geth
-                                   keystore wallet, returning the decrypted key
-    find_incog_data              - Use an Incog ID to find hidden incognito
-                                   wallet data
-    rand2file                    - write ‘nbytes’ bytes of random data to
-                                   specified file (dd-style byte specifiers
-                                   supported)
+    decrypt_keystore      - decrypt the data in a keystore wallet, returning
+                            the decrypted data in binary format
+    decrypt_geth_keystore - decrypt the private key in a Geth keystore wallet,
+                            returning the decrypted key in hex format
+    find_incog_data       - Use an Incog ID to find hidden incognito wallet
+                            data
+    rand2file             - write ‘nbytes’ bytes of random data to specified
+                            file (dd-style byte specifiers supported)
 
   Key, address or subseed generation from an MMGen wallet:
 
@@ -197,5 +198,5 @@
 
   Type ‘mmgen-tool help <command>’ for help on a particular command
 
-  MMGEN v14.0.0                  November 2023                   MMGEN-TOOL(1)
+  MMGEN v14.1.0                  July 2024                       MMGEN-TOOL(1)
 ```

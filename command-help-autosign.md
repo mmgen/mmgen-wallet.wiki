@@ -5,9 +5,9 @@
   -h, --help            Print this help message
       --longhelp        Print help message for long options (common options)
   -c, --coins c         Coins to sign for (comma-separated list)
-  -C, --clean           Remove unneeded files on the removable device
   -I, --no-insert-check Don’t check for device insertion
-  -l, --led             Use status LED to signal standby, busy and error
+  -l, --seed-len N      Specify wallet seed length of ‘N’ bits (for setup only)
+  -L, --led             Use status LED to signal standby, busy and error
   -m, --mountpoint M    Specify an alternate mountpoint 'M'
                         (default: '/mnt/mmgen_autosign')
   -M, --mnemonic-fmt F  During setup, prompt for mnemonic seed phrase of format
@@ -27,10 +27,20 @@
 
                                  OPERATIONS
 
-  gen_key - generate the wallet encryption key and copy it to the mountpoint
-            ‘/mnt/mmgen_autosign’ (as currently configured)
-  setup   - generate both wallet encryption key and temporary signing wallet
-  wait    - start in loop mode: wait-mount-sign-unmount-wait
+  clean     - clean the removable device of unneeded files, removing only non-
+              essential data
+  gen_key   - generate the wallet encryption key and copy it to the removable
+              device mounted at mountpoint ‘/mnt/mmgen_autosign’ (as currently
+              configured)
+  setup     - generate both wallet encryption key and temporary signing wallet
+  xmr_setup - set up temporary Monero signing wallets.  This operation needn’t
+              be performed by the user directly in most cases, as Monero setup
+              is done by the ‘setup’ command when --xmrwallets is specified
+  wait      - start in loop mode: wait-mount-sign-unmount-wait
+  wipe_key  - wipe the wallet encryption key on the removable device, making
+              signing transactions or stealing the user’s seed impossible.
+              The operation is intended as a ‘kill switch’ and thus performed
+              without prompting
 
 
                                  USAGE NOTES
@@ -49,9 +59,7 @@
   ready for device insertion or removal.
 
   The removable device must have a partition labeled MMGEN_TX with a user-
-  writable root directory and a directory named ‘/tx’, where unsigned MMGen
-  transactions are placed.  Optionally, the directory ‘/msg’ may be created
-  and unsigned message files produced by ‘mmgen-msg’ placed there.
+  writable root directory.
 
   On both the signing and online machines the mountpoint ‘/mnt/mmgen_autosign’
   (as currently configured) must exist and ‘/etc/fstab’ must contain the
@@ -102,5 +110,5 @@
   Always remember to power off the signing machine when your signing session
   is over.
 
-  MMGEN v14.0.0                  November 2023               MMGEN-AUTOSIGN(1)
+  MMGEN v14.1.0                  July 2024                   MMGEN-AUTOSIGN(1)
 ```

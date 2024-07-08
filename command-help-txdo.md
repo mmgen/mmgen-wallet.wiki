@@ -4,7 +4,7 @@
   OPTIONS:
   -h, --help             Print this help message
       --longhelp         Print help message for long options (common options)
-  -a, --fee-adjust     f Adjust transaction fee by factor 'f' (see below)
+  -A, --fee-adjust     f Adjust transaction fee by factor 'f' (see below)
   -b, --brain-params l,p Use seed length 'l' and hash preset 'p' for
                          brainwallet input
   -B, --no-blank         Don't blank screen before displaying unspent outputs
@@ -46,7 +46,8 @@
   -p, --hash-preset    p Use the scrypt hash parameters defined by preset 'p'
                          for password hashing (default: '3')
   -P, --passwd-file    f Get MMGen wallet passphrase from file 'f'
-  -r, --rbf              Make transaction BIP 125 (replace-by-fee) replaceable
+  -R, --no-rbf           Make transaction non-replaceable (non-replace-by-fee
+                         according to BIP 125)
   -q, --quiet            Suppress warnings; overwrite files without prompting
   -u, --subseeds       n The number of subseed pairs to scan for (default: 100,
                          maximum: 1000000). Only the default or first supplied
@@ -164,5 +165,5 @@
 
       $ mmgen-txdo S
 
-  MMGEN v14.0.0                  November 2023                   MMGEN-TXDO(1)
+  MMGEN v14.1.0                  July 2024                       MMGEN-TXDO(1)
 ```

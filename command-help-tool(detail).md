@@ -808,12 +808,28 @@ Optional KEYWORD ARGS (type and default value shown in square brackets):
 
 ## <a id="a_6">File utilities:</a>
 
-### `mmgen-tool extract_key_from_geth_wallet`
+### `mmgen-tool decrypt_keystore`
 
 ```text
-Decrypt the encrypted private key in a Geth keystore wallet, returning the decrypted key
+Decrypt the data in a keystore wallet, returning the decrypted data in binary format
 
-USAGE: mmgen-tool [OPTS] extract_key_from_geth_wallet ARG [KEYWORD ARG]
+USAGE: mmgen-tool [OPTS] decrypt_keystore ARG [KEYWORD ARG]
+
+Required ARG (type shown in square brackets):
+
+  wallet_file [str]
+
+Optional KEYWORD ARG (type and default value shown in square brackets):
+
+  output_hex [bool=False]
+```
+
+### `mmgen-tool decrypt_geth_keystore`
+
+```text
+Decrypt the private key in a Geth keystore wallet, returning the decrypted key in hex format
+
+USAGE: mmgen-tool [OPTS] decrypt_geth_keystore ARG [KEYWORD ARG]
 
 Required ARG (type shown in square brackets):
 
@@ -1224,5 +1240,5 @@ Optional KEYWORD ARGS (type and default value shown in square brackets):
 ```
 
 ```text
-MMGEN v14.0.0                  November 2023              MMGEN-TOOL(DETAIL)(1)
+MMGEN v14.1.0                  July 2024                  MMGEN-TOOL(DETAIL)(1)
 ```

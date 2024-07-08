@@ -123,9 +123,10 @@ GENERAL USAGE INFORMATION FOR MMGEN-TOOL COMMANDS
 
   File utilities:
 
-    extract_key_from_geth_wallet wallet_file [str] check_addr [bool=True]
-    find_incog_data              filename [str] incog_id [str] keep_searching [bool=False]
-    rand2file                    outfile [str] nbytes [str] threads [int=4] silent [bool=False]
+    decrypt_keystore      wallet_file [str] output_hex [bool=False]
+    decrypt_geth_keystore wallet_file [str] check_addr [bool=True]
+    find_incog_data       filename [str] incog_id [str] keep_searching [bool=False]
+    rand2file             outfile [str] nbytes [str] threads [int=4] silent [bool=False]
 
 
   Key, address or subseed generation from an MMGen wallet:
@@ -186,5 +187,5 @@ EXAMPLES:
   Same as above, but supply input via STDIN:
   $ echo "deadbeefcafe" | mmgen-tool hexreverse -
 
-  MMGEN v14.0.0                  November 2023            MMGEN-TOOL(USAGE)(1)
+  MMGEN v14.1.0                  July 2024                MMGEN-TOOL(USAGE)(1)
 ```

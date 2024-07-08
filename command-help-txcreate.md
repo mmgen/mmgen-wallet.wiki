@@ -4,7 +4,10 @@
   OPTIONS:
   -h, --help            Print this help message
       --longhelp        Print help message for long options (common options)
-  -a, --fee-adjust   f  Adjust transaction fee by factor 'f' (see below)
+  -a, --autosign        Create a transaction for offline autosigning (see
+                        ‘mmgen-autosign’). The removable device is mounted and
+                        unmounted automatically
+  -A, --fee-adjust   f  Adjust transaction fee by factor 'f' (see below)
   -B, --no-blank        Don't blank screen before displaying unspent outputs
   -c, --comment-file f  Source the transaction's comment from file 'f'
   -C, --fee-estimate-confs c Desired number of confirmations for fee estimation
@@ -27,7 +30,8 @@
   -m, --minconf      n  Minimum number of confirmations required to spend
                         outputs (default: 1)
   -q, --quiet           Suppress warnings; overwrite files without prompting
-  -r, --rbf             Make transaction BIP 125 replaceable (replace-by-fee)
+  -R, --no-rbf          Make transaction non-replaceable (non-replace-by-fee
+                        according to BIP 125)
   -v, --verbose         Produce more verbose output
   -V, --vsize-adj    f  Adjust transaction's estimated vsize by factor 'f'
   -y, --yes             Answer 'yes' to prompts, suppress non-essential output
@@ -98,5 +102,5 @@
 
       $ mmgen-txcreate S
 
-  MMGEN v14.0.0                  November 2023               MMGEN-TXCREATE(1)
+  MMGEN v14.1.0                  July 2024                   MMGEN-TXCREATE(1)
 ```

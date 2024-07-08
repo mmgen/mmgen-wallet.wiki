@@ -2,10 +2,17 @@
   MMGEN-TXBUMP: Increase the fee on a replaceable (RBF) MMGen transaction,
                 creating a new transaction, and optionally sign and send the
                 new transaction
-  USAGE:        mmgen-txbump [opts] <MMGen TX file> [seed source] ...
+  USAGE:        mmgen-txbump [opts] [MMGen TX file] [seed source] ...
   OPTIONS:
   -h, --help             Print this help message
       --longhelp         Print help message for long options (common options)
+  -a, --autosign         Bump the most recent transaction created and sent with
+                         the --autosign option. The removable device is mounted
+                         and unmounted automatically.  The transaction file
+                         argument must be omitted.  Note that only sent trans-
+                         actions may be bumped with this option.  To redo an
+                         unsent --autosign transaction, first delete it using
+                         ‘mmgen-txsend --abort’ and then create a new one
   -b, --brain-params l,p Use seed length 'l' and hash preset 'p' for
                          brainwallet input
   -c, --comment-file   f Source the transaction's comment from file 'f'
@@ -87,5 +94,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v14.0.0                  November 2023                 MMGEN-TXBUMP(1)
+  MMGEN v14.1.0                  July 2024                     MMGEN-TXBUMP(1)
 ```

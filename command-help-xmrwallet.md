@@ -1,17 +1,16 @@
 ```text
   MMGEN-XMRWALLET: Perform various Monero wallet and transacting operations for
                    addresses in an MMGen XMR key-address file
-  USAGE:           mmgen-xmrwallet [opts] create | sync | list | dump | restore [xmr_keyaddrfile] [wallets]
+  USAGE:           mmgen-xmrwallet [opts] create | sync | list | view | listview | dump | restore [xmr_keyaddrfile] [wallets]
                    mmgen-xmrwallet [opts] label    [xmr_keyaddrfile] LABEL_SPEC
                    mmgen-xmrwallet [opts] new      [xmr_keyaddrfile] NEW_ADDRESS_SPEC
                    mmgen-xmrwallet [opts] transfer [xmr_keyaddrfile] TRANSFER_SPEC
-                   mmgen-xmrwallet [opts] sweep    [xmr_keyaddrfile] SWEEP_SPEC
+                   mmgen-xmrwallet [opts] sweep | sweep_all [xmr_keyaddrfile] SWEEP_SPEC
                    mmgen-xmrwallet [opts] submit   [TX_file]
                    mmgen-xmrwallet [opts] relay    <TX_file>
-                   mmgen-xmrwallet [opts] resubmit
+                   mmgen-xmrwallet [opts] resubmit | abort (for use with --autosign only)
                    mmgen-xmrwallet [opts] txview | txlist [TX_file] ...
-                   mmgen-xmrwallet [opts] export-outputs    [wallets]
-                   mmgen-xmrwallet [opts] import-key-images [wallets]
+                   mmgen-xmrwallet [opts] export-outputs | export-outputs-sign | import-key-images [wallets]
   OPTIONS:
   -h, --help                       Print this help message
       --longhelp                   Print help message for long options (common
@@ -21,17 +20,29 @@
                                    When this option is in effect, filename argu-
                                    ments must be omitted, as files are located
                                    automatically.
+  -f, --priority N                 Specify an integer priority ‘N’ for inclusion
+                                   of a transaction in the blockchain (higher
+                                   number means higher fee).  Valid parameters:
+                                   1=low 2=normal 3=high 4=highest.  If option
+                                   is omitted, the default priority will be used
+  -F, --full-address               Print addresses in full instead of truncating
   -m, --autosign-mountpoint P      Specify the autosign mountpoint (defaults to
                                    ‘/mnt/mmgen_autosign’, implies --autosign)
   -b, --rescan-blockchain          Rescan the blockchain if wallet fails to sync
   -d, --outdir D                   Save transaction files to directory 'D'
                                    instead of the working directory
   -D, --daemon H:P                 Connect to the monerod at HOST:PORT
-  -R, --tx-relay-daemon H:P[:H:P]  Relay transactions via a monerod specified by
-                                   HOST:PORT[:PROXY_HOST:PROXY_PORT]
+  -e, --skip-empty-accounts        Skip display of empty accounts in wallets
+                                   where applicable
+  -E, --skip-empty-addresses       Skip display of used empty addresses in
+                                   wallets where applicable
   -k, --use-internal-keccak-module Force use of the internal keccak module
   -p, --hash-preset P              Use scrypt hash preset 'P' for password
                                    hashing (default: '3')
+  -P, --rescan-spent               Perform a rescan of spent outputs.  Used only
+                                   with the ‘export-outputs-sign’ operation
+  -R, --tx-relay-daemon H:P[:H:P]  Relay transactions via a monerod specified by
+                                   HOST:PORT[:PROXY_IP:PROXY_PORT]
   -r, --restore-height H           Scan from height 'H' when creating wallets.
                                    Use special value ‘current’ to create empty
                                    wallet at current blockchain height.
@@ -56,8 +67,8 @@
   localhost at the default RPC port.
 
   If --tx-relay-daemon is specified, the monerod at HOST:PORT will be used to
-  relay any created transactions.  PROXY_HOST:PROXY_PORT, if specified, may
-  point to a SOCKS proxy, in which case HOST may be a Tor onion address.
+  relay any created transactions.  PROXY_IP:PROXY_PORT, if specified, may point
+  to a SOCKS proxy, in which case HOST may be a Tor onion address.
 
   All communications use the RPC protocol via SSL (HTTPS) or Tor.  RPC over
   plain HTTP is not supported.
@@ -67,28 +78,37 @@
 
   create    - create wallets for all or specified addresses in key-address file
   sync      - sync wallets for all or specified addresses in key-address file
+              and display a summary of accounts and balances
   list      - same as ‘sync’, but also list detailed address info for accounts
+  view      - display a summary of accounts and balances in offline mode.  May
+              be invoked without a running monerod
+  listview  - same as ‘view’, but also list detailed address info for accounts
   label     - set a label for an address
   new       - create a new account in a wallet, or a new address in an account
   transfer  - transfer specified XMR amount from specified wallet:account to
               specified address
   sweep     - sweep funds in specified wallet:account to new address in same
-              account or new account in another wallet
+              account, or new or specified account in another wallet
+  sweep_all - same as above, but sweep balances of all addresses in the account
   relay     - relay a transaction from a transaction file created using ‘sweep’
               or ‘transfer’ with the --no-relay option
   submit    - submit an autosigned transaction to a wallet and the network
   resubmit  - resubmit most recently submitted autosigned transaction (other
               actions are required: see Exporting Outputs below)
+  abort     - abort the current transaction created with --autosign.  The
+              transaction may be signed or unsigned
   txview    - display detailed information about a transaction file or files
   txlist    - same as above, but display terse information in tabular format
   dump      - produce JSON dumps of wallet metadata (accounts, addresses and
               labels) for a list or range of wallets
   restore   - same as ‘create’, but additionally restore wallet metadata from
               the corresponding JSON dump files created with ‘dump’
-  export-outputs    - export outputs of watch-only wallets for later import
-                      into their corresponding offline wallets
-  import-key-images - import key images signed by offline wallets into their
-                      corresponding watch-only wallets
+  export-outputs      - export outputs of watch-only wallets for import into
+                        their corresponding offline wallets
+  export-outputs-sign - same as above, plus request offline wallet to create
+                        signed key images for import by ‘import-key-images’
+  import-key-images   - import key images signed by offline wallets into their
+                        corresponding watch-only wallets
 
 
                              ‘LABEL’ OPERATION NOTES
@@ -107,10 +127,10 @@
 
       WALLET[:ACCOUNT][,"label text"]
 
-  where WALLET is a wallet number and ACCOUNT an account index.  If ACCOUNT is
-  omitted, a new account will be created in the wallet, otherwise a new address
-  will be created in the specified account.  An optional label text may be
-  appended to the spec following a comma.
+  where WALLET is a wallet number and ACCOUNT an account index.  If ACCOUNT
+  is omitted, a new account will be created in the wallet.  Otherwise a new
+  address will be created in the specified account.  An optional label text
+  may be appended to the spec following a comma.
 
 
                            ‘TRANSFER’ OPERATION NOTES
@@ -119,29 +139,35 @@
 
       SOURCE:ACCOUNT:ADDRESS,AMOUNT
 
-  where SOURCE is a wallet number; ACCOUNT the source account index; and ADDRESS
-  and AMOUNT the destination Monero address and XMR amount, respectively.
+  where SOURCE is a wallet number, ACCOUNT the source account index, ADDRESS
+  the destination Monero address and AMOUNT the XMR amount to be sent.
 
 
-                             ‘SWEEP’ OPERATION NOTES
+                      ‘SWEEP’ AND ‘SWEEP_ALL’ OPERATION NOTES
 
-  The sweep operation takes a SWEEP_SPEC arg with the following format:
+  The sweep and sweep_all operations take a SWEEP_SPEC arg with the following
+  format:
 
-      SOURCE:ACCOUNT[,DEST]
+      SOURCE:ACCOUNT[,DEST[:ACCOUNT]]
 
-  where SOURCE and DEST are wallet numbers and ACCOUNT an account index.
+  where SOURCE and DEST are wallet numbers and ACCOUNT account indices for the
+  respective wallets.
 
-  If DEST is omitted, a new address will be created in ACCOUNT of SOURCE and
-  all funds from ACCOUNT of SOURCE will be swept into it.
+  If DEST is omitted, a new address will be created in ACCOUNT of SOURCE, and
+  funds from ACCOUNT of SOURCE will be swept into it.
 
-  If DEST is included, all funds from ACCOUNT of SOURCE will be swept into a
-  newly created account in DEST, or the last existing account, if requested
-  by the user.
+  If DEST is included without its related ACCOUNT, funds from ACCOUNT of SOURCE
+  will be swept into a newly created account in DEST, or the last existing
+  account of DEST, if requested by the user.
 
-  The user is prompted before addresses are created or funds are transferred.
+  If both account indices are included, funds from ACCOUNT of SOURCE will be
+  swept into ACCOUNT of DEST.
 
-  Note that multiple sweep operations may be required to sweep all the funds
-  in an account.
+  The user is prompted before addresses are created or funds transferred.
+
+  With ‘sweep’, if the source account has more than one address with a balance,
+  the balance of a single randomly chosen address will be swept.  To sweep the
+  balances of all addresses in an account, use ‘sweep_all’.
 
 
                       ‘SUBMIT’ AND ‘RELAY’ OPERATION NOTES
@@ -368,25 +394,35 @@
   You might also need to do it, however, if an offline wallet is unable to sign
   a transaction due to missing outputs.
 
-  Export outputs from a wallet as follows (note that the --rescan-blockchain
-  option is required only after a ‘resubmit’ – otherwise it should be omitted):
-
-  $ mmgen-xmrwallet --autosign --rescan-blockchain export-outputs <wallet index>
-
   At the start of a new signing session, you must export outputs from ALL
   wallets you intend to transact with.  This is necessary because the offline
   signing wallets have just been created and know nothing about the state of
-  their watch-only counterparts.
+  their online counterparts.
 
-  Then insert the removable device on the offline machine to import the outputs
-  into the corresponding signing wallet(s) (and optionally redo any failed
-  transaction signing operation).  The signing wallet(s) will also create
-  signed key images.
+  Export outputs from a wallet as follows (for all wallets, omit the index):
 
-  Following a ‘resubmit’, you must then import the signed key images into your
-  online wallet as follows:
+  $ mmgen-xmrwallet --autosign export-outputs <wallet index>
+
+  Then insert the removable device on the offline machine.  This will import
+  the outputs into the corresponding signing wallet(s) (and optionally redo any
+  failed transaction signing operation).
+
+  Following a ‘resubmit’, use the ‘export-outputs-sign’ operation instead, and
+  add the --rescan-spent option:
+
+  $ mmgen-xmrwallet --autosign --rescan-spent export-outputs-sign <wallet index>
+
+  Here the offline signing wallet(s) will also create signed key images. Insert
+  the removable device on your online machine and import the signed key images
+  into your online wallet as follows:
 
   $ mmgen-xmrwallet --autosign import-key-images
+
+  Usually, this is all that is required.  However, if your wallet continues to
+  show an incorrect balance after the import operation, you’ll need to re-run
+  ‘export-outputs-sign’ with the --rescan-blockchain option, followed by another
+  offline signing and online key image import.  Note that blockchain rescans can
+  take a long time, so patience is required here.
 
 
              Replacing Existing Hot Wallets with Watch-Only Wallets
@@ -443,7 +479,7 @@
 
   Once your watch-only wallets are synced, you need to export their outputs:
 
-  $ mmgen-xmrwallet --autosign export-outputs
+  $ mmgen-xmrwallet --autosign export-outputs-sign
 
   Now insert the removable device on the offline machine and wait until the LED
   stops flashing (or ‘safe to extract’).  The wallet outputs are now imported
@@ -464,5 +500,5 @@
   to delete your old hot wallets, make sure to do so securely using ‘shred’,
   ‘wipe’ or some other secure deletion utility.
 
-  MMGEN v14.0.0                  November 2023              MMGEN-XMRWALLET(1)
+  MMGEN v14.1.0                  July 2024                  MMGEN-XMRWALLET(1)
 ```
