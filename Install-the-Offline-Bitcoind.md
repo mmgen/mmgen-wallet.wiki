@@ -7,7 +7,7 @@ After installation, locate the bitcoind executable, place it on your execution
 path and start it with the command:
 
 ```text
-$ bitcoind -daemon -maxconnections=0 --deprecatedrpc=create_bdb
+$ bitcoind -daemon -maxconnections=0
 ```
 
 Note that in the absence of a blockchain the daemon starts very quickly and
