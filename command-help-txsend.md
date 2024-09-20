@@ -18,5 +18,5 @@
   -v, --verbose   Be more verbose
   -y, --yes       Answer 'yes' to prompts, suppress non-essential output
 
-  MMGEN v14.1.0                  July 2024                     MMGEN-TXSEND(1)
+  MMGEN v15.0.0                  September 2024                MMGEN-TXSEND(1)
 ```

@@ -79,5 +79,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v14.1.0                  July 2024                     MMGEN-TXSIGN(1)
+  MMGEN v15.0.0                  September 2024                MMGEN-TXSIGN(1)
 ```

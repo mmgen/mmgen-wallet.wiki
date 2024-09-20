@@ -403,8 +403,8 @@ syncing the blockchain will be painfully slow.
 
 Congratulations, your installation is now complete, and you can proceed to
 [**Getting Started with MMGen Wallet**][gs].  Note that all features supported
-by MMGen Wallet on Linux, except for [autosigning][ax], are now supported on
-MSYS2 too.  Please be aware of the following, however:
+by MMGen Wallet on Linux and macOS, except for [autosigning][ax], are now
+supported on MSYS2 too.  Please be aware of the following, however:
 
 + Non-ASCII filenames cannot be used with the `mmgen-xmrwallet` utility.  This
   is an issue with the Monero wallet RPC daemon rather than MMGen.

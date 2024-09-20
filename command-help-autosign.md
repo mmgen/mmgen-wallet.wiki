@@ -13,6 +13,11 @@
   -M, --mnemonic-fmt F  During setup, prompt for mnemonic seed phrase of format
                         'F' (choices: 'mmgen','bip39'; default: 'mmgen')
   -n, --no-summary      Don’t print a transaction summary
+  -r, --macos-ramdisk-size S  Set the size (in MB) of the ramdisk used to store
+                        the offline signing wallet(s) on macOS machines.  By
+                        default, a runtime-calculated value will be used. This
+                        option is of interest only for setups with unusually
+                        large Monero wallets
   -s, --stealth-led     Stealth LED mode - signal busy and error only, and only
                         after successful authorization.
   -S, --full-summary    Print a full summary of each signed transaction after
@@ -32,10 +37,19 @@
   gen_key   - generate the wallet encryption key and copy it to the removable
               device mounted at mountpoint ‘/mnt/mmgen_autosign’ (as currently
               configured)
-  setup     - generate both wallet encryption key and temporary signing wallet
-  xmr_setup - set up temporary Monero signing wallets.  This operation needn’t
-              be performed by the user directly in most cases, as Monero setup
-              is done by the ‘setup’ command when --xmrwallets is specified
+  setup     - full setup: run ‘gen_key’ and create temporary signing wallet(s)
+              for all configured coins
+  xmr_setup - set up Monero temporary signing wallet(s).  Not required during
+              normal operation: use ‘setup’ with --xmrwallets instead
+  macos_ramdisk_setup - set up the ramdisk used for storing the temporary signing
+              wallet(s) (macOS only).  Required only when creating the wallet(s)
+              manually, without ‘setup’
+  macos_ramdisk_delete - delete the macOS ramdisk
+  disable_swap - disable disk swap to prevent potentially sensitive data in
+              volatile memory from being swapped to disk.  Applicable only when
+              creating temporary signing wallet(s) manually, without ‘setup’
+  enable_swap - reenable disk swap.  For testing only, should not be invoked in
+              a production environment
   wait      - start in loop mode: wait-mount-sign-unmount-wait
   wipe_key  - wipe the wallet encryption key on the removable device, making
               signing transactions or stealing the user’s seed impossible.
@@ -58,12 +72,13 @@
   the status LED indicates whether the program is busy or in standby mode, i.e.
   ready for device insertion or removal.
 
-  The removable device must have a partition labeled MMGEN_TX with a user-
-  writable root directory.
+  The removable device must have a partition with a filesystem labeled MMGEN_TX
+  and a user-writable root directory.  For interoperability between OS-es, it’s
+  recommended to use the exFAT file system.
 
   On both the signing and online machines the mountpoint ‘/mnt/mmgen_autosign’
-  (as currently configured) must exist and ‘/etc/fstab’ must contain the
-  following entry:
+  (as currently configured) must exist.  Linux (not macOS) machines must have
+  an ‘/etc/fstab’ with the following entry:
 
       LABEL=MMGEN_TX /mnt/mmgen_autosign auto noauto,user 0 0
 
@@ -89,7 +104,7 @@
   be created in this way and used for signing (note, however, that for XMR
   operations only one wallet is supported).
 
-  Autosigning is currently available only on Linux-based platforms.
+  Autosigning is currently supported on Linux and macOS only.
 
 
                                  SECURITY NOTE
@@ -110,5 +125,5 @@
   Always remember to power off the signing machine when your signing session
   is over.
 
-  MMGEN v14.1.0                  July 2024                   MMGEN-AUTOSIGN(1)
+  MMGEN v15.0.0                  September 2024              MMGEN-AUTOSIGN(1)
 ```

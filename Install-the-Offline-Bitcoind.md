@@ -1,7 +1,7 @@
 The bitcoin daemon on the **offline machine** is used solely for signing
 transactions and is therefore run without a blockchain.  The binary included
-in the Bitcoin Core release is just fine for this purpose.  Windows and Linux
-binaries can be obtained [here][00] or [here][01].
+in the Bitcoin Core release is just fine for this purpose.  Binaries for your
+platform can be obtained [here][00] or [here][01].
 
 After installation, locate the bitcoind executable, place it on your execution
 path and start it with the command:

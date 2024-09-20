@@ -25,5 +25,5 @@
     wallet_cli      - execute a wallet RPC call with supplied arguments (wallet
                       is first argument)
 
-  MMGEN v14.1.0                  July 2024                    MMGEN-REGTEST(1)
+  MMGEN v15.0.0                  September 2024               MMGEN-REGTEST(1)
 ```

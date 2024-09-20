@@ -11,7 +11,7 @@ are performed via the `/` key.
 
 > #### [Install on Microsoft Windows](Install-MMGen-Wallet-on-Microsoft-Windows)
 
-> #### [Install on Debian, Ubuntu, Raspbian, Armbian or Arch Linux](Install-MMGen-Wallet-on-Linux)
+> #### [Install on Linux or macOS](Install-MMGen-Wallet-on-Linux-or-macOS)
 
 
 ### Using MMGen Wallet

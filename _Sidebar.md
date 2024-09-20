@@ -3,7 +3,7 @@
 #### Download/Install
 
 * [Install on Microsoft Windows][1]
-* [Install on Debian, Ubuntu, Raspbian, Armbian or Arch Linux][2]
+* [Install on Linux or macOS][2]
 
 #### Using MMGen Wallet
 
@@ -18,7 +18,7 @@
 * [Tool API][11]
 
 [1]: Install-MMGen-Wallet-on-Microsoft-Windows
-[2]: Install-MMGen-Wallet-on-Linux
+[2]: Install-MMGen-Wallet-on-Linux-or-macOS
 [3]: Getting-Started-with-MMGen-Wallet
 [4]: MMGen-Wallet-Quick-Start-with-Regtest-Mode
 [5]: MMGen-command-help
