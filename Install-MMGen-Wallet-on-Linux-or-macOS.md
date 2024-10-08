@@ -41,7 +41,7 @@ invoked as user.
 $ python3 -m pip install --upgrade pip setuptools build wheel
 ```
 
-### Install MMGen:
+### Install MMGen Wallet:
 
 #### Stable version:
 
