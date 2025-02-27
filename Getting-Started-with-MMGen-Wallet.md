@@ -1150,7 +1150,7 @@ $ python3 -m pip install user --upgrade dist/*.whl
 [08]: Install-Bitcoind
 [09]: Altcoin-and-Forkcoin-Support
 [ax]: Altcoin-and-Forkcoin-Support#a_xmr
-[cp]: https://gitlab.com/MMGen/mmgen-wallet/-/commits/master
+[cp]: ../commits/master
 [mx]: command-help-xmrwallet
 [li]: Install-MMGen-Wallet-on-Linux-or-macOS
 [wi]: Install-MMGen-Wallet-on-Microsoft-Windows

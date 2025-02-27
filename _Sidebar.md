@@ -21,7 +21,7 @@
 [2]: Install-MMGen-Wallet-on-Linux-or-macOS
 [3]: Getting-Started-with-MMGen-Wallet
 [4]: MMGen-Wallet-Quick-Start-with-Regtest-Mode
-[5]: MMGen-command-help
+[5]: MMGen-Wallet-command-help
 [6]: Recovering-Your-Keys-Without-the-MMGen-Wallet-Software
 [7]: Altcoin-and-Forkcoin-Support
 [8]: Subwallets
