@@ -1,8 +1,8 @@
 ## MMGen Wallet — Main Documentation Page
 
-This wiki documents the [stable version][sv] of MMGen Wallet.  A more up-to-date
-version of this documentation describing features not yet merged into the stable
-version can be found in the [`doc/wiki`][rd] subdirectory of the repository.
+This wiki documents the [stable version][sv] of MMGen Wallet.  More up-to-date
+documentation describing features not yet available in the stable version can
+be found in the [`doc/wiki`][rd] subdirectory of the MMGen Wallet repo.
 
 Additional descriptions of new features, along with helpful examples, can also
 be found in the [commit log][cn].  To search the commit log locally, `cd` to the
