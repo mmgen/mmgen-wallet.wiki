@@ -3,7 +3,9 @@
   USAGE:        mmgen-txsign [opts] <transaction file>... [seed source]...
   OPTIONS:
   -h, --help            Print this help message
-      --longhelp        Print help message for long options (common options)
+      --longhelp        Print help message for long (global) options
+  -a, --autosign        Sign a transaction created for offline autosigning (see
+                        ‘mmgen-autosign’)
   -b, --brain-params l,p Use seed length 'l' and hash preset 'p' for
                         brainwallet input
   -d, --outdir       d  Specify an alternate directory 'd' for output
@@ -37,12 +39,14 @@
                         wallet is scanned for subseeds.
   -v, --verbose         Produce more verbose output
   -V, --vsize-adj    f  Adjust transaction's estimated vsize by factor 'f'
+  -W, --allow-non-wallet-swap Allow signing of swap transactions that send funds
+                        to non-wallet addresses
   -y, --yes             Answer 'yes' to prompts, suppress non-essential output
 
 
   Transactions may contain both MMGen or non-MMGen input addresses.
 
-  To sign non-MMGen inputs, a bitcoind wallet dump or flat key list is used
+  To sign non-MMGen inputs, a coin daemon wallet dump or flat key list is used
   as the key source (--keys-from-file option).
 
   To sign MMGen inputs, key data is generated from a seed as with the
@@ -63,6 +67,7 @@
   Seed source files must have the canonical extensions listed in the 'FileExt'
   column below:
 
+
   FMT CODES:
 
     Format             FileExt   Valid codes
@@ -79,5 +84,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v15.0.0                  September 2024                MMGEN-TXSIGN(1)
+  MMGEN-WALLET 16.0.0            September 2025                MMGEN-TXSIGN(1)
 ```

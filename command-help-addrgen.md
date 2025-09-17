@@ -4,7 +4,7 @@
   USAGE:         mmgen-addrgen [opts] [seed source] <index list or range(s)>
   OPTIONS:
   -h, --help            Print this help message
-      --longhelp        Print help message for long options (common options)
+      --longhelp        Print help message for long (global) options
   -c, --print-checksum  Print address list checksum and exit
   -d, --outdir       d  Output files to directory 'd' instead of working dir
   -e, --echo-passphrase Echo passphrase or mnemonic to screen upon entry
@@ -39,15 +39,6 @@
   range(s).
 
   If available, the libsecp256k1 library will be used for address generation.
-
-  ADDRESS TYPES:
-    'L','legacy'      - Legacy uncompressed address
-    'C','compressed'  - Compressed P2PKH address
-    'S','segwit'      - Segwit P2SH-P2WPKH address
-    'B','bech32'      - Native Segwit (Bech32) address
-    'E','ethereum'    - Ethereum address
-    'Z','zcash_z'     - Zcash z-address
-    'M','monero'      - Monero address
 
 
                         NOTES FOR ALL GENERATOR COMMANDS
@@ -99,6 +90,21 @@
   with brainwallets.  For a brainwallet passphrase to generate the correct
   seed, the same seed length and hash preset parameters must always be used.
 
+
+  ADDRESS TYPES:
+
+    Code Type           Description
+    ---- ----           -----------
+    ‘L’  legacy       - Legacy uncompressed address
+    ‘C’  compressed   - Compressed P2PKH address
+    ‘S’  segwit       - Segwit P2SH-P2WPKH address
+    ‘B’  bech32       - Native Segwit (Bech32) address
+    ‘X’  bech32x      - Cross-chain Bech32 address
+    ‘E’  ethereum     - Ethereum address
+    ‘Z’  zcash_z      - Zcash z-address
+    ‘M’  monero       - Monero address
+
+
   FMT CODES:
 
     Format             FileExt   Valid codes
@@ -115,5 +121,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v15.0.0                  September 2024               MMGEN-ADDRGEN(1)
+  MMGEN-WALLET 16.0.0            September 2025               MMGEN-ADDRGEN(1)
 ```

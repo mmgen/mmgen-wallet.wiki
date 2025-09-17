@@ -3,7 +3,7 @@
   USAGE:         mmgen-passchg [opts] [infile]
   OPTIONS:
   -h, --help            Print this help message
-      --longhelp        Print help message for long options (common options)
+      --longhelp        Print help message for long (global) options
   -d, --outdir       d  Output files to directory 'd' instead of working dir
   -e, --echo-passphrase Echo passphrases and other user input to screen
   -f, --force-update    Force update of wallet even if nothing has changed
@@ -36,6 +36,7 @@
   trailing space are ignored.  This permits reading passphrase or brainwallet
   data from a multi-line file with free spacing and indentation.
 
+
   FMT CODES:
 
     Format             FileExt   Valid codes
@@ -52,5 +53,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v15.0.0                  September 2024               MMGEN-PASSCHG(1)
+  MMGEN-WALLET 16.0.0            September 2025               MMGEN-PASSCHG(1)
 ```

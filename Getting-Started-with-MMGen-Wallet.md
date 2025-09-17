@@ -48,8 +48,8 @@ commands and filenames) will speed up your work at the command line greatly.
 
 The examples in this tutorial are geared towards Bitcoin, but with some
 modification they may be used with altcoins and forkcoins for which MMGen
-Wallet supports transaction operations (BCH, LTC, ETH, ETC and XMR as of this
-writing).  See [Altcoin-and-Forkcoin-Support][09] for more details.
+Wallet supports transaction operations (BCH, LTC, ETH, ETC, RUNE and XMR as of
+this writing).  See [Altcoin-and-Forkcoin-Support][09] for more details.
 
 #### <a id="a_iv">Invocation</a>
 
@@ -170,8 +170,8 @@ overestimated.
 
 ### <a id="a_tr">Transacting</a>
 
-*The following transacting information is applicable to BTC, BCH, LTC, ETH and
-ETC.  For transacting with Monero, consult [Altcoin-and-Forkcoin-Support][ax]
+*The following transacting information is applicable to BTC, BCH, LTC, ETH, ETC
+and RUNE. For transacting with Monero, consult [Altcoin-and-Forkcoin-Support][x]
 and the [`mmgen-xmrwallet`][mx] help screen.*
 
 #### <a id="a_ga">Generate addresses (offline computer)</a>
@@ -326,7 +326,7 @@ the Bitcoin network.  If you send 0.1, 0.2, 0.3 and 0.4 BTC respectively, your
 address listing will look like this after the transactions have confirmed:
 
 ```text
-$ mmgen-tool listaddresses showempty=0
+$ mmgen-tool listaddresses
 MMGenID       Address                             Comment    Balance
 89ABCDEF:S:1  36bNmyYISiptuvJG3X7MPwiiS4HYvD7ksE  Donations    0.1
 89ABCDEF:S:2  3AmkUxrfy5dMrfmeYwTxLxfIswUCcpeysc  Storage 1    0.2
@@ -453,7 +453,7 @@ Once the transaction is broadcast to the network and confirmed, your address
 listing should look something like this:
 
 ```text
-$ mmgen-tool listaddresses showempty=0
+$ mmgen-tool listaddresses
 MMGenID       Address                             Comment    Balance
 89ABCDEF:S:1  36bNmyYISiptuvJG3X7MPwiiS4HYvD7ksE  Donations    0.1
 89ABCDEF:S:3  3HgYCsfqYzIg7LVVfDTp7gYJocJEiDAy6N  Storage 2    0.3
@@ -1127,7 +1127,7 @@ $ python3 -m pip install user --upgrade dist/*.whl
 [07]: command-help-autosign
 [08]: Install-Bitcoind
 [09]: Altcoin-and-Forkcoin-Support
-[ax]: Altcoin-and-Forkcoin-Support#a_xmr
+[x]:  Altcoin-and-Forkcoin-Support#a_xmr
 [cp]: ../commits/master
 [mx]: command-help-xmrwallet
 [li]: Install-MMGen-Wallet-on-Linux-or-macOS

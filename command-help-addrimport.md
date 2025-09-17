@@ -3,7 +3,7 @@
   USAGE:            mmgen-addrimport [opts] [MMGen address file]
   OPTIONS:
   -h, --help         Print this help message
-      --longhelp     Print help message for long options (common options)
+      --longhelp     Print help message for long (global) options
   -a, --address a    Import the single coin address 'a'
   -b, --batch        Import all addresses in one RPC call
   -l, --addrlist     Address source is a flat list of non-MMGen coin addresses
@@ -31,5 +31,5 @@
 
   It’s recommended to use ‘--rpc-backend=aio’ with ‘--rescan’.
 
-  MMGEN v15.0.0                  September 2024            MMGEN-ADDRIMPORT(1)
+  MMGEN-WALLET 16.0.0            September 2025            MMGEN-ADDRIMPORT(1)
 ```

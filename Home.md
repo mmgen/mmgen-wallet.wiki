@@ -16,6 +16,8 @@ within the pager are performed via the `/` key.
 
 > #### [Install on Linux or macOS](wiki/Install-MMGen-Wallet-on-Linux-or-macOS)
 
+> #### [Install on Nix/NixOS](wiki/Install-MMGen-Wallet-on-Nix)
+
 
 ### Using MMGen Wallet
 

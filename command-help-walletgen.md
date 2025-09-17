@@ -3,7 +3,7 @@
   USAGE:           mmgen-walletgen [opts]
   OPTIONS:
   -h, --help            Print this help message
-      --longhelp        Print help message for long options (common options)
+      --longhelp        Print help message for long (global) options
   -d, --outdir       d  Output files to directory 'd' instead of working dir
   -e, --echo-passphrase Echo passphrases and other user input to screen
   -o, --out-fmt      f  Output to wallet format 'f' (see FMT CODES below)
@@ -37,6 +37,7 @@
   with brainwallets.  For a brainwallet passphrase to generate the correct
   seed, the same seed length and hash preset parameters must always be used.
 
+
   FMT CODES:
 
     Format             FileExt   Valid codes
@@ -53,5 +54,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v15.0.0                  September 2024             MMGEN-WALLETGEN(1)
+  MMGEN-WALLET 16.0.0            September 2025             MMGEN-WALLETGEN(1)
 ```

@@ -13,8 +13,7 @@
                    mmgen-xmrwallet [opts] export-outputs | export-outputs-sign | import-key-images [wallets]
   OPTIONS:
   -h, --help                       Print this help message
-      --longhelp                   Print help message for long options (common
-                                   options)
+      --longhelp                   Print help message for long (global) options
   -a, --autosign                   Use appropriate outdir and other params for
                                    autosigning operations (implies --watch-only).
                                    When this option is in effect, filename argu-
@@ -500,5 +499,5 @@
   to delete your old hot wallets, make sure to do so securely using ‘shred’,
   ‘wipe’ or some other secure deletion utility.
 
-  MMGEN v15.0.0                  September 2024             MMGEN-XMRWALLET(1)
+  MMGEN-WALLET 16.0.0            September 2025             MMGEN-XMRWALLET(1)
 ```

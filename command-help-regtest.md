@@ -3,7 +3,7 @@
   USAGE:         mmgen-regtest [opts] <command>
   OPTIONS:
   -h, --help          Print this help message
-      --longhelp      Print help message for long options (common options)
+      --longhelp      Print help message for long (global) options
   -b, --bdb-wallet    Create and use a legacy Berkeley DB coin daemon wallet
   -e, --empty         Don't fund Bob and Alice's wallets on setup
   -n, --setup-no-stop-daemon  Don't stop daemon after setup is finished
@@ -25,5 +25,5 @@
     wallet_cli      - execute a wallet RPC call with supplied arguments (wallet
                       is first argument)
 
-  MMGEN v15.0.0                  September 2024               MMGEN-REGTEST(1)
+  MMGEN-WALLET 16.0.0            September 2025               MMGEN-REGTEST(1)
 ```

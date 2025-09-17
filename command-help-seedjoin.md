@@ -4,7 +4,7 @@
   USAGE:          mmgen-seedjoin [options] share1 share2 [...shareN]
   OPTIONS:
   -h, --help            Print this help message
-      --longhelp        Print help message for long options (common options)
+      --longhelp        Print help message for long (global) options
   -d, --outdir       d  Output file to directory 'd' instead of working dir
   -e, --echo-passphrase Echo passphrases and other user input to screen
   -i, --id-str       s  ID String of split (required for master share join only)
@@ -45,6 +45,7 @@
   trailing space are ignored.  This permits reading passphrase or brainwallet
   data from a multi-line file with free spacing and indentation.
 
+
   FMT CODES:
 
     Format             FileExt   Valid codes
@@ -61,5 +62,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v15.0.0                  September 2024              MMGEN-SEEDJOIN(1)
+  MMGEN-WALLET 16.0.0            September 2025              MMGEN-SEEDJOIN(1)
 ```

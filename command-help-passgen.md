@@ -4,7 +4,7 @@
   USAGE:         mmgen-passgen [opts] [seed source] <ID string> <index list or range(s)>
   OPTIONS:
   -h, --help            Print this help message
-      --longhelp        Print help message for long options (common options)
+      --longhelp        Print help message for long (global) options
   -d, --outdir       d  Output files to directory 'd' instead of working dir
   -e, --echo-passphrase Echo passphrase or mnemonic to screen upon entry
   -f, --passwd-fmt   f  Generate passwords of format 'f'.  Default: b58.
@@ -33,7 +33,7 @@
                              NOTES FOR THIS COMMAND
 
   ID string must be a valid UTF-8 string not longer than 256 characters and
-  not containing the symbols ' ', ':', '/', '\'.
+  not containing the symbols ' ", ":", "/", "\'.
 
   Password indexes are given as a comma-separated list and/or hyphen-separated
   range(s).
@@ -84,6 +84,7 @@
   with brainwallets.  For a brainwallet passphrase to generate the correct
   seed, the same seed length and hash preset parameters must always be used.
 
+
   FMT CODES:
 
     Format             FileExt   Valid codes
@@ -100,5 +101,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v15.0.0                  September 2024               MMGEN-PASSGEN(1)
+  MMGEN-WALLET 16.0.0            September 2025               MMGEN-PASSGEN(1)
 ```

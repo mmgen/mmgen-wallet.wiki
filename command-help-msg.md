@@ -7,7 +7,7 @@
              mmgen-msg [opts] export MESSAGE_FILE [MMGen ID]
   OPTIONS:
   -h, --help           Print this help message
-      --longhelp       Print help message for long options (common options)
+      --longhelp       Print help message for long (global) options
   -d, --outdir d       Output file to directory 'd' instead of working dir
   -t, --msghash-type T Specify the message hash type.  Supported values:
                        'eth_sign' (ETH default), 'raw' (non-ETH default)
@@ -30,22 +30,25 @@
   The `create` operation takes one or more ADDRESS_SPEC arguments with the
   following format:
 
-      SEED_ID:ADDR_TYPE:ADDR_IDX_SPEC
+      SEED_ID:ADDRTYPE_CODE:ADDR_IDX_SPEC
 
-  where ADDR_TYPE is an address type letter from the list below, and
-  ADDR_IDX_SPEC is a comma-separated list of address indexes or hyphen-
-  separated address index ranges.
+  where ADDRTYPE_CODE is a one-letter address type code from the list below, and
+  ADDR_IDX_SPEC is a comma-separated list of address indexes or hyphen-separated
+  address index ranges.
 
 
-                                  ADDRESS TYPES
+  ADDRESS TYPES:
 
-    'L','legacy'      - Legacy uncompressed address
-    'C','compressed'  - Compressed P2PKH address
-    'S','segwit'      - Segwit P2SH-P2WPKH address
-    'B','bech32'      - Native Segwit (Bech32) address
-    'E','ethereum'    - Ethereum address
-    'Z','zcash_z'     - Zcash z-address
-    'M','monero'      - Monero address
+    Code Type           Description
+    ---- ----           -----------
+    ‘L’  legacy       - Legacy uncompressed address
+    ‘C’  compressed   - Compressed P2PKH address
+    ‘S’  segwit       - Segwit P2SH-P2WPKH address
+    ‘B’  bech32       - Native Segwit (Bech32) address
+    ‘X’  bech32x      - Cross-chain Bech32 address
+    ‘E’  ethereum     - Ethereum address
+    ‘Z’  zcash_z      - Zcash z-address
+    ‘M’  monero       - Monero address
 
 
                                       NOTES
@@ -104,5 +107,5 @@
   Verify and display the exported JSON signature data:
   $ mmgen-msg verify signatures.json
 
-  MMGEN v15.0.0                  September 2024                   MMGEN-MSG(1)
+  MMGEN-WALLET 16.0.0            September 2025                   MMGEN-MSG(1)
 ```

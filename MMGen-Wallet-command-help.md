@@ -1,6 +1,7 @@
 * [mmgen-addrgen](command-help-addrgen)
 * [mmgen-addrimport](command-help-addrimport)
 * [mmgen-autosign](command-help-autosign)
+* [mmgen-cli](command-help-cli)
 * [mmgen-keygen](command-help-keygen)
 * [mmgen-msg](command-help-msg)
 * [mmgen-passchg](command-help-passchg)
@@ -9,6 +10,8 @@
 * [mmgen-seedjoin](command-help-seedjoin)
 * [mmgen-seedsplit](command-help-seedsplit)
 * [mmgen-subwalletgen](command-help-subwalletgen)
+* [mmgen-swaptxcreate](command-help-swaptxcreate)
+* [mmgen-swaptxdo](command-help-swaptxdo)
 * [mmgen-tool](command-help-tool)
 * [mmgen-tool (usage)][u]
 * [mmgen-tool (detailed usage)][d]

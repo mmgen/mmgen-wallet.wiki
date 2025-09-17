@@ -1,11 +1,11 @@
 ```text
-  MMGEN-TXBUMP: Increase the fee on a replaceable (RBF) MMGen transaction,
-                creating a new transaction, and optionally sign and send the
-                new transaction
+  MMGEN-TXBUMP: Create, and optionally send and sign, a replacement transaction
+                on supporting networks
   USAGE:        mmgen-txbump [opts] [MMGen TX file] [seed source] ...
+                mmgen-txbump [opts] [ADDR,AMT ... | DATA_SPEC] ADDR [MMGen TX file] [seed source] ...
   OPTIONS:
   -h, --help             Print this help message
-      --longhelp         Print help message for long options (common options)
+      --longhelp         Print help message for long (global) options
   -a, --autosign         Bump the most recent transaction created and sent with
                          the --autosign option. The removable device is mounted
                          and unmounted automatically.  The transaction file
@@ -19,7 +19,7 @@
   -d, --outdir         d Specify an alternate directory 'd' for output
   -e, --echo-passphrase  Print passphrase to screen when typing it
   -f, --fee            f Transaction fee, as a decimal BTC amount or as
-                         satoshis per byte (an integer followed by 's').
+                         satoshis per byte (an integer followed by ‘s’).
                          See FEE SPECIFICATION below.
   -H, --hidden-incog-input-params f,o  Read hidden incognito data from file
                         'f' at offset 'o' (comma-separated)
@@ -44,20 +44,45 @@
   -q, --quiet            Suppress warnings; overwrite files without prompting
   -s, --send             Sign and send the transaction (the default if seed
                          data is provided)
+  -T, --txhex-idx N      Send only part ‘N’ of a multi-part transaction.
+                         Indexing begins with one.
   -v, --verbose          Produce more verbose output
-  -y, --yes             Answer 'yes' to prompts, suppress non-essential output
+  -W, --allow-non-wallet-swap Allow signing of swap transactions that send funds
+                         to non-wallet addresses
+  -x, --proxy P          Fetch the swap quote via SOCKS5h proxy ‘P’ (host:port).
+                         Use special value ‘env’ to honor *_PROXY environment
+                         vars instead.
+  -y, --yes              Answer 'yes' to prompts, suppress non-essential output
   -z, --show-hash-presets Show information on available hash presets
+
+
+  With --autosign, the TX file argument is omitted, and the last submitted TX
+  file on the removable device will be used.
+
+  If no outputs are specified, the original outputs will be used for the
+  replacement transaction, otherwise a new transaction will be created with the
+  outputs listed on the command line.  The syntax for the output arguments is
+  identical to that of ‘mmgen-txcreate’.
+
+  The user should take care to select a fee sufficient to ensure the original
+  transaction is replaced in the mempool.
+
+  When bumping a swap transaction, the swap protocol’s quote server on the
+  Internet must be reachable either directly or via the SOCKS5 proxy specified
+  with the --proxy option.  To improve privacy, it’s recommended to proxy
+  requests to the quote server via Tor or some other anonymity network.
 
 
                                  FEE SPECIFICATION
 
   Transaction fees, both on the command line and at the interactive prompt, may
-  be specified as either absolute BTC amounts, using a plain decimal number, or
-  as satoshis per byte, using an integer followed by 's', for satoshi.
+  be specified as either absolute coin amounts, using a plain decimal number, or
+  as satoshis per byte, using an integer followed by ‘s’, for satoshi.
+
 
   Transactions may contain both MMGen or non-MMGen input addresses.
 
-  To sign non-MMGen inputs, a bitcoind wallet dump or flat key list is used
+  To sign non-MMGen inputs, a coin daemon wallet dump or flat key list is used
   as the key source (--keys-from-file option).
 
   To sign MMGen inputs, key data is generated from a seed as with the
@@ -78,6 +103,7 @@
   Seed source files must have the canonical extensions listed in the 'FileExt'
   column below:
 
+
   FMT CODES:
 
     Format             FileExt   Valid codes
@@ -94,5 +120,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN v15.0.0                  September 2024                MMGEN-TXBUMP(1)
+  MMGEN-WALLET 16.0.0            September 2025                MMGEN-TXBUMP(1)
 ```
