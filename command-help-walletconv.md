@@ -1,6 +1,8 @@
 ```text
   MMGEN-WALLETCONV: Convert the default or specified MMGen wallet from one format to another
-  USAGE:            mmgen-walletconv [opts] [infile]
+
+  USAGE: mmgen-walletconv [opts] [infile]
+
   OPTIONS:
   -h, --help            Print this help message
       --longhelp        Print help message for long (global) options
@@ -39,6 +41,7 @@
   trailing space are ignored.  This permits reading passphrase or brainwallet
   data from a multi-line file with free spacing and indentation.
 
+
   BRAINWALLET NOTE:
 
   To thwart dictionary attacks, it’s recommended to use a strong hash preset
@@ -62,5 +65,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN-WALLET 16.0.0            September 2025            MMGEN-WALLETCONV(1)
+  MMGEN-WALLET 16.1.0            May 2026                  MMGEN-WALLETCONV(1)
 ```

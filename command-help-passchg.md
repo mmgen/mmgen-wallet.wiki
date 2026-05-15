@@ -1,6 +1,8 @@
 ```text
   MMGEN-PASSCHG: Change the passphrase, hash preset or label of the default or specified MMGen wallet
-  USAGE:         mmgen-passchg [opts] [infile]
+
+  USAGE: mmgen-passchg [opts] [infile]
+
   OPTIONS:
   -h, --help            Print this help message
       --longhelp        Print help message for long (global) options
@@ -53,5 +55,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN-WALLET 16.0.0            September 2025               MMGEN-PASSCHG(1)
+  MMGEN-WALLET 16.1.0            May 2026                     MMGEN-PASSCHG(1)
 ```

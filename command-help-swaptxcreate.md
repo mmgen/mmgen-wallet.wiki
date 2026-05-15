@@ -1,6 +1,8 @@
 ```text
   MMGEN-SWAPTXCREATE: Create a DEX swap transaction from one MMGen tracking wallet to another
-  USAGE:              mmgen-swaptxcreate [opts] COIN1 [AMT CHG_ADDR] COIN2 [ADDR] [addr file ...]
+
+  USAGE: mmgen-swaptxcreate [opts] COIN1 [AMT CHG_ADDR] COIN2 [ADDR]
+
   OPTIONS:
   -h, --help            Print this help message
       --longhelp        Print help message for long (global) options
@@ -254,5 +256,5 @@
 
       $ https_proxy=http://gw1:4444 mmgen-swaptxcreate --proxy=env RUNE 1000 BTC
 
-  MMGEN-WALLET 16.0.0            September 2025           MMGEN-SWAPTXCREATE(1)
+  MMGEN-WALLET 16.1.0            May 2026                 MMGEN-SWAPTXCREATE(1)
 ```

@@ -1,7 +1,9 @@
 ```text
   MMGEN-ADDRGEN: Generate a range or list of addresses from an MMGen wallet,
                  mnemonic, seed or brainwallet
-  USAGE:         mmgen-addrgen [opts] [seed source] <index list or range(s)>
+
+  USAGE: mmgen-addrgen [opts] [seed source] <index list or range(s)>
+
   OPTIONS:
   -h, --help            Print this help message
       --longhelp        Print help message for long (global) options
@@ -78,11 +80,13 @@
   subwallets from a single parent.  This leaves each user with a total of two
   million subwallets, which should be enough for most practical purposes.
 
+
   PASSPHRASE NOTE:
 
   For passphrases all combinations of whitespace are equal, and leading and
   trailing space are ignored.  This permits reading passphrase or brainwallet
   data from a multi-line file with free spacing and indentation.
+
 
   BRAINWALLET NOTE:
 
@@ -121,5 +125,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN-WALLET 16.0.0            September 2025               MMGEN-ADDRGEN(1)
+  MMGEN-WALLET 16.1.0            May 2026                     MMGEN-ADDRGEN(1)
 ```

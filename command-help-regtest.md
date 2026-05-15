@@ -1,6 +1,8 @@
 ```text
   MMGEN-REGTEST: Coin daemon regression test mode setup and operations for the MMGen suite
-  USAGE:         mmgen-regtest [opts] <command>
+
+  USAGE: mmgen-regtest [opts] <command>
+
   OPTIONS:
   -h, --help          Print this help message
       --longhelp      Print help message for long (global) options
@@ -25,5 +27,5 @@
     wallet_cli      - execute a wallet RPC call with supplied arguments (wallet
                       is first argument)
 
-  MMGEN-WALLET 16.0.0            September 2025               MMGEN-REGTEST(1)
+  MMGEN-WALLET 16.1.0            May 2026                     MMGEN-REGTEST(1)
 ```

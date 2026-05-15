@@ -51,18 +51,16 @@ $ python3 -m pip download pycoin # online
 $ python3 -m pip install --no-build-isolation pycoin-*.tar.gz # offline
 ```
 
-CD to the MMGen Wallet repository root and build the secp256k1 extension module
-in place:
+CD to the MMGen Wallet repository root: 
 
 ```text
 $ cd path/to/mmgen/repo
-$ python3 setup.py build_ext --inplace
 ```
 
 Run the following if upgrading from a previous version of MMGen:
 
 ```text
-$ test/cmdtest.py clean
+$ test/clean.py
 ```
 
 Run the test suite in fast mode, skipping altcoin tests (fast mode skips
@@ -94,7 +92,8 @@ requires the SSH daemon to be set up and running.  On MSYS2 systems, SSHD
 is not configured by default, but it may be easily set up with the following
 steps:
 
-Open PowerShell as administrator, and at the DOS prompt, execute:
+Open PowerShell as administrator (right mouse click, “Run as Administrator”).
+At the DOS prompt, execute:
 
 ```text
 system32> net user administrator /active:yes
@@ -120,7 +119,7 @@ may also be started and stopped manually at the DOS or MSYS2 prompt as follows
 #### Install Monero-Python
 
 ```text
-$ python3 -m pip install pycryptodome ipaddress varint
+$ python3 -m pip install ipaddress varint
 $ python3 -m pip install --no-deps monero
 ```
 
@@ -138,12 +137,6 @@ $ python3 -m pip install eth-keys
 Install this on MSYS2 or if ‘eth-keys’ is unavailable on your platform.  Do not
 confuse this with the Reth ‘ethkey’ utility, which is entirely different.
 
-On Arch Linux and ArchLinuxArm systems, ‘ethkey’ is installed as follows:
-
-```text
-$ pacman -S openethereum
-```
-
 For 64-bit Windows (MSYS2), Linux and macOS systems, ‘ethkey’ can be found in
 the zip archives distributed with [this release][oz].
 
@@ -155,7 +148,8 @@ $ cd vanitygen-plusplus
 $ git checkout -b vanitygen-plus e7858035d092  # rewind to fork commit
 ```
 
-Edit the Makefile, changing `-lpcre` to `-lpcre2-posix` on the second line.
+Optional: On some systems, you may need to edit the Makefile, changing `-lpcre`
+to `-lpcre2-posix` on the second line.
 
 ```text
 $ make keyconv # ‘mingw32-make.exe keyconv’ for MSYS2
@@ -166,8 +160,12 @@ $ cd ..
 
 #### Install Zcash-Mini
 
+Skip the go installation step if go is already installed (check by invoking
+`go version`)
+
 ```text
-$ sudo apt-get install golang  # skip this if Go is already installed
+$ sudo apt-get install golang  # Debian, Ubuntu
+$ sudo pacman -S go            # Arch Linux
 $ git clone https://github.com/FiloSottile/zcash-mini
 $ cd zcash-mini
 $ sed -e "s@github.com/FiloSottile/@@" -i main.go

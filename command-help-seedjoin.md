@@ -1,7 +1,9 @@
 ```text
   MMGEN-SEEDJOIN: Regenerate an MMGen deterministic wallet from seed shares
                   created by 'mmgen-seedsplit'
-  USAGE:          mmgen-seedjoin [options] share1 share2 [...shareN]
+
+  USAGE: mmgen-seedjoin [options] share1 share2 [...shareN]
+
   OPTIONS:
   -h, --help            Print this help message
       --longhelp        Print help message for long (global) options
@@ -39,6 +41,7 @@
 
   For usage examples, see the help screen for the 'mmgen-seedsplit' command.
 
+
   PASSPHRASE NOTE:
 
   For passphrases all combinations of whitespace are equal, and leading and
@@ -62,5 +65,5 @@
     MMGenWallet        .mmdat    wallet,w
     PlainHexSeedFile   .hex      hex,rawhex,plainhex
 
-  MMGEN-WALLET 16.0.0            September 2025              MMGEN-SEEDJOIN(1)
+  MMGEN-WALLET 16.1.0            May 2026                    MMGEN-SEEDJOIN(1)
 ```
