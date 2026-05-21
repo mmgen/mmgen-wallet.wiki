@@ -27,6 +27,6 @@
 [6]: Recovering-Your-Keys-Without-the-MMGen-Wallet-Software
 [7]: Altcoin-and-Forkcoin-Support
 [8]: Subwallets
-[9]: https://github.com/mmgen/mmgen-wallet/wiki/XOR-Seed-Splitting:-Theory-and-Practice
+[9]: https://github.com/mmgen/mmgen-wallet/wiki/XOR-Seed-Splitting-^-Theory-and-Practice
 [10]: Test-Suite
 [11]: Tool-API

@@ -33,7 +33,7 @@ within the pager are performed via the `/` key.
 
 > #### [Subwallets](wiki/Subwallets)
 
-> #### [XOR Seed Splitting](wiki/XOR-Seed-Splitting:-Theory-and-Practice)
+> #### [XOR Seed Splitting](wiki/XOR-Seed-Splitting-^-Theory-and-Practice)
 
 > #### [Test Suite](wiki/Test-Suite)
 
