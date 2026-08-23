@@ -1,8 +1,9 @@
 ## MMGen Wallet — Main Documentation Page
 
-This wiki documents the [stable version][sv] of MMGen Wallet.  More up-to-date
-documentation describing features not yet available in the stable version can
-be found in the [`doc/wiki`][rd] subdirectory of the MMGen Wallet repo.
+This wiki documents the [latest release][lr] of MMGen Wallet.  More up-to-date
+documentation describing features that may have appeared since the latest
+release can be found in the [`doc/wiki`][rd] subdirectory of the MMGen Wallet
+repo.
 
 Additional descriptions of new features, along with helpful examples, can also
 be found in the [commit log][cn].  To search the commit log locally, `cd` to the
@@ -12,11 +13,11 @@ within the pager are performed via the `/` key.
 
 ### Download/Install
 
-> #### [Install on Microsoft Windows](wiki/Install-MMGen-Wallet-on-Microsoft-Windows)
-
 > #### [Install on Linux or macOS](wiki/Install-MMGen-Wallet-on-Linux-or-macOS)
 
 > #### [Install on Nix/NixOS](wiki/Install-MMGen-Wallet-on-Nix)
+
+> #### [Install on Microsoft Windows](wiki/Install-MMGen-Wallet-on-Microsoft-Windows)
 
 
 ### Using MMGen Wallet
@@ -29,7 +30,7 @@ within the pager are performed via the `/` key.
 
 > #### [Recovering your keys without the MMGen Wallet software](wiki/Recovering-Your-Keys-Without-the-MMGen-Wallet-Software)
 
-> #### [Altcoin and Forkcoin support (ETH,ETC,XMR,ZEC,LTC,BCH and 144 Bitcoin-derived alts)](wiki/Altcoin-and-Forkcoin-Support)
+> #### [Altcoin and Forkcoin support (ETH,ETC,XMR,ZEC,LTC,BCH,RUNE and 144 Bitcoin-derived alts)](wiki/Altcoin-and-Forkcoin-Support)
 
 > #### [Subwallets](wiki/Subwallets)
 
@@ -41,4 +42,4 @@ within the pager are performed via the `/` key.
 
 [cn]: ../commits/master
 [rd]: ../tree/master/doc/wiki
-[sv]: ../releases/tag/stable_linux
+[lr]: ../releases/latest
