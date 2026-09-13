@@ -2,9 +2,9 @@
 
 #### Download/Install
 
-* [Install on Microsoft Windows][1]
 * [Install on Linux or macOS][2]
 * [Install on Nix/NixOS][n]
+* [Install on Microsoft Windows][1]
 
 #### Using MMGen Wallet
 
