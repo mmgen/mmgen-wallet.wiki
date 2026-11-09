@@ -7,6 +7,7 @@
 * [mmgen-passchg](command-help-passchg)
 * [mmgen-passgen](command-help-passgen)
 * [mmgen-regtest](command-help-regtest)
+* [mmgen-remote](command-help-remote)
 * [mmgen-seedjoin](command-help-seedjoin)
 * [mmgen-seedsplit](command-help-seedsplit)
 * [mmgen-subwalletgen](command-help-subwalletgen)
