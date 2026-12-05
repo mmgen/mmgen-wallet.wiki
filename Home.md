@@ -13,32 +13,32 @@ within the pager are performed via the `/` key.
 
 ### Download/Install
 
-> #### [Install on Linux or macOS](wiki/Install-MMGen-Wallet-on-Linux-or-macOS)
+> #### [Install on Linux or macOS](Install-MMGen-Wallet-on-Linux-or-macOS)
 
-> #### [Install on Nix/NixOS](wiki/Install-MMGen-Wallet-on-Nix)
+> #### [Install on Nix/NixOS](Install-MMGen-Wallet-on-Nix)
 
-> #### [Install on Microsoft Windows](wiki/Install-MMGen-Wallet-on-Microsoft-Windows)
+> #### [Install on Microsoft Windows](Install-MMGen-Wallet-on-Microsoft-Windows)
 
 
 ### Using MMGen Wallet
 
-> #### [Getting Started with MMGen Wallet](wiki/Getting-Started-with-MMGen-Wallet)
+> #### [Getting Started with MMGen Wallet](Getting-Started-with-MMGen-Wallet)
 
-> #### [MMGen Wallet Quick Start with Regtest Mode](wiki/MMGen-Wallet-Quick-Start-with-Regtest-Mode)
+> #### [MMGen Wallet Quick Start with Regtest Mode](MMGen-Wallet-Quick-Start-with-Regtest-Mode)
 
-> #### [MMGen Wallet command help](wiki/MMGen-Wallet-command-help)
+> #### [MMGen Wallet command help](MMGen-Wallet-command-help)
 
-> #### [Recovering your keys without the MMGen Wallet software](wiki/Recovering-Your-Keys-Without-the-MMGen-Wallet-Software)
+> #### [Recovering your keys without the MMGen Wallet software](Recovering-Your-Keys-Without-the-MMGen-Wallet-Software)
 
-> #### [Altcoin and Forkcoin support (ETH,ETC,XMR,ZEC,LTC,BCH,RUNE and 144 Bitcoin-derived alts)](wiki/Altcoin-and-Forkcoin-Support)
+> #### [Altcoin and Forkcoin support (ETH,ETC,XMR,ZEC,LTC,BCH,RUNE and 144 Bitcoin-derived alts)](Altcoin-and-Forkcoin-Support)
 
-> #### [Subwallets](wiki/Subwallets)
+> #### [Subwallets](Subwallets)
 
-> #### [XOR Seed Splitting](wiki/XOR-Seed-Splitting-^-Theory-and-Practice)
+> #### [XOR Seed Splitting](XOR-Seed-Splitting-^-Theory-and-Practice)
 
-> #### [Test Suite](wiki/Test-Suite)
+> #### [Test Suite](Test-Suite)
 
-> #### [Tool API](wiki/Tool-API)
+> #### [Tool API](Tool-API)
 
 [cn]: ../commits/master
 [rd]: ../tree/master/doc/wiki
